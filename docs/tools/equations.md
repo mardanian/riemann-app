@@ -58,8 +58,8 @@ Choose **Polynomial**, then the degree, from $ax^2+bx+c=0$ up to degree 6. Setup
 Complex roots are shown in a+bi form. For a quadratic, the result also shows the discriminant Δ. Select a root with ++k-up++ ++k-down++; ++k-sd++ changes the form shown at the bottom, for example $-\frac43$ instead of −1.333333333:
 
 <figure class="anim" markdown>
-<video autoplay loop muted playsinline preload="metadata" width="720" height="474" poster="../../assets/video/eq-polynomial-poster.webp" aria-label="Animation: choosing a quadratic, entering 3, −2, −8, pressing = to get Δ = 100, x₁ = −1.333333333 and x₂ = 2, then S⇔D switching the bottom line between −4/3 and −1.333333333"><source src="../assets/video/eq-polynomial.mp4" type="video/mp4"></video>
-<img class="rm-poster" src="../assets/video/eq-polynomial-poster.webp" alt="Animation: choosing a quadratic, entering 3, −2, −8, pressing = to get Δ = 100, x₁ = −1.333333333 and x₂ = 2, then S⇔D switching the bottom line between −4/3 and −1.333333333" width="720" height="474" loading="lazy">
+<video autoplay loop muted playsinline preload="metadata" width="720" height="474" poster="../../assets/video/eq-polynomial-poster.webp" aria-label="Animation: entering 3, −2, −8 for a quadratic and pressing = to get Δ = 100, x₁ = −1.333333333 and x₂ = 2; S⇔D shows x₁ as −4/3 on the bottom line, and ▼ moves to x₂"><source src="../assets/video/eq-polynomial.mp4" type="video/mp4"></video>
+<img class="rm-poster" src="../assets/video/eq-polynomial-poster.webp" alt="Animation: entering 3, −2, −8 for a quadratic and pressing = to get Δ = 100, x₁ = −1.333333333 and x₂ = 2; S⇔D shows x₁ as −4/3 on the bottom line, and ▼ moves to x₂" width="720" height="474" loading="lazy">
 <figcaption markdown="span">Solving $3x^2-2x-8=0$: $x=-\frac43$ or $x=2$.</figcaption>
 </figure>
 

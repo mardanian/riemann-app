@@ -51,11 +51,11 @@ Press ++k-ok++ on the Graph tab to start tracing. ++k-left++ ++k-right++ move al
 
 <div class="shot-row" markdown>
 <figure class="shot" markdown>
-![Tracing y1: the cursor on the blue curve at x = 0.1775456919, y = 0.4729596035](../assets/shots/graphs-trace.webp){ width="720" height="473" loading=lazy }
+![Tracing y1: the cursor on the blue curve at x = 0.09869451697, y = 0.7048777937](../assets/shots/graphs-trace.webp){ width="720" height="473" loading=lazy }
 <figcaption markdown="span">Tracing y1.</figcaption>
 </figure>
 <figure class="shot" markdown>
-![The trace cursor moved to y2 at the same x: y = 1.177545692](../assets/shots/graphs-trace-other.webp){ width="720" height="473" loading=lazy }
+![The trace cursor moved to y2 at the same x: y = 1.098694517](../assets/shots/graphs-trace-other.webp){ width="720" height="473" loading=lazy }
 <figcaption markdown="span"><span class="keys"><kbd class="key-k-up">▲</kbd></span> moves to y2.</figcaption>
 </figure>
 </div>
