@@ -25,7 +25,7 @@ For example: ++k-x++ ++k-pow++ ++k-3++ ++k-right++ ++k-sub++ ++k-3++ ++k-x++ ++k
 
 <figure class="shot" markdown>
 ![The Function type menu: y=, r=, Parametric, x=, y>, y<, y≥, y≤, Template, Line style](../assets/shots/graphs-type.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span">++k-tools++ on a function line.</figcaption>
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> on a function line.</figcaption>
 </figure>
 
 ## Draw the graph
@@ -56,7 +56,7 @@ Press ++k-ok++ on the Graph tab to start tracing. ++k-left++ ++k-right++ move al
 </figure>
 <figure class="shot" markdown>
 ![The trace cursor moved to y2 at the same x: y = 1.177545692](../assets/shots/graphs-trace-other.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span">++k-up++ moves to y2.</figcaption>
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-up">▲</kbd></span> moves to y2.</figcaption>
 </figure>
 </div>
 
@@ -66,7 +66,7 @@ Press ++k-ok++ on the Graph tab to start tracing. ++k-left++ ++k-right++ move al
 
 <figure class="shot" markdown>
 ![The Graph menu: Trace, Solve, Zoom, View Window, Sketch, Colour, Full screen, Modify, Table with Graph, Show V-Win](../assets/shots/graphs-menu.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span">++k-tools++ on the Graph tab (page 1 of 2).</figcaption>
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> on the Graph tab (page 1 of 2).</figcaption>
 </figure>
 
 | Item | What it does |
@@ -89,10 +89,10 @@ Press ++k-ok++ on the Graph tab to start tracing. ++k-left++ ++k-right++ move al
 
 <figure class="shot" markdown>
 ![The Zoom menu: In, Out, Auto, Standard, Trigonometric, Initial, Square, Box, Integer, Previous](../assets/shots/graphs-zoom.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span">++k-tools++ ++k-3++: Zoom.</figcaption>
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> <span class="keys"><kbd class="key-k-3">3</kbd></span>: Zoom.</figcaption>
 </figure>
 
-++k-tools++ ++k-4++ opens **View Window**. Choose a value with its number key: a box opens holding the current value. Delete it with ++k-del++, type the new value and press ++k-ok++; the next value is then selected.
+++k-tools++ ++k-4++ opens **View Window**. Choose a value with its number key: a box opens with the current value selected. Type the new value to replace it and press ++k-ok++; the next value is then selected. To edit the old value instead, press ++k-left++ or ++k-right++ first; ++k-del++ clears it. ++k-ac++ clears the box, and a second ++k-ac++ (or ++k-back++) closes it without a change.
 
 <div class="shot-row" markdown>
 <figure class="shot" markdown>
@@ -100,8 +100,8 @@ Press ++k-ok++ on the Graph tab to start tracing. ++k-left++ ++k-right++ move al
 <figcaption markdown="span">View Window.</figcaption>
 </figure>
 <figure class="shot" markdown>
-![Editing Xmin: the box shows the old value with the cursor after it](../assets/shots/graphs-window-prompt.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span">The box starts with the old value: clear it with ++k-del++ first.</figcaption>
+![Editing Xmin: the box shows the old value, selected](../assets/shots/graphs-window-prompt.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span">The old value is selected: typing replaces it.</figcaption>
 </figure>
 </div>
 
@@ -111,7 +111,7 @@ Press ++k-ok++ on the Graph tab to start tracing. ++k-left++ ++k-right++ move al
 
 <figure class="shot" markdown>
 ![The Solve menu: Root, Maximum, Minimum, Intersection, y-Intercept, ∫dx, x-Cal, y-Cal](../assets/shots/graphs-solve-menu.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span">++k-tools++ ++k-2++: Solve.</figcaption>
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> <span class="keys"><kbd class="key-k-2">2</kbd></span>: Solve.</figcaption>
 </figure>
 
 When more than one graph is on, Riemann asks you to **choose a graph**: ++k-left++ ++k-right++ (or ++k-up++ ++k-down++) pick one, ++k-ok++ confirms. All the answers in the current view are then marked; ++k-left++ ++k-right++ step through them, and the counter (for example **Root 1/3**) shows how many there are.
@@ -123,18 +123,18 @@ When more than one graph is on, Riemann asks you to **choose a graph**: ++k-left
 </figure>
 <figure class="shot" markdown>
 ![The three roots of y1 are marked; the first is x = −1.879385242, y = 0 (Root 1/3)](../assets/shots/graphs-root.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span">++k-tools++ ++k-2++ ++k-1++: the roots of y1.</figcaption>
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> <span class="keys"><kbd class="key-k-2">2</kbd></span> <span class="keys"><kbd class="key-k-1">1</kbd></span>: the roots of y1.</figcaption>
 </figure>
 </div>
 
 <div class="shot-row" markdown>
 <figure class="shot" markdown>
 ![Maximum of y1: x = −1, y = 3](../assets/shots/graphs-maximum.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span">++k-tools++ ++k-2++ ++k-2++: Maximum (−1, 3).</figcaption>
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> <span class="keys"><kbd class="key-k-2">2</kbd></span> <span class="keys"><kbd class="key-k-2">2</kbd></span>: Maximum (−1, 3).</figcaption>
 </figure>
 <figure class="shot" markdown>
 ![Intersections of y1 and y2 marked; the first is x = −2, y = −1 (Intersection 1/3)](../assets/shots/graphs-intersection.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span">++k-tools++ ++k-2++ ++k-4++: Intersection. With two graphs on, there is no need to choose.</figcaption>
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> <span class="keys"><kbd class="key-k-2">2</kbd></span> <span class="keys"><kbd class="key-k-4">4</kbd></span>: Intersection. With two graphs on, there is no need to choose.</figcaption>
 </figure>
 </div>
 
@@ -162,11 +162,11 @@ The integral is signed: area below the x-axis counts as negative. **x-Cal** find
 <figcaption markdown="span">The Table tab.</figcaption>
 </figure>
 
-++k-tools++ on the Table tab sets **Start**, **End** and **Step**, takes the x values from a list instead of a range, draws the table's points on the graph (**Graph points**: off, points or joined), and stores the table to a list.
+++k-tools++ on the Table tab sets **Start**, **End** and **Step**, takes the x values from a list instead of a range, draws the table's points on the graph (**Graph points**: off, points or joined), and stores the table to a list. Start, End and Step open with the old value selected, as in View Window.
 
 <figure class="shot" markdown>
 ![The Table menu: Start −2, End 2, Step 0.5, x values Range, Graph points Off, Store to List](../assets/shots/graphs-table-menu.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span">++k-tools++ on the Table tab.</figcaption>
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> on the Table tab.</figcaption>
 </figure>
 
 ## Parameters: sliders and Modify

@@ -53,11 +53,11 @@ $$A = \int_{-2}^{3} \left(6 + x - x^2\right)\,dx .$$
 <div class="shot-row" markdown>
 <figure class="shot" markdown>
 ![Calculator: the integral from −2 to 3 of 6 + x − x² dx = 20.83333333](../assets/shots/ex-c-calc.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span">++k-exe++ gives the decimal…</figcaption>
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-exe">=</kbd></span> gives the decimal…</figcaption>
 </figure>
 <figure class="shot" markdown>
 ![The same integral shown as 125/6 after S⇔D](../assets/shots/ex-c-exact.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span">… and ++k-sd++ gives $\frac{125}{6}$.</figcaption>
+<figcaption markdown="span">… and <span class="keys"><kbd class="key-k-sd">S⇔D</kbd></span> gives $\frac{125}{6}$.</figcaption>
 </figure>
 </div>
 

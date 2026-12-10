@@ -23,11 +23,11 @@ Type each number and press ++k-ok++: the cursor moves to the next cell, row by r
 <div class="shot-row" markdown>
 <figure class="shot" markdown>
 ![Setup for two unknowns: row 1 is 3, 2, 16 and row 2 is 1, −1, 2](../assets/shots/eq-sim-entry.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span">Enter the coefficients: ++k-3++ ++k-ok++ ++k-2++ ++k-ok++ ++k-1+k-6++ ++k-ok++ ++k-1++ ++k-ok++ ++k-sub++ ++k-1++ ++k-ok++ ++k-2++ ++k-ok++</figcaption>
+<figcaption markdown="span">Enter the coefficients: <span class="keys"><kbd class="key-k-3">3</kbd></span> <span class="keys"><kbd class="key-k-ok">OK</kbd></span> <span class="keys"><kbd class="key-k-2">2</kbd></span> <span class="keys"><kbd class="key-k-ok">OK</kbd></span> <span class="keys"><kbd class="key-k-1">1</kbd><kbd class="key-k-6">6</kbd></span> <span class="keys"><kbd class="key-k-ok">OK</kbd></span> <span class="keys"><kbd class="key-k-1">1</kbd></span> <span class="keys"><kbd class="key-k-ok">OK</kbd></span> <span class="keys"><kbd class="key-k-sub">−</kbd></span> <span class="keys"><kbd class="key-k-1">1</kbd></span> <span class="keys"><kbd class="key-k-ok">OK</kbd></span> <span class="keys"><kbd class="key-k-2">2</kbd></span> <span class="keys"><kbd class="key-k-ok">OK</kbd></span></figcaption>
 </figure>
 <figure class="shot" markdown>
 ![Result: x = 4, y = 2](../assets/shots/eq-sim-result.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span">++k-exe++: x = 4, y = 2.</figcaption>
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-exe">=</kbd></span>: x = 4, y = 2.</figcaption>
 </figure>
 </div>
 
@@ -46,13 +46,13 @@ Choose **Polynomial**, then the degree, from $ax^2+bx+c=0$ up to degree 6. Setup
 </figure>
 <figure class="shot" markdown>
 ![The equation 1x³ − 2x² − 5x + 6 = 0 entered](../assets/shots/eq-poly-entry.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span">++k-1++ ++k-ok++ ++k-sub++ ++k-2++ ++k-ok++ ++k-sub++ ++k-5++ ++k-ok++ ++k-6++ ++k-ok++</figcaption>
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-1">1</kbd></span> <span class="keys"><kbd class="key-k-ok">OK</kbd></span> <span class="keys"><kbd class="key-k-sub">−</kbd></span> <span class="keys"><kbd class="key-k-2">2</kbd></span> <span class="keys"><kbd class="key-k-ok">OK</kbd></span> <span class="keys"><kbd class="key-k-sub">−</kbd></span> <span class="keys"><kbd class="key-k-5">5</kbd></span> <span class="keys"><kbd class="key-k-ok">OK</kbd></span> <span class="keys"><kbd class="key-k-6">6</kbd></span> <span class="keys"><kbd class="key-k-ok">OK</kbd></span></figcaption>
 </figure>
 </div>
 
 <figure class="shot" markdown>
 ![Result: x³ − 2x² − 5x + 6 = 0 with x₁ = −2, x₂ = 1, x₃ = 3 and the note 3 real roots](../assets/shots/eq-poly-result.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span">++k-exe++: the three roots.</figcaption>
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-exe">=</kbd></span>: the three roots.</figcaption>
 </figure>
 
 Complex roots are shown in a+bi form. For a quadratic, the result also shows the discriminant Δ. Select a root with ++k-up++ ++k-down++; ++k-sd++ changes the form shown at the bottom, for example $-\frac43$ instead of −1.333333333:
@@ -87,7 +87,7 @@ Complex roots are shown in a+bi form. For a quadratic, the result also shows the
 </figure>
 <figure class="shot" markdown>
 ![Result: R = 3.989422804, with Lft = 500 and Rgt = 500](../assets/shots/eq-solver-result.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span">++k-exe++: R = 3.989422804.</figcaption>
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-exe">=</kbd></span>: R = 3.989422804.</figcaption>
 </figure>
 </div>
 

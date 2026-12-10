@@ -47,7 +47,7 @@ Select a value line and type the number; press ++k-ok++ to confirm, and the next
 </figure>
 <figure class="shot" markdown>
 ![Result: P = 0.2375077789 for Binomial n = 20, p = 0.3, X ≤ 4](../assets/shots/dist-binomial-result.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span">++k-exe++: the result.</figcaption>
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-exe">=</kbd></span>: the result.</figcaption>
 </figure>
 </div>
 
@@ -75,7 +75,7 @@ On the **Result** tab, press ++k-ok++ (or start typing) to enter a new probabili
 <div class="shot-row" markdown>
 <figure class="shot" markdown>
 ![Result tab with a box: New P(X≤x): finds x](../assets/shots/dist-change-p.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span">++k-ok++ on the Result: type a new P.</figcaption>
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-ok">OK</kbd></span> on the Result: type a new P.</figcaption>
 </figure>
 <figure class="shot" markdown>
 ![P = 0.9520381027 with X ≤ 9 for Binomial n = 20, p = 0.3](../assets/shots/dist-inverse-result.webp){ width="720" height="473" loading=lazy }

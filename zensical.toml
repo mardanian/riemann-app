@@ -32,6 +32,8 @@ nav = [
     { "Probability" = "tools/probability.md" },
     { "Finance" = "tools/finance.md" },
     { "Reference" = "tools/reference.md" },
+    { "Data" = "tools/data.md" },
+    { "Settings" = "tools/settings.md" },
   ] },
   { "Worked examples" = [
     "examples/index.md",
