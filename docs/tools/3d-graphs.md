@@ -54,7 +54,7 @@ Press ++k-exe++ to draw it:
 
 | Item | What it does |
 |---|---|
-| Range… | the x, y and z ranges drawn |
+| Range… | the x and y ranges drawn (z is scaled to fit); each box opens with the current value selected |
 | Reset view | the starting angle and zoom |
 | Grid density… | 12, 18, 24, 36 or 48 lines across each surface |
 | Template… | a ready-made surface on the selected line (below) |
@@ -123,7 +123,7 @@ Find the line of intersection of the planes $x + y + z = 6$ and $2x - y + z = 3$
 <figcaption markdown="span">Each number has its own box.</figcaption>
 </figure>
 <figure class="shot" markdown>
-![Functions: z1 off, Plane 1x+1y+1z+−6=0, Plane 2x+−1y+1z+−3=0](../assets/shots/g3d-planes.webp){ width="720" height="473" loading=lazy }
+![Functions: z1 off, Plane x+y+z−6=0, Plane 2x−y+z−3=0](../assets/shots/g3d-planes.webp){ width="720" height="473" loading=lazy }
 <figcaption markdown="span">The two planes.</figcaption>
 </figure>
 </div>
@@ -135,4 +135,4 @@ Find the line of intersection of the planes $x + y + z = 6$ and $2x - y + z = 3$
 
 The direction is the cross product of the normals, $(1,1,1)\times(2,-1,1) = (2, 1, -3)$, and the point $(\frac{12}{7}, \frac{33}{14}, \frac{27}{14})$ lies on both planes. Your textbook may give a different point, such as (3, 3, 0): any point on the line is correct.
 
-Intersection works for two planes, two lines, or a line and a plane. Parallel objects give **NOT FOUND**, and identical ones **COINCIDENT**.
+Intersection works for two planes, two lines, or a line and a plane. Parallel objects give **NOT FOUND**, and identical ones **COINCIDENT**. The result stays on screen until you change the objects or leave the graph.

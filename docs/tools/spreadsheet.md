@@ -112,7 +112,18 @@ The answers check by hand: student 1's mean is $\frac{64+71+68}{3}=\frac{203}{3}
 | Scatter plot (2-Var) | two columns |
 | Column chart | one column |
 
-If nothing is selected, the cells in **Data ranges** are used (X cells, Y cells and Frequency).
+If nothing is selected, the cells in **Data ranges** are used. ++k-tools++ ++k-6++ ++k-6++ lists **X cells**, **Y cells** and **Frequency**; choose one and a box opens with the current range selected. Type the new range, such as ++k-alpha+k-x++ ++k-1++ ++k-shift+k-comma++ ++k-alpha+k-x++ ++k-6++ for A1:A6, and press ++k-exe++. A Frequency of 1 means every value counts once.
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![Data ranges: X cells A1:A7, Y cells B1:B7, Frequency 1](../assets/shots/sheet-ranges.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> <span class="keys"><kbd class="key-k-6">6</kbd></span> <span class="keys"><kbd class="key-k-6">6</kbd></span>: Data ranges.</figcaption>
+</figure>
+<figure class="shot" markdown>
+![A box titled X cells (A1:A7) holding A1:A7, selected](../assets/shots/sheet-ranges-prompt.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span">Editing X cells.</figcaption>
+</figure>
+</div>
 
 **Example.** Is a good Test 1 mark a sign of a good Test 2 mark? Select A1:B6 (++k-shift+k-0++ on A1, ++k-right++, then ++k-down++ five times) and choose ++k-tools++ ++k-6++ ++k-3++ ++k-1++ (Regression › Linear Reg ax+b):
 
@@ -152,7 +163,25 @@ The correlation is strong ($r = 0.956$); the line predicts a Test 2 mark of $0.6
 
 **Sort** sorts the numbers in the selected column (or the cursor's column).
 
-**Sequence** fills cells from a formula in one variable, from Start to End in steps of Increment, starting at the 1st Cell (the cursor's cell unless you change it).
+**Sequence** fills cells from a formula in one variable, from Start to End in steps of Increment, starting at the 1st Cell (the cursor's cell unless you change it). Choose an item with its number: a box opens with the current value selected, so typing replaces it. **Execute** fills the cells, down a column (or along a row if Cursor Moves is Right).
+
+For example, to list the first ten square numbers in column F: put the cursor on F1, choose ++k-tools++ ++k-5++, then ++k-1++ (Expression) and type ++k-x++ ++k-sq++ ++k-exe++; Variable X, Start 1, End 10 and Increment 1 are already set. Choose ++k-7++ (Execute).
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![The Expression box over the sheet, holding x+1, selected](../assets/shots/sheet-seq-prompt.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> <span class="keys"><kbd class="key-k-5">5</kbd></span> <span class="keys"><kbd class="key-k-1">1</kbd></span>: the old expression is selected.</figcaption>
+</figure>
+<figure class="shot" markdown>
+![Sequence: Expression x^2, Variable X, Start 1, End 10, Increment 1, 1st Cell F1, Execute](../assets/shots/sheet-seq-menu.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span">Ready to fill F1 to F10.</figcaption>
+</figure>
+</div>
+
+<figure class="shot" markdown>
+![Column F holds 1, 4, 9, 16, 25, 36 in rows 1 to 6 (and continues to 100 in row 10)](../assets/shots/sheet-seq-done.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span">After Execute.</figcaption>
+</figure>
 
 <div class="shot-row" markdown>
 <figure class="shot" markdown>

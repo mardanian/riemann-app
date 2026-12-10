@@ -60,13 +60,13 @@ for m in (10, 30, 40, 50, 60):
 Tap **[Run]**. The shell shows:
 
 <figure class="shot" markdown>
-![Shell: === RUN birthday.py ===, simulated: 0.504, exact: 0.5072972343239857, then 10 people: 0.1169, 30 people: 0.7063, 40 people: 0.8912, 50 people: 0.9704, 60 people: 0.9941](../assets/shots/ex-bday-shell.webp){ width="720" height="380" loading=lazy }
+![Shell: === RUN birthday.py ===, simulated: 0.5215, exact: 0.5072972343239857, then 10 people: 0.1169, 30 people: 0.7063, 40 people: 0.8912, 50 people: 0.9704, 60 people: 0.9941](../assets/shots/ex-bday-shell.webp){ width="720" height="380" loading=lazy }
 <figcaption markdown="span">One run. The simulated value changes each time; the exact values do not.</figcaption>
 </figure>
 
 ## Answer
 
-The probability is **0.507**: slightly better than even, in a group of only 23. The simulation (0.504 in this run) agrees to within its random error.
+The probability is **0.507**: slightly better than even, in a group of only 23. The simulation (0.5215 in this run) agrees to within its random error.
 
 ## Check
 

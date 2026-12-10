@@ -59,7 +59,7 @@ plt.show()
 **[Back]** under the graph returns to the shell, which shows the printed output:
 
 <figure class="shot" markdown>
-![Shell: === RUN montecarlo.py ===, points inside: 1551 of 2000, pi is about 3.102](../assets/shots/py-mc-shell.webp){ width="720" height="340" loading=lazy }
+![Shell: === RUN montecarlo.py ===, points inside: 1580 of 2000, pi is about 3.16](../assets/shots/py-mc-shell.webp){ width="720" height="340" loading=lazy }
 <figcaption markdown="span">One run's estimate. Your numbers will differ: the points are random.</figcaption>
 </figure>
 
@@ -70,7 +70,7 @@ With 2000 points the estimate is usually within about 0.07 of π (its standard e
 The Shell tab runs single lines of Python, like a scratch pad: type after `>>>` and press Enter, and the value of an expression is printed. Variables and functions from the last program are still there, so you can inspect them after a run. `_` is the last value. ▲ ▼ on the symbol bar step through the lines you typed before. **[Clear]** empties the shell.
 
 <figure class="shot" markdown>
-![Shell: [n*n for n in range(1, 11)] gives the first ten squares, sum(_) gives 385, math.factorial(20) gives 2432902008176640000, and 1/0 gives a red Traceback ending ZeroDivisionError: divide by zero](../assets/shots/py-shell.webp){ width="720" height="783" loading=lazy }
+![Shell: after the Monte Carlo run: [n*n for n in range(1, 11)] gives the first ten squares, sum(_) gives 385, math.factorial(20) gives 2432902008176640000, and 1/0 gives a red Traceback ending ZeroDivisionError: divide by zero](../assets/shots/py-shell.webp){ width="720" height="783" loading=lazy }
 <figcaption markdown="span">Lines typed in the shell. Whole numbers can be as large as you like.</figcaption>
 </figure>
 
@@ -142,11 +142,11 @@ plt.show()
 
 <div class="shot-row" markdown>
 <figure class="shot" markdown>
-![A blue random-walk line from 0 to 200 steps, wandering between about −12 and 10, with grid lines](../assets/shots/py-walk.webp){ width="720" height="373" loading=lazy }
+![A blue random-walk line from 0 to 200 steps, wandering up and down, with grid lines](../assets/shots/py-walk.webp){ width="720" height="373" loading=lazy }
 <figcaption markdown="span">One random walk.</figcaption>
 </figure>
 <figure class="shot" markdown>
-![Shell: final position: −4, furthest from 0: 12](../assets/shots/py-walk-shell.webp){ width="720" height="340" loading=lazy }
+![Shell: final position: -6, furthest from 0: 14](../assets/shots/py-walk-shell.webp){ width="720" height="340" loading=lazy }
 <figcaption markdown="span">Its printed summary.</figcaption>
 </figure>
 </div>

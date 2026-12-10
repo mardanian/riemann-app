@@ -36,11 +36,11 @@ Select a line with ++k-up++ ++k-down++. ++k-ok++ opens its choices or a box to t
 
 ## Run
 
-The Run tab shows the last outcome. ++k-exe++ does one trial and ++k-ok++ does several (the hint line says how many); ++k-shift+k-exe++ runs all the remaining trials at once, as does ++k-tools++ › **Run all trials**. ++k-ac++ resets the counts, after asking.
+The Run tab shows the last outcome, with every coin or die of the trial drawn. ++k-exe++ does one trial and ++k-ok++ does several: the hint line reads **[=] roll 1   [OK] roll N**, and N is set by **Trials per OK** in ++k-tools++ › **Result graph…**. ++k-shift+k-exe++ runs all the remaining trials at once, as does ++k-tools++ › **Run all trials**. ++k-ac++ resets the counts, after asking.
 
 <figure class="shot" markdown>
-![Run tab: 2 dice, Trial 1 of 360, Last: 4 (1 + 3)](../assets/shots/prob-run.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span">One roll of two dice: the total and the two faces.</figcaption>
+![Run tab: two dice drawn side by side, with the trial number and the last total and faces](../assets/shots/prob-run.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span">One roll of two dice: both dice, the total and the two faces.</figcaption>
 </figure>
 
 ## Results
@@ -52,11 +52,11 @@ The Results tab draws a bar for the count of each outcome, with a white line at 
 Roll two fair dice 360 times. Theory says $P(\text{total} = 7) = \frac{6}{36} = \frac16$, so we expect 60 sevens, and 10 each of 2 and 12.
 
 <figure class="shot" markdown>
-![Results for 360 rolls of two dice: bars for totals 2 to 12 rising to a peak at 7 and falling again, each with a white line at the expected count; 360 trials, mean 7.083333333](../assets/shots/prob-two-dice.webp){ width="720" height="473" loading=lazy }
+![Results for 360 rolls of two dice: bars for totals 2 to 12 rising to a peak at 7 and falling again, each with a white line at the expected count; 360 trials, mean 7.113888889](../assets/shots/prob-two-dice.webp){ width="720" height="473" loading=lazy }
 <figcaption markdown="span">360 rolls: the bars follow the triangular shape of the white lines, with random scatter.</figcaption>
 </figure>
 
-The mean of 7.08 is close to the theoretical mean of 7. Run more trials (or reset and run again) to see the bars settle closer to the lines: this is the law of large numbers.
+The mean of 7.11 is close to the theoretical mean of 7. Run more trials (or reset and run again) to see the bars settle closer to the lines: this is the law of large numbers.
 
 <figure class="anim" markdown>
 <video autoplay loop muted playsinline preload="metadata" width="720" height="474" poster="../../assets/video/prob-roll-poster.webp" aria-label="Animation: a loaded die is rolled one trial at a time with =, the die face and the Last line changing each time; then SHIFT = runs the rest of the 360 trials and the Results tab shows a tall bar for 6"><source src="../assets/video/prob-roll.mp4" type="video/mp4"></video>
@@ -84,7 +84,7 @@ Give face 6 a weight of 3 and the others 1: then $P(6) = \frac38 = 0.375$ and ea
 </div>
 
 <figure class="shot" markdown>
-![Results for 360 rolls of the loaded die: about 45 each for faces 1 to 5 and about 135 for face 6, with white expected lines at 45 and 135; mean 3.991666667](../assets/shots/prob-loaded-results.webp){ width="720" height="473" loading=lazy }
+![Results for 360 rolls of the loaded die: about 45 each for faces 1 to 5 and about 135 for face 6, with white expected lines at 45 and 135; mean 4.108333333](../assets/shots/prob-loaded-results.webp){ width="720" height="473" loading=lazy }
 <figcaption markdown="span">360 rolls of the loaded die. The expected lines follow the weights.</figcaption>
 </figure>
 
@@ -92,7 +92,7 @@ Could you tell from data that a die is loaded? Count the outcomes and run a χ²
 
 ## The TOOLS menu
 
-On the Run and Results tabs, ++k-tools++ has **Run all trials**, **Reset counts** and **Result graph…**, where **Maximum Scale** fixes the height of the graph (Auto, or a value you set) and **Animation** turns the drawing animation on or off.
+On the Run and Results tabs, ++k-tools++ has **Run all trials**, **Reset counts** and **Result graph…**, where **Maximum Scale** fixes the height of the graph (Auto, or a value you set) and **Trials per OK** sets how many trials each ++k-ok++ runs.
 
 <div class="shot-row" markdown>
 <figure class="shot" markdown>
@@ -100,7 +100,7 @@ On the Run and Results tabs, ++k-tools++ has **Run all trials**, **Reset counts*
 <figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> on Run or Results.</figcaption>
 </figure>
 <figure class="shot" markdown>
-![Result graph: Maximum Scale Auto, Animation On](../assets/shots/prob-graph-menu.webp){ width="720" height="473" loading=lazy }
+![Result graph: Maximum Scale Auto, Trials per OK 10](../assets/shots/prob-graph-menu.webp){ width="720" height="473" loading=lazy }
 <figcaption markdown="span">Result graph settings.</figcaption>
 </figure>
 </div>

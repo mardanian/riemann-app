@@ -18,12 +18,12 @@ The Variables tab lists every letter that holds a value (A–Z, r and θ) and **
 <figcaption markdown="span">The Variables tab. Ans here is a 2×2 matrix.</figcaption>
 </figure>
 
-To change a variable, select it and press ++k-ok++ (or just start typing a number). A box opens: type the new value, which can be a calculation, and press ++k-exe++. Here G is changed from 9.81 to the standard value of g, 9.80665 m s⁻²:
+To change a variable, select it and press ++k-ok++ (or just start typing a number). A box opens with the current value selected: type the new value (it can be a calculation) to replace it, and press ++k-exe++. Press ++k-left++ or ++k-right++ first if you would rather edit the old value. Here G is changed from 9.81 to the standard value of g, 9.80665 m s⁻²:
 
 <div class="shot-row" markdown>
 <figure class="shot" markdown>
-![An empty input box titled G = over the Variables list](../assets/shots/data-edit.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span"><span class="keys"><kbd class="key-k-ok">OK</kbd></span> on G opens a box for its new value.</figcaption>
+![An input box titled G = holding the current value as the fraction 981/100, selected](../assets/shots/data-edit.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-ok">OK</kbd></span> on G opens a box with its value selected (9.81 is shown in its exact form, 981/100).</figcaption>
 </figure>
 <figure class="shot" markdown>
 ![The Variables tab with G now 9.80665](../assets/shots/data-edited.webp){ width="720" height="473" loading=lazy }

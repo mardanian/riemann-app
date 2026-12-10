@@ -16,7 +16,18 @@ There are three tabs: **Setup** (the inputs), **Result** and **Schedule**; switc
 
 ## Entering values
 
-On Setup, select a line with ++k-up++ ++k-down++ and type its value, then ++k-exe++; the next line is then selected. ++k-ok++ on a line opens a small menu: **Edit value**, or **Solve for this**, which marks the line with **?** as the unknown. Press ++k-exe++ on a line that is not being edited to calculate.
+On Setup, select a line with ++k-up++ ++k-down++ and type its value, then ++k-exe++; the next line is then selected. ++k-ok++ on a line opens a small menu: **Edit value** opens a box with the current value selected (type to replace it, or ++k-left++ ++k-right++ to edit it), and **Solve for this** marks the line with **?** as the unknown. Press ++k-exe++ on a line that is not being edited to calculate.
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![The Row menu: Edit value, Solve for this](../assets/shots/fin-row.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-ok">OK</kbd></span> on a line.</figcaption>
+</figure>
+<figure class="shot" markdown>
+![A box titled Enter n holding 300, selected](../assets/shots/fin-prompt.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span">**Edit value**: the old value is selected.</figcaption>
+</figure>
+</div>
 
 **Signs.** Money you receive is positive and money you pay out is negative, so a loan's PV (the money you borrow) is positive and its PMT (your repayments) is negative.
 
@@ -70,16 +81,10 @@ A student saves £150 a month in an account paying 3.5% a year (compounded month
 
 Set I% = 3.5, PV = 0, PMT = −150 (paid in), FV = 5000, and choose **Solve for this** on n. Press ++k-exe++.
 
-<div class="shot-row" markdown>
-<figure class="shot" markdown>
-![The Row menu: Edit value, Solve for this](../assets/shots/fin-row.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span"><span class="keys"><kbd class="key-k-ok">OK</kbd></span> on a line.</figcaption>
-</figure>
 <figure class="shot" markdown>
 ![Setup: n ?, I% 3.5, PV 0, PMT −150, FV 5000, P/Y 12](../assets/shots/fin-savings.webp){ width="720" height="473" loading=lazy }
 <figcaption markdown="span">The savings plan.</figcaption>
 </figure>
-</div>
 
 <figure class="shot" markdown>
 ![Result: n = 31.85724839, Total paid 4778.59, Total interest 221.41](../assets/shots/fin-savings-result.webp){ width="720" height="473" loading=lazy }
