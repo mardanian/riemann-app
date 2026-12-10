@@ -93,7 +93,7 @@ In Settings › Input/Output › **Line**, everything is typed on one line. ++k-
 <figcaption markdown="span">Storing 7 in A and using it.</figcaption>
 </figure>
 
-The [Data](../tools/index.md) tool on page 2 of Home lists every stored variable, list, matrix and function, and lets you edit or delete them.
+The [Data](data.md) tool on page 2 of Home lists every stored variable, list, matrix and function, and lets you edit or delete them.
 
 ## Calculus and other functions
 
@@ -161,7 +161,7 @@ The distribution functions calculate inside any expression. The arguments go in 
 - **NormCD**(lower, upper[, σ, μ]), **NormPD**(x[, σ, μ]); σ = 1 and μ = 0 if you leave them out.
 - **InvNormCD**([tail,] p[, σ, μ]): the x with area p to its left. For example InvNormCD(0.975) = 1.959963985, the 95% two-sided critical value.
 - **BinomialPD**(x, n, p) and **BinomialCD**(x, n, p) for P(X = x) and P(X ≤ x); **PoissonPD**(x, λ) and **PoissonCD**(x, λ) likewise.
-- tCD, ChiCD and FCD take (lower, upper, degrees of freedom).
+- tCD, ChiCD and FCD take (lower, upper, degrees of freedom). Their inverses take the **upper**-tail area: InvTCD(0.025, 9) = 2.262157163 is the 5% two-sided t critical value for 9 degrees of freedom, and InvChiCD(0.05, 2) = 5.991464547.
 
 For a probability with a picture and a choice of tails, use the [Distributions](distributions.md) tool.
 

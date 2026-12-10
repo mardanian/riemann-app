@@ -1,27 +1,249 @@
 ---
 title: "Python — write and run programs"
-description: "Riemann runs Python (MicroPython) programs on your phone, offline, with turtle graphics, pyplot-style plotting and pixel drawing. Full guide coming soon."
+description: "Riemann's Python tool: an editor with syntax colouring, a shell, files, input(), turtle graphics, matplotlib.pyplot-style plots and pixel drawing with lcdplot, with example programs for Newton–Raphson, a Monte Carlo estimate of π, a random walk, a Koch snowflake and the Mandelbrot set."
 ---
 
 # Python
 
-<span class="badge-soon">Full guide coming soon</span>
+Riemann includes a Python programming environment based on [MicroPython](https://micropython.org/), a compact implementation of the Python 3 language. Write a program in the editor, run it, see its output in the shell, and draw with turtle graphics, plots or single pixels. Open it with ++k-home++ ++k-frac++ (badge B). Screenshots on this page use the **Graphite** finish.
 
-Write and run Python programs on your phone with the built-in MicroPython interpreter. Nothing is downloaded and no internet is needed.
+Python is the one tool that uses your phone's own keyboard instead of the calculator keys. Above it is a bar of symbols that are slow to reach on a phone keyboard: **HOME** (back to the Home screen), `:` `(` `)` `[` `]` `=` `"` `#`, undo and redo (in the editor), a tab key (→|) for indentation, and ▲ ▼ to move between lines.
 
-Open it from Home with ++k-home++ ++k-frac++ (badge B).
+There are four tabs along the bottom of the display, **Editor**, **Shell**, **Files** and **Graph**: tap one to switch.
 
-## What it can do
+## The editor
 
-### Tabs
-- Editor: write and edit a program, with syntax colouring, using the phone keyboard; Run
-- Shell: output, and single lines typed at the >>> prompt
-- Files: several saved scripts; new, open, rename and delete
-- Graph: drawings from your programs
+The editor shows the open file with line numbers and syntax colouring: keywords, strings, numbers and comments each have their own colour. Type with the phone keyboard. Pressing Enter keeps the indentation of the line above, and adds four spaces after a line that ends in `:`.
 
-### Drawing
-- turtle graphics
-- matplotlib.pyplot-style plotting (a subset: plot, scatter, bar, hist, arrow, axis, grid, text, title and show)
-- lcdplot: pixel drawing on the calculator screen
+<figure class="shot" markdown>
+![The editor with montecarlo.py: lines 8 to 23 of a program using random.random, an if/else inside a for loop, print and plt.scatter; the file name at the bottom left and [Run] at the bottom right](../assets/shots/py-editor.webp){ width="720" height="783" loading=lazy }
+<figcaption markdown="span">The editor. Tap **[Run]** to run the file.</figcaption>
+</figure>
 
-Python is a trademark of the Python Software Foundation. Riemann uses MicroPython (MIT licence).
+Tap **[Run]** to save and run the program. Output goes to the Shell tab; if the program draws anything, the Graph tab opens when it finishes. Files are saved as you type.
+
+## Example: a Monte Carlo estimate of π
+
+Throw random points at the unit square; the fraction that land inside the quarter circle $x^2+y^2\le1$ is about $\frac{\pi}{4}$.
+
+```python
+# Estimate pi by throwing random points at a square
+import random
+import matplotlib.pyplot as plt
+
+n = 2000
+inside = 0
+xi, yi, xo, yo = [], [], [], []
+for i in range(n):
+    x = random.random()
+    y = random.random()
+    if x * x + y * y <= 1:
+        inside += 1
+        xi.append(x); yi.append(y)
+    else:
+        xo.append(x); yo.append(y)
+
+print("points inside:", inside, "of", n)
+print("pi is about", 4 * inside / n)
+plt.scatter(xi, yi, color="red")
+plt.scatter(xo, yo, color="blue")
+plt.axis([0, 1, 0, 1])
+plt.show()
+```
+
+<figure class="shot" markdown>
+![Scatter plot: red crosses inside the quarter circle, blue crosses in the top right corner outside it](../assets/shots/py-mc-graph.webp){ width="720" height="373" loading=lazy }
+<figcaption markdown="span">The Graph tab after the run. The drawing area is twice as wide as it is tall, so the quarter circle looks stretched.</figcaption>
+</figure>
+
+**[Back]** under the graph returns to the shell, which shows the printed output:
+
+<figure class="shot" markdown>
+![Shell: === RUN montecarlo.py ===, points inside: 1551 of 2000, pi is about 3.102](../assets/shots/py-mc-shell.webp){ width="720" height="340" loading=lazy }
+<figcaption markdown="span">One run's estimate. Your numbers will differ: the points are random.</figcaption>
+</figure>
+
+With 2000 points the estimate is usually within about 0.07 of π (its standard error is $4\sqrt{p(1-p)/n} \approx 0.037$ with $p = \frac{\pi}{4}$). Try n = 20000 to see it settle down.
+
+## The shell
+
+The Shell tab runs single lines of Python, like a scratch pad: type after `>>>` and press Enter, and the value of an expression is printed. Variables and functions from the last program are still there, so you can inspect them after a run. `_` is the last value. ▲ ▼ on the symbol bar step through the lines you typed before. **[Clear]** empties the shell.
+
+<figure class="shot" markdown>
+![Shell: [n*n for n in range(1, 11)] gives the first ten squares, sum(_) gives 385, math.factorial(20) gives 2432902008176640000, and 1/0 gives a red Traceback ending ZeroDivisionError: divide by zero](../assets/shots/py-shell.webp){ width="720" height="783" loading=lazy }
+<figcaption markdown="span">Lines typed in the shell. Whole numbers can be as large as you like.</figcaption>
+</figure>
+
+Errors are shown in red with a traceback: the file, the line number and the kind of error.
+
+## input()
+
+A program that calls `input()` waits for you: the status line shows **Waiting for input**, and what you type in the shell, ended with Enter, is returned to the program.
+
+```python
+# Newton-Raphson: square roots
+a = float(input("Square root of? "))
+x = a
+for i in range(1, 7):
+    x = x - (x * x - a) / (2 * x)
+    print(i, x)
+print("check:", x * x)
+```
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![Shell: === RUN newton.py ===, Square root of? with the cursor waiting](../assets/shots/py-input.webp){ width="720" height="783" loading=lazy }
+<figcaption markdown="span">The program waits at input().</figcaption>
+</figure>
+<figure class="shot" markdown>
+![After typing 2: the iterates 1.5, 1.4166666666666667, 1.4142156862745099, 1.4142135623746899, 1.4142135623730951, 1.414213562373095, and check: 1.9999999999999996](../assets/shots/py-newton.webp){ width="720" height="783" loading=lazy }
+<figcaption markdown="span">Newton–Raphson converging to √2.</figcaption>
+</figure>
+</div>
+
+The number of correct digits roughly doubles at each step, as expected for Newton–Raphson. The check is not exactly 2 because computers store decimals in binary, to about 16 significant figures.
+
+## Files
+
+The Files tab lists your programs with their lengths. Tap a file to select it and tap it again to open it in the editor. **[New]** makes a new file, **[Rename]** renames the selected one and **[Delete]** deletes it (after asking). Names are letters, digits and `_`, ending in `.py`. A program can `import` another of your files by name, so you can keep useful functions in one file.
+
+<figure class="shot" markdown>
+![Files: fourier.py, triangle.py, primes.py, dice.py, montecarlo.py, newton.py, koch.py, walk.py, mandel.py, forever.py, each with its number of lines; [New] [Rename] [Delete] at the bottom](../assets/shots/py-files.webp){ width="360" height="707" loading=lazy }
+<figcaption markdown="span">The Files tab. Riemann starts with four sample programs.</figcaption>
+</figure>
+
+## Drawing
+
+Three modules draw on the Graph tab. Each program starts with a clean drawing.
+
+### Plots: matplotlib.pyplot
+
+`import matplotlib.pyplot as plt` gives a subset of the familiar plotting functions: `plot(x, y)`, `scatter(x, y)`, `bar(x, heights)`, `hist(data)`, `arrow(x, y, dx, dy)`, `text(x, y, "label")`, `axis([xmin, xmax, ymin, ymax])` (or `axis("off")`), `grid(True)` and `show()`. Colours can be given as `color="red"` or as a format letter such as `"b"`, `"r"`, `"g"`, `"k"`.
+
+A random walk of 200 steps of ±1:
+
+```python
+import random
+import matplotlib.pyplot as plt
+
+pos = 0
+xs, ys = [0], [0]
+for step in range(1, 201):
+    pos += random.choice([-1, 1])
+    xs.append(step)
+    ys.append(pos)
+print("final position:", pos)
+print("furthest from 0:", max(abs(p) for p in ys))
+plt.plot(xs, ys, "b")
+plt.grid(True)
+plt.text(5, max(ys), "random walk")
+plt.show()
+```
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![A blue random-walk line from 0 to 200 steps, wandering between about −12 and 10, with grid lines](../assets/shots/py-walk.webp){ width="720" height="373" loading=lazy }
+<figcaption markdown="span">One random walk.</figcaption>
+</figure>
+<figure class="shot" markdown>
+![Shell: final position: −4, furthest from 0: 12](../assets/shots/py-walk-shell.webp){ width="720" height="340" loading=lazy }
+<figcaption markdown="span">Its printed summary.</figcaption>
+</figure>
+</div>
+
+For a walk of n steps, the final position has mean 0 and standard deviation $\sqrt{n}$, about 14 for 200 steps: run it several times and compare.
+
+### Turtle graphics
+
+`import turtle` gives turtle graphics: `forward`, `backward`, `left`, `right`, `goto`, `penup`, `pendown`, `pencolor`, `pensize`, `circle`, `dot`, `write`, `setheading`, `home`, `position`, `heading`, `hideturtle` and more. The turtle starts at (0, 0) in the middle of the screen, facing right; the screen runs from about −192 to 192 across and −96 to 96 up.
+
+A Koch snowflake, drawn by a recursive function:
+
+```python
+import turtle
+
+def koch(length, depth):
+    if depth == 0:
+        turtle.forward(length)
+    else:
+        for angle in (60, -120, 60, 0):
+            koch(length / 3, depth - 1)
+            turtle.left(angle)
+
+turtle.speed(0)
+turtle.penup()
+turtle.goto(-75, 43)
+turtle.pendown()
+for side in range(3):
+    koch(150, 3)
+    turtle.right(120)
+turtle.hideturtle()
+```
+
+<figure class="anim" markdown>
+<video autoplay loop muted playsinline preload="metadata" width="720" height="874" poster="../../assets/video/py-run-poster.webp" aria-label="Animation: on the Files tab koch.py is tapped twice to open it in the editor, [Run] is tapped, the Graph tab shows the Koch snowflake, and [Back] returns to the shell"><source src="../assets/video/py-run.mp4" type="video/mp4"></video>
+<img class="rm-poster" src="../assets/video/py-run-poster.webp" alt="Animation: on the Files tab koch.py is tapped twice to open it in the editor, [Run] is tapped, the Graph tab shows the Koch snowflake, and [Back] returns to the shell" width="720" height="874" loading="lazy">
+<figcaption markdown="span">Open a file, run it, see the drawing, and go back to the shell.</figcaption>
+</figure>
+
+<figure class="shot" markdown>
+![A Koch snowflake of depth 3 drawn in black](../assets/shots/py-koch.webp){ width="720" height="373" loading=lazy }
+<figcaption markdown="span">The Koch snowflake. Each level multiplies the perimeter by $\frac43$.</figcaption>
+</figure>
+
+### Pixels: lcdplot
+
+`from lcdplot import *` draws single pixels on a 384 × 192 screen, with (0, 0) at the top left: `set_pixel(x, y, color)`, `get_pixel(x, y)`, `draw_string(x, y, "text", color, size)` (size `"small"`, `"medium"` or `"large"`), `clear_screen()` and `show_screen()`. Colours are (red, green, blue) tuples from 0 to 255.
+
+The Mandelbrot set, using Python's complex numbers:
+
+```python
+from lcdplot import *
+
+clear_screen()
+for px in range(0, 384, 2):
+    for py in range(0, 192, 2):
+        c = complex(-2.2 + px * 3.0 / 384, -0.75 + py * 1.5 / 192)
+        z = 0
+        n = 0
+        while abs(z) <= 2 and n < 30:
+            z = z * z + c
+            n += 1
+        if n == 30:
+            set_pixel(px, py, (0, 0, 0))
+            set_pixel(px + 1, py, (0, 0, 0))
+            set_pixel(px, py + 1, (0, 0, 0))
+            set_pixel(px + 1, py + 1, (0, 0, 0))
+        elif n > 4:
+            set_pixel(px, py, (40, 90, 200))
+draw_string(4, 4, "Mandelbrot", (200, 0, 0), "small")
+show_screen()
+```
+
+<figure class="shot" markdown>
+![The Mandelbrot set in black on the pixel screen, with a blue halo of points that escape slowly, and the label Mandelbrot in red](../assets/shots/py-mandel.webp){ width="720" height="373" loading=lazy }
+<figcaption markdown="span">The Mandelbrot set: the points c for which $z \mapsto z^2 + c$ stays bounded.</figcaption>
+</figure>
+
+## Stopping a program
+
+While a program runs, the status line says **Running…** and **[Stop]** appears. Tap **[Stop]** to interrupt it: the program gets a `KeyboardInterrupt`, and the traceback shows the line it was on. A program that runs for more than five minutes without waiting for input is stopped for you.
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![The shell with === RUN forever.py === and, at the bottom, [Stop] Running…](../assets/shots/py-running.webp){ width="360" height="657" loading=lazy }
+<figcaption markdown="span">A program that never ends: tap [Stop].</figcaption>
+</figure>
+<figure class="shot" markdown>
+![Traceback (most recent call last): File "forever.py", line 4, in module; KeyboardInterrupt](../assets/shots/py-stopped.webp){ width="720" height="340" loading=lazy }
+<figcaption markdown="span">After [Stop].</figcaption>
+</figure>
+</div>
+
+## What is included
+
+The interpreter supports the core Python 3 language: whole numbers of any size, floats, complex numbers, strings and f-strings, lists, tuples, dictionaries and sets, `if`/`while`/`for`, functions (with default and keyword arguments, `*args`, `lambda` and closures), classes and exceptions. The modules `math`, `cmath`, `random`, `collections`, `turtle`, `matplotlib.pyplot` and `lcdplot` are built in.
+
+It is not a full desktop Python: there is no `open()` (programs cannot read or write files), no network, and only the modules above. Some details of error messages and of the standard library differ from desktop Python, as they do in any MicroPython.
+
+<small>Python is a trademark of the Python Software Foundation. MicroPython is copyright Damien P. George and contributors and is used under the MIT licence; see Settings › About Riemann › Licences.</small>

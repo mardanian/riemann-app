@@ -135,7 +135,7 @@ The calculator keeps a history of your calculations.
 
 ## Settings
 
-Open Settings with ++k-shift+k-home++, or with the **Settings** tool on page 2 of Home.
+Open Settings with ++k-shift+k-home++, or with the **Settings** tool on page 2 of Home. The [Settings guide](../tools/settings.md) explains each one with an example.
 
 <figure class="shot" markdown>
 ![The Settings menu: Angle Radian, Complex Mode Real, Display Norm1, Input/Output Math, Fraction Result d/c, √π Result On, ×10ⁿ Key, S⇔D Key Toggle, Finish Forest, About Riemann](../assets/shots/gs-settings.webp){ width="720" height="473" loading=lazy }
@@ -180,7 +180,7 @@ Open Settings with ++k-shift+k-home++, or with the **Settings** tool on page 2 o
 
 ++k-tools++ opens the current tool's own menu. In the Calculator it has Prime Factorization, Delete Line, Delete All and m×n (to type a matrix or vector).
 
-++k-var++ inserts stored values: Alpha (A–Z), Function (y1–y20 from Graphs), Vector, Matrix and List.
+++k-var++ inserts stored values: Alpha (A–Z), Function (y1–y20 from Graphs), Vector, Matrix and List. The [Data](../tools/data.md) tool shows them all.
 
 <figure class="anim" markdown>
 <video autoplay loop muted playsinline preload="metadata" width="720" height="474" poster="../assets/video/gs-menu-poster.webp" aria-label="Animation: in the Calculator, TOOLS opens the Tools menu, BACK closes it, CATALOG opens the Catalog, the selection moves down to Distribution and OK opens its list of functions"><source src="../assets/video/gs-menu.mp4" type="video/mp4"></video>

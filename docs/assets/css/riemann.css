@@ -114,6 +114,8 @@
 .rm-tagline { font-size: 1.05rem; color: var(--rm-muted); margin-top: 0; }
 .md-typeset .rm-play { display: inline-block; padding: 0.55em 1.2em; border-radius: 0.6em; background: var(--rm-amber); color: #2a1a05 !important; font-weight: 700; margin: 0.4rem 0.6rem 0.4rem 0; }
 .md-typeset .rm-play:hover { filter: brightness(1.06); }
+.md-typeset .rm-play--soon { cursor: default; opacity: 0.85; user-select: none; }
+.md-typeset .rm-play--soon:hover { filter: none; }
 .md-typeset .rm-secondary { display: inline-block; padding: 0.55em 1.2em; border-radius: 0.6em; border: 1px solid var(--md-typeset-a-color); font-weight: 600; }
 .rm-gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.8rem; margin: 1rem 0; }
 .md-typeset .rm-gallery img { border-radius: 0.6rem; width: 100%; height: auto; box-shadow: 0 0.15rem 0.6rem rgba(0,0,0,0.2); }

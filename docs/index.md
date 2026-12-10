@@ -1,6 +1,6 @@
 ---
 title: "Offline graphing calculator for Android"
-description: "Riemann is an offline graphing calculator for Android with exact fractions and surds, graphs, statistics, distributions, equations, 3D graphs and Python. No ads, no account, no data collected."
+description: "Riemann is an offline graphing calculator for Android with exact fractions and surds, graphs, statistics, distributions, equations, a spreadsheet, 3D graphs, geometry, finance and Python. No ads, no account, no data collected."
 hide:
   - navigation
   - toc
@@ -14,8 +14,9 @@ hide:
 
 <p class="rm-tagline">A full scientific and graphing calculator for Android, with physical-style keys and textbook maths. It works offline, with no ads, no account and no data collection.</p>
 
-<!-- TODO: replace # with the Google Play listing URL once the app is published. -->
-<a class="rm-play" href="#" title="Google Play link coming soon">Get it on Google Play</a>
+<!-- TODO: when the app is published, replace this span with
+     <a class="rm-play" href="(Google Play listing URL)">Get it on Google Play</a> -->
+<span class="rm-play rm-play--soon" role="note" aria-disabled="true">Coming soon to Google Play</span>
 <a class="rm-secondary" href="getting-started/">Read the guide</a>
 </div>
 </div>
@@ -55,8 +56,28 @@ Normal, binomial, Poisson, geometric, hypergeometric, t, χ² and F: probabiliti
 Simultaneous equations with up to four unknowns, polynomials up to degree 6, and a solver for any equation. [Equations guide](tools/equations.md)
 </div>
 <div class="rm-feature" markdown>
-### And much more
-Spreadsheet, sequences, inequalities, conics, 3D graphs, Python, geometry, probability simulations, finance, base-n and a periodic table. [All tools](tools/index.md)
+### Spreadsheet and data
+A grid of cells with formulas, fill and sort, statistics and regressions from ranges, and charts. Lists, matrices and variables in one place. [Spreadsheet guide](tools/spreadsheet.md) · [Data](tools/data.md)
+</div>
+<div class="rm-feature" markdown>
+### Sequences, inequalities and conics
+Recurrence relations with tables and cobweb graphs, polynomial inequalities on a number line, and the foci, asymptotes and eccentricity of conics. [Sequences](tools/sequences.md) · [Inequalities](tools/inequalities.md) · [Conics](tools/conics.md)
+</div>
+<div class="rm-feature" markdown>
+### 3D graphs
+Rotatable surfaces z = f(x, y), cross sections, spheres, planes and lines, and the line where two planes meet. [3D Graphs guide](tools/3d-graphs.md)
+</div>
+<div class="rm-feature" markdown>
+### Python
+An editor, a shell and files, with turtle graphics, plots and pixel drawing, based on MicroPython. [Python guide](tools/python.md)
+</div>
+<div class="rm-feature" markdown>
+### Geometry and probability
+Dynamic constructions you can drag, measurements and transformations; simulated coins, dice, spinners and cards against theory. [Geometry](tools/geometry.md) · [Probability](tools/probability.md)
+</div>
+<div class="rm-feature" markdown>
+### Finance, programming and reference
+Loans, savings, NPV and IRR, depreciation and bonds; binary, hex and logic; the periodic table and physical constants. [Finance](tools/finance.md) · [Programmer](tools/programmer.md) · [Reference](tools/reference.md)
 </div>
 </div>
 
