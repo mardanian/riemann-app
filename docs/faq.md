@@ -47,7 +47,7 @@ Yes: Settings › About Riemann › Help.
 
 ## How do I contact support?
 
-Email <span class="em" data-u="yshah2k13" data-d="gmail.com">yshah2k13 [at] gmail [dot] com</span>. Please say which phone and Android version you use and what you were doing when the problem happened.
+Email <span class="em" data-u="support" data-d="riemann-calc.app">support [at] riemann-calc [dot] app</span>. Please say which phone and Android version you use and what you were doing when the problem happened.
 
 ## Legal
 

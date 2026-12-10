@@ -45,4 +45,4 @@ If this policy changes (for example, if an optional feature ever needs data), th
 
 ## Contact
 
-Questions about this policy: <span class="em" data-u="yshah2k13" data-d="gmail.com">yshah2k13 [at] gmail [dot] com</span>
+Questions about this policy: <span class="em" data-u="support" data-d="riemann-calc.app">support [at] riemann-calc [dot] app</span>

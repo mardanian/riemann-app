@@ -45,4 +45,4 @@ These terms are governed by the law of England and Wales. If you live elsewhere 
 
 ## Contact
 
-Questions about these terms: <span class="em" data-u="yshah2k13" data-d="gmail.com">yshah2k13 [at] gmail [dot] com</span>
+Questions about these terms: <span class="em" data-u="support" data-d="riemann-calc.app">support [at] riemann-calc [dot] app</span>
