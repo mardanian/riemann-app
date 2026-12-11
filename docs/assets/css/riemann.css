@@ -137,3 +137,15 @@
 .md-typeset figure .rm-poster { display: none; width: 100%; max-width: 520px; margin: 0 auto; }
 @media (max-width: 600px) { .rm-gallery { grid-template-columns: repeat(2, 1fr); } }
 .md-typeset .katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.2em 0; }
+
+/* Animations: tap to play/pause; a play button when paused (blocked
+   autoplay on iOS, or reduced motion). */
+.video-wrap { position: relative; display: inline-block; max-width: 100%; cursor: pointer; }
+.video-wrap video { display: block; max-width: 100%; height: auto; }
+.video-play {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  width: 64px; height: 64px; border-radius: 50%; border: 0;
+  background: rgba(20, 22, 24, 0.72); color: #fff; font-size: 26px; line-height: 64px;
+  padding-left: 6px; display: none; cursor: pointer;
+}
+.video-wrap.paused .video-play { display: block; }

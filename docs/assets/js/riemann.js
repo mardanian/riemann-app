@@ -29,13 +29,48 @@
         } catch (err) { /* leave the TeX source visible */ }
       });
     }
-    // Animations: no autoplay for people who ask for reduced motion.
-    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      document.querySelectorAll("video[autoplay]").forEach(function (v) {
-        v.pause();
-        v.removeAttribute("autoplay");
+    // Animations. Pages arrive by instant navigation (innerHTML), and then
+    // Safari ignores the muted/autoplay attributes, so set the properties
+    // and start playback ourselves. When the browser still refuses (iOS Low
+    // Power Mode) or the reader asks for reduced motion, show a play button:
+    // tapping a video plays or pauses it.
+    var reduce = window.matchMedia &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    document.querySelectorAll("video").forEach(function (v) {
+      if (v.dataset.ready) return;
+      v.dataset.ready = "1";
+      v.muted = true;
+      v.defaultMuted = true;
+      v.playsInline = true;
+      v.setAttribute("playsinline", "");
+      v.loop = true;
+      var wrap = document.createElement("span");
+      wrap.className = "video-wrap";
+      v.parentNode.insertBefore(wrap, v);
+      wrap.appendChild(v);
+      var btn = document.createElement("button");
+      btn.className = "video-play";
+      btn.type = "button";
+      btn.setAttribute("aria-label", "Play animation");
+      btn.textContent = "▶";
+      wrap.appendChild(btn);
+      function show(paused) { wrap.classList.toggle("paused", paused); }
+      function play() {
+        var p = v.play();
+        if (p && p.catch) p.then(function () { show(false); }, function () { show(true); });
+        else show(false);
+      }
+      wrap.addEventListener("click", function () {
+        if (v.paused) play(); else { v.pause(); show(true); }
       });
-    }
+      if (reduce) {
+        v.removeAttribute("autoplay");
+        v.pause();
+        show(true);
+      } else {
+        play();
+      }
+    });
   }
   if (window.document$ && window.document$.subscribe) {
     window.document$.subscribe(setup);
