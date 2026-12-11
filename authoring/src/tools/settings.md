@@ -1,6 +1,6 @@
 ---
 title: Settings — angle, display, input and finish
-description: Every Riemann setting explained with an example: angle unit, complex mode, Norm, Fix and Sci display, Math or Line input, fraction results, √π results, the ×10ⁿ and S⇔D keys, finishes and display style.
+description: Every Riemann setting explained with an example: angle unit, complex mode, Norm, Fix and Sci display, Math or Line input, fraction results, √π results, the ×10ⁿ and S⇔D keys, finishes, display style and digit grouping.
 ---
 
 # Settings
@@ -89,10 +89,16 @@ All three give the same answer; choose the one that matches how you like to read
 
 **Finish** is the colour theme of the whole app: **Forest**, **Graphite** (the default), **Ivory**, **Modern Light** or **Modern Dark**. On Forest, Graphite and Ivory, page 2 of Settings also has **Display Style**: **Sharp** (smooth text) or **Classic LCD** (a pixel font). The Modern finishes are always sharp. See [Finishes and display style](../getting-started/index.md#finishes-and-display-style) for pictures of each.
 
+## 10 Digit Grouping
+
+**On (1,234)** (the default) writes the whole-number part of answers with a comma every three digits: 1234567 × 8 is 9,876,536 and −12345 is −12,345. **Off** writes 9876536 and −12345. This setting toggles directly when you choose it. It is the last item on page 1 of Settings, below Finish and with no number key: select it with {{DOWN}} and press {{OK}}.
+
+Grouping applies to answers only. Numbers you type are never grouped, the decimal digits are left alone (1,234,567.891), and hexadecimal, binary and other Programmer results, scientific form and ENG notation are not grouped. When you insert a result into the line with History › **Insert result**, or copy it, the commas are left out, because the comma key separates arguments in input. In a list, the group commas look like the list's own, so {1,234, 5} is the list 1234 and 5; switch grouping off if that is confusing.
+
 ## About Riemann
 
 Page 2 of Settings ({{UP}} from Angle goes straight there) has **Help**, which opens this guide in the app, and **About Riemann**: the version number, a feedback address, **Licences** for the open-source parts of the app, and a **Help** button. Tap **‹ BACK** to return.
 
 ## Resetting
 
-There is no single "reset settings" item: change each one back. The defaults are Radian, Real, Norm1, Math, d/c, √π On, ×10□, Toggle and Graphite (Sharp). To clear stored values rather than settings, use {{SHIFT AC}} › **Everything** in the Calculator, or the [Data](data.md) tool.
+There is no single "reset settings" item: change each one back. The defaults are Radian, Real, Norm1, Math, d/c, √π On, ×10□, Toggle, Graphite (Sharp) and Digit Grouping On. To clear stored values rather than settings, use {{SHIFT AC}} › **Everything** in the Calculator, or the [Data](data.md) tool.

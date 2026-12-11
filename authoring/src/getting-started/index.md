@@ -131,6 +131,7 @@ Open Settings with {{SHIFT HOME}}, or with the **Settings** tool on page 2 of Ho
 | ×10ⁿ Key | how the ×10ⁿ key is entered: as a power, a function, or with a box |
 | S⇔D Key | Toggle (switch exact/decimal) or Format menu |
 | Finish | the colour theme (below) |
+| Digit Grouping | On: answers like 1,234,567; Off: 1234567 |
 | About Riemann | version, licences and in-app help |
 | Display Style | Sharp or Classic LCD (page 2 of Settings) |
 

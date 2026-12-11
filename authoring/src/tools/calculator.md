@@ -48,6 +48,8 @@ Surds and π stay exact too: $\sqrt{50}$ gives $5\sqrt2$ and $2\sin^{-1}(1)$ giv
 
 To always get mixed numbers, set Settings › Fraction Result to **ab/c**. To turn off exact surds and π, set **√π Result** to Off.
 
+Long answers are written with a comma every three digits (1234567 × 8 is 9,876,536). Turn this off with Settings › **Digit Grouping**. The commas are for reading only: they are left out when you copy a result or insert it into the line.
+
 ## Line input
 
 In Settings › Input/Output › **Line**, everything is typed on one line. {{FRAC}} types the ⌟ sign, so $\frac34$ is `3⌟4`. Fraction answers are shown with ⌟, and roots and π give decimals.
