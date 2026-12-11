@@ -124,7 +124,7 @@ All three give the same answer; choose the one that matches how you like to read
 
 ## About Riemann
 
-Page 2 of Settings (++k-up++ from Angle goes straight there) opens **About Riemann**: the version number, a feedback address, **Licences** for the open-source parts of the app, and a short in-app **Help**. Tap **‹ BACK** to return.
+Page 2 of Settings (++k-up++ from Angle goes straight there) has **Help**, which opens this guide in the app, and **About Riemann**: the version number, a feedback address, **Licences** for the open-source parts of the app, and a **Help** button. Tap **‹ BACK** to return.
 
 ## Resetting
 

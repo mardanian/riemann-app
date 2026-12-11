@@ -42,7 +42,7 @@ The keyboard has four areas, from top to bottom.
 | ++k-alpha++ | The next key press uses the key's <span class="leg-alpha">blue</span> legend: the letters A–Z, Ans, a space and a quote mark. SHIFT then ALPHA is **A-LOCK**, which keeps ALPHA on for typing several letters. |
 | ++k-var++ | Inserts a variable (A–Z), a graph function (y1…y20), a vector, a matrix or a list. |
 | ++k-catalog++ | Lists every function and symbol by category (see [below](#catalog-and-tools)). |
-| ++k-tools++ | Opens the menu of the tool you are in. Each tool has its own TOOLS menu. |
+| ++k-tools++ | Opens the menu of the tool you are in. Each tool has its own TOOLS menu; its last item, **Help**, opens this guide at that tool's page. <span class="leg-shift">SHIFT</span> + TOOLS (HELP) does the same from any screen. |
 | ++k-sd++ | Switches an answer between exact form (fraction, surd, π) and decimal. <span class="leg-shift">SHIFT</span> + S⇔D (convert) opens the Format menu. |
 
 ### 3. Function keys
@@ -94,7 +94,7 @@ The **status line** at the top of the display shows what is on: **S** (SHIFT), *
 <figcaption markdown="span">Moving around Home, switching pages and opening a tool.</figcaption>
 </figure>
 
-The tools are: **Calculator**, **Graphs**, **Statistics**, **Distributions**, **Spreadsheet**, **Sequences**, **Equations**, **Inequalities**, **Conics**, **3D Graphs**, **Python**, **Programmer**, and on page 2 **Probability**, **Finance**, **Geometry**, **Reference**, **Data** (a browser for stored variables, lists, matrices and functions) and **Settings**. See [all tools](../tools/index.md).
+The tools are: **Calculator**, **Graphs**, **Statistics**, **Distributions**, **Spreadsheet**, **Sequences**, **Equations**, **Inequalities**, **Conics**, **3D Graphs**, **Python**, **Programmer**, and on page 2 **Probability**, **Finance**, **Geometry**, **Reference**, **Data** (a browser for stored variables, lists, matrices and functions) and **Settings**, then **Help**, this guide in the app. See [all tools](../tools/index.md).
 
 <figure class="shot" markdown>
 ![Page 2 of the Home screen: Probability, Finance, Geometry, Reference, Data and Settings](../assets/shots/gs-home2.webp){ width="720" height="473" loading=lazy }
@@ -178,7 +178,7 @@ Open Settings with ++k-shift+k-home++, or with the **Settings** tool on page 2 o
 
 ++k-catalog++ lists every function and symbol, grouped by category: Function Analysis (derivatives, integrals, Σ, Π, solve, min and max), Probability, Distribution, Numeric Calculation, Exponent & Logarithm, Hyperbolic, Complex Number, Matrix & Vector, List, Statistics (results such as x̄, σx and the regression coefficients a, b, r), Unit Conversions and Other. Choose a category, then a function, and it is typed into the line.
 
-++k-tools++ opens the current tool's own menu. In the Calculator it has Prime Factorization, Delete Line, Delete All and m×n (to type a matrix or vector).
+++k-tools++ opens the current tool's own menu. In the Calculator it has Prime Factorization, Delete Line, Delete All, m×n (to type a matrix or vector) and Help: Calculator.
 
 ++k-var++ inserts stored values: Alpha (A–Z), Function (y1–y20 from Graphs), Vector, Matrix and List. The [Data](../tools/data.md) tool shows them all.
 

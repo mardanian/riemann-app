@@ -7,7 +7,7 @@ description: "Riemann's Python tool: an editor with syntax colouring, a shell, f
 
 Riemann includes a Python programming environment based on [MicroPython](https://micropython.org/), a compact implementation of the Python 3 language. Write a program in the editor, run it, see its output in the shell, and draw with turtle graphics, plots or single pixels. Open it with ++k-home++ ++k-frac++ (badge B). Screenshots on this page use the **Graphite** finish.
 
-Python is the one tool that uses your phone's own keyboard instead of the calculator keys. Above it is a bar of symbols that are slow to reach on a phone keyboard: **HOME** (back to the Home screen), `:` `(` `)` `[` `]` `=` `"` `#`, undo and redo (in the editor), a tab key (→|) for indentation, and ▲ ▼ to move between lines.
+Python is the one tool that uses your phone's own keyboard instead of the calculator keys. Above it is a bar of symbols that are slow to reach on a phone keyboard: **HOME** (back to the Home screen), **HELP** (this page, in the app), `:` `(` `)` `[` `]` `=` `"` `#`, undo and redo (in the editor), a tab key (→|) for indentation, and ▲ ▼ to move between lines.
 
 There are four tabs along the bottom of the display, **Editor**, **Shell**, **Files** and **Graph**: tap one to switch.
 

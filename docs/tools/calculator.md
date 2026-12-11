@@ -298,6 +298,7 @@ Binary, octal and hexadecimal are in their own tool, [Programmer](programmer.md)
 2. **Delete Line**: removes the history line you have selected with ++k-up++.
 3. **Delete All**: clears the history.
 4. **m×n (matrix/vector)**: types an empty matrix or vector of the size you choose.
+5. **Help: Calculator**: opens this page in the app (++k-shift+k-tools++ does the same).
 
 <figure class="shot" markdown>
 ![Prime Factorization of 360: 2³ × 3² × 5](../assets/shots/calc-prime.webp){ width="720" height="473" loading=lazy }

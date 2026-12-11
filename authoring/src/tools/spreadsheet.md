@@ -1,0 +1,152 @@
+---
+title: Spreadsheet — cells, formulas, statistics and charts
+description: How to use Riemann's Spreadsheet: type numbers and formulas with cell references and ranges, fill down, sort, select ranges, calculate statistics and regressions from cells, draw column charts and scatter plots, and send columns to lists.
+---
+
+# Spreadsheet
+
+A grid of cells, 26 columns (A–Z) by 999 rows, that hold numbers, text or formulas. Formulas use cell references such as A1 and ranges such as A1:C1, and recalculate when a cell they use changes. Open it with {{HOME}} {{5}}. Screenshots on this page use the **Graphite** finish.
+
+The Spreadsheet has three tabs: **Sheet** (the grid), **Chart** and **Results** (statistics); switch with {{TABL}} {{TABR}}. The top line shows the selected cell and its contents; the line at the bottom says what the keys do.
+
+## Moving around and typing
+
+Move the cursor with the arrow keys; {{PGUP}} {{PGDN}} move a screenful. {{TOOLS}} › **Jump** goes to a cell by name, or to the top or bottom row or the first or last column.
+
+To fill a cell, just start typing a number: a box opens for the cell. Press {{=}} to store it; the cursor then moves down to the next cell (Setup can make it move right instead), so a column of numbers is quick to type.
+
+@shot sheet-typing | Typing 64 into cell A1: a box titled A1 = holds 64; the hint line reads ALPHA letter+digits: A1, SHIFT , : range, ALPHA = : Sum( | Typing into A1.
+
+- {{OK}} edits the selected cell, keeping what is there.
+- {{DEL}} clears the selected cell (or the selected range).
+- {{UNDO}} takes back the last change to the sheet.
+- {{BACK}} returns to Home; your sheet is kept.
+
+### Formulas
+
+Press {{=}} on an empty cell to start a formula, or type one that contains a cell reference. In the box:
+
+- {{ALPHA}} and a letter, then digits, type a reference: {{ALPHA x}} {{1}} is A1, {{ALPHA SQRT}} {{1}} is C1 (the blue letters on the keys).
+- {{SHIFT ,}} types the range colon, as in A1:C1.
+- {{ALPHA =}} types **Sum(**.
+- Any calculator function works, including the list functions in {{CATALOG}} {{9}}: a range in a formula acts as a list, so **Mean**(A1:C1), **Max**(A1:A20) and **StdDev**(B1:B30) all work.
+
+With the phone keyboard you can type text labels as well: tap ⌨ at the right of the input line and type, for example "Test 1", or a formula starting with =, such as =SUM(A1:A3). While you type a formula this way, tap or drag across cells to insert their references. The row above the phone keyboard has ◀ ▶, ▲ ▼ (confirm and move), UNDO, OK and CALC (back to the calculator keys). Text cells are skipped by ranges.
+
+## Example: a grade book
+
+Six students sat three tests (marks out of 100). Find each student's mean mark, then the class average and spread.
+
+| Student | Test 1 | Test 2 | Test 3 |
+|---|---|---|---|
+| 1 | 64 | 71 | 68 |
+| 2 | 82 | 77 | 85 |
+| 3 | 55 | 62 | 58 |
+| 4 | 90 | 88 | 93 |
+| 5 | 73 | 69 | 75 |
+| 6 | 47 | 58 | 61 |
+
+1. Clear the sheet: {{TOOLS}} {{1}} {{9}} (Edit › Clear all), then {{1}} to confirm.
+2. In A1, type the Test 1 column: {{64}} {{=}} {{82}} {{=}} {{55}} {{=}} {{90}} {{=}} {{73}} {{=}} {{47}} {{=}}. Go back up to row 1 and {{RIGHT}} to B1, and type Test 2 the same way, then Test 3 in column C.
+3. In D1, type the formula for the first student's mean: {{=}} {{CATALOG}} {{9}} {{4}} {{ALPHA x}} {{1}} {{SHIFT ,}} {{ALPHA SQRT}} {{1}} {{)}} {{=}}. D1 shows 67.666…
+
+@shot sheet-formula | Cell D1 being given the formula =Mean(A1:C1); columns A, B and C hold the six students' marks | The formula =Mean(A1:C1) in D1.
+
+4. **Fill down**: with the cursor on D1, press {{SHIFT 0}} to start a range, {{DOWN}} five times to reach D6, then {{TOOLS}} {{1}} {{1}} (Edit › Fill down). The formula is copied down, and its references move with it: D6 holds =Mean(A6:C6).
+
+@video sheet-fill | Animation: SHIFT 0 starts a range at D1, the down arrow extends it to D6, TOOLS opens the menu, Edit and Fill down copy the formula so D1 to D6 show each student's mean | Selecting D1:D6 and filling the formula down.
+
+@row
+@shot sheet-select | D1:D6 selected: the range is shaded and the top line shows D1:D6; the hint reads Range: ◀▶▲▼ extend, BACK cancel, TOOLS | A range from D1 to D6.
+@shot sheet-filled | Column D now holds the means 67.666…, 81.333…, 58.333…, 90.333…, 72.333…, 55.333…; D6 shows =Mean(A6:C6) | After Fill down.
+@endrow
+
+5. **Statistics**: with D1:D6 still selected (select it again if not), choose {{TOOLS}} {{6}} {{1}} (Statistics › 1-Variable). The Results tab shows the mean of the six means, x̄ = 70.89, with σx = 12.24 and sx = 13.41; scroll with {{DOWN}} for the median and quartiles.
+
+@row
+@shot sheet-stats-menu | The Statistics menu: 1-Variable, 2-Variable, Regression, Histogram (1-Var), Scatter plot (2-Var), Data ranges, Column chart | {{TOOLS}} {{6}}: Statistics.
+@shot sheet-1var | Results: x̄ = 70.88888889, Σx = 425.3333333, Σx² = 31050.66667, σx = 12.24240757, sx = 13.41088557, n = 6, minX = 55.33333333 | 1-Variable statistics of D1:D6.
+@endrow
+
+6. **Chart**: select D1:D6 again and choose {{TOOLS}} {{6}} {{7}} (Column chart). The Chart tab shows one bar per student. {{LEFT}} {{RIGHT}} change the column charted; {{=}} goes back to the sheet.
+
+@shot sheet-column-chart | Column chart of column D: six bars, the tallest for student 4 at about 90 and the shortest for student 6 at about 55 | The students' means as a column chart.
+
+The answers check by hand: student 1's mean is $\frac{64+71+68}{3}=\frac{203}{3}=67.67$, and the class mean is $\frac{425.33}{6}=70.89$.
+
+## Statistics and regression from cells
+
+{{TOOLS}} {{6}} (**Statistics**) works on the selected range:
+
+| Choice | Uses |
+|---|---|
+| 1-Variable | one column of data; a second selected column is used as frequencies |
+| 2-Variable | two columns, x then y (a third column is frequencies) |
+| Regression | the same two columns, with any of the regression models of [Statistics](statistics.md) |
+| Histogram (1-Var) | one column |
+| Scatter plot (2-Var) | two columns |
+| Column chart | one column |
+
+If nothing is selected, the cells in **Data ranges** are used. {{TOOLS}} {{6}} {{6}} lists **X cells**, **Y cells** and **Frequency**; choose one and a box opens with the current range selected. Type the new range, such as {{ALPHA x}} {{1}} {{SHIFT ,}} {{ALPHA x}} {{6}} for A1:A6, and press {{=}}. A Frequency of 1 means every value counts once.
+
+@row
+@shot sheet-ranges | Data ranges: X cells A1:A7, Y cells B1:B7, Frequency 1 | {{TOOLS}} {{6}} {{6}}: Data ranges.
+@shot sheet-ranges-prompt | A box titled X cells (A1:A7) holding A1:A7, selected | Editing X cells.
+@endrow
+
+**Example.** Is a good Test 1 mark a sign of a good Test 2 mark? Select A1:B6 ({{SHIFT 0}} on A1, {{RIGHT}}, then {{DOWN}} five times) and choose {{TOOLS}} {{6}} {{3}} {{1}} (Regression › Linear Reg ax+b):
+
+@row
+@shot sheet-reg | Linear Reg (ax+b): y = 0.6307x + 27.63, a = 0.6306882287, b = 27.63118967, r = 0.9558332404, r² = 0.9136171835, MSe = 12.5003134 | The regression line of Test 2 on Test 1.
+@shot sheet-reg-plot | Scatter plot of Test 2 against Test 1 with the red regression line | {{TABL}}: the scatter plot with the line.
+@endrow
+
+The correlation is strong ($r = 0.956$); the line predicts a Test 2 mark of $0.6307\times 70+27.63 \approx 72$ for a student who scored 70 in Test 1.
+
+## The TOOLS menu
+
+@shot sheet-menu | The Spreadsheet menu: Edit, Select, Insert / Delete, Jump, Sequence, Statistics, Store / Recall, Recalculate, Setup | {{TOOLS}} on the Sheet tab.
+
+| Menu | Items |
+|---|---|
+| 1 Edit | Fill down, Fill right, Copy, Cut, Paste, Sort ascending, Sort descending, Clear, Clear all |
+| 2 Select | Range (the same as {{SHIFT 0}}), Column, Row, All, Cancel selection |
+| 3 Insert / Delete | Insert row, Insert column, Delete row, Delete column (references in formulas move to follow) |
+| 4 Jump | Go to cell, Move to the Top Row, Bottom Row, First Column, Last Column |
+| 5 Sequence | fill cells from a formula: Expression, Variable, Start, End, Increment, 1st Cell, then Execute |
+| 6 Statistics | above |
+| 7 Store / Recall | Store to List, Matrix or Vector; Recall List, Matrix or Vector into the sheet |
+| 8 Recalculate | recalculate every formula now |
+| 9 Setup | Auto Recalculation (On/Off), Cursor Moves (Down/Right) |
+
+**Copy and paste**: select a cell or range, choose Edit › Copy (or Cut), move to where it should go and press {{OK}} to paste. Formulas are pasted with their references moved, as with Fill.
+
+**Sort** sorts the numbers in the selected column (or the cursor's column).
+
+**Sequence** fills cells from a formula in one variable, from Start to End in steps of Increment, starting at the 1st Cell (the cursor's cell unless you change it). Choose an item with its number: a box opens with the current value selected, so typing replaces it. **Execute** fills the cells, down a column (or along a row if Cursor Moves is Right).
+
+For example, to list the first ten square numbers in column F: put the cursor on F1, choose {{TOOLS}} {{5}}, then {{1}} (Expression) and type {{x}} {{SQ}} {{=}}; Variable X, Start 1, End 10 and Increment 1 are already set. Choose {{7}} (Execute).
+
+@row
+@shot sheet-seq-prompt | The Expression box over the sheet, holding x+1, selected | {{TOOLS}} {{5}} {{1}}: the old expression is selected.
+@shot sheet-seq-menu | Sequence: Expression x^2, Variable X, Start 1, End 10, Increment 1, 1st Cell F1, Execute | Ready to fill F1 to F10.
+@endrow
+
+@shot sheet-seq-done | Column F holds 1, 4, 9, 16, 25, 36 in rows 1 to 6 (and continues to 100 in row 10) | After Execute.
+
+@row
+@shot sheet-edit-menu | The Edit menu: Fill down, Fill right, Copy, Cut, Paste, Sort ascending, Sort descending, Clear, Clear all | Edit.
+@shot sheet-setup | Setup: Auto Recalculation On, Cursor Moves Down | Setup.
+@endrow
+
+### Lists, matrices and vectors
+
+**Store to List** copies the selected column into a list (it asks for the list number, 1 to 26), ready for the [Statistics](statistics.md) tool or the list functions of the [Calculator](calculator.md#lists). **Store to Matrix** and **Store to Vector** do the same for a block of cells. **Recall** copies a list, matrix or vector into the sheet, starting at the cursor (a list goes down a column, or along a row if Cursor Moves is Right). For example, select D1:D6 and choose {{TOOLS}} {{7}} {{1}}, then {{3}} {{=}}: the six means are now List 3 (check in [Data](data.md)).
+
+@shot sheet-store | The Store / Recall menu: Store to List, Store to Matrix, Store to Vector, Recall List, Recall Matrix, Recall Vector | {{TOOLS}} {{7}}: Store / Recall.
+
+## Tips
+
+- If a formula shows **ERROR**, a cell it uses is empty or holds text, or the formula divides by zero; {{OK}} on the cell shows the formula to fix.
+- Turn **Auto Recalculation** off in Setup for very large sheets, and use **Recalculate** when you want new values.
+- A cell shows a shortened value (67.666…); the top line shows what is in the selected cell (a formula's text). For the full value, use the Results tab or store the column to a list.

@@ -43,7 +43,7 @@ Press ++k-undo++. ++k-shift+k-undo++ is redo.
 
 ## Is there help in the app?
 
-Yes: Settings › About Riemann › Help.
+Yes: this guide is built into the app and works offline. Press ++k-shift+k-tools++ (HELP) on any screen for the page about it, or choose **Help** at the end of a TOOLS menu. Settings › **Help** and the **Help** tile on page 2 of Home open its contents, with a search box.
 
 ## How do I contact support?
 

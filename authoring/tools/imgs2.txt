@@ -1,0 +1,267 @@
+# calculator (Graphite)
+calc-complex C_cx1
+calc-complex-parts C_cx2
+calc-complex-polar C_cx3
+calc-matrix-var C_varmat
+calc-matrix C_m1
+calc-rref C_m2
+calc-vectors C_v1
+calc-mn C_mn
+calc-list-stats C_l0
+calc-lists C_l1
+calc-numeric C_num
+calc-dms-eng C_dms
+calc-sum-dist C_fa2
+calc-statvars C_statvars
+calc-units-menu C_ucat
+calc-units C_u1
+# data (Ivory)
+data-vars DA_vars
+data-edit DA_edit
+data-edited DA_edited
+data-lists DA_lists
+data-list-menu DA_listmenu
+data-mats DA_mats
+data-funcs DA_funcs
+data-tools DA_tools
+data-delete DA_del
+# settings (Modern Light)
+settings-1 ST_1
+settings-display ST_disp
+settings-fix ST_fix
+settings-sci-key ST_sci
+settings-sd-key ST_fmt
+settings-ex-fix ST_ex_fix
+settings-ex-sci ST_ex_sci
+settings-ex-norm1 ST_ex_n1
+settings-ex-norm2 ST_ex_n2
+settings-ex-mixed ST_ex_mixed
+settings-ex-nopi ST_ex_nopi
+# spreadsheet (Graphite)
+sheet-typing SS_typing
+sheet-formula SS_formula
+sheet-select SS_sel
+sheet-edit-menu SS_edit
+sheet-filled SS_fill
+sheet-menu SS_menu
+sheet-stats-menu SS_stats
+sheet-1var SS_1var
+sheet-column-chart SS_col
+sheet-select-ab SS_selAB
+sheet-reg-menu SS_regmenu
+sheet-reg SS_reg
+sheet-reg-plot SS_regplot
+sheet-store SS_store
+sheet-setup SS_setup
+sheet-jump SS_jump
+video sheet-fill SS_fill
+# sequences (Ivory)
+seq-type SQ_type
+seq-general SQ_g2
+seq-general-prompt SQ_g1
+seq-general-table SQ_g5
+seq-fib-define SQ_f1
+seq-fib-table SQ_f2
+seq-web-define SQ_w0
+seq-graph-menu SQ_gmenu
+seq-web-step3 SQ_w2
+seq-web-step10 SQ_w3
+seq-linked-define SQ_m0
+seq-linked-table SQ_m1
+seq-linked-graph SQ_m2
+video seq-web SQ_web
+# inequalities (Modern Light)
+ineq-degree IN_0
+ineq-setup IN_setup0
+ineq-relation IN_c0
+ineq-cubic-entry IN_c4
+ineq-cubic-solution IN_c6
+ineq-cubic-graph IN_c7
+ineq-quad-solution IN_sol
+ineq-none IN_n1
+ineq-all IN_n2
+# conics (Modern Dark)
+conic-type CO_menu
+conic-form CO_f
+conic-ellipse CO_e0
+conic-ellipse-focus CO_e1
+conic-ellipse-vertex CO_e2
+conic-ellipse-ecc CO_e4
+conic-menu CO_gmenu
+conic-dish-form CO_p1
+conic-dish-focus CO_p2
+conic-dish-directrix CO_p3
+conic-hyp-focus CO_h1
+conic-hyp-asym CO_h4
+conic-hyp-ecc CO_h5
+conic-modify CO_m2
+video conic-modify CO_mod
+# 3D graphs (Forest)
+g3d-functions G3_f1
+g3d-typing G3_typing
+g3d-saddle G3_s0
+g3d-menu G3_menu
+g3d-template G3_tmpl
+g3d-cross-menu G3_cross
+g3d-cross0 G3_cz
+g3d-cross27 G3_cz3
+g3d-trace G3_tr2
+g3d-view G3_view
+g3d-grid G3_grid
+g3d-plane-prompt G3_p1
+g3d-planes G3_p4
+g3d-intersection G3_int
+video g3d-rotate G3_rot
+# python (Graphite)
+py-editor PY_editor 0,190,1080,1365
+py-mc-graph PY_mc_graph 0,940,1080,1500
+py-mc-shell PY_mc_shell 0,190,1080,700
+py-shell PY_shell 0,190,1080,1365
+py-files PY_files 0,190,1080,2310 360
+py-newton-editor PY_newton_ed 0,190,1080,760
+py-input PY_input 0,190,1080,1365
+py-newton PY_newton 0,190,1080,1365
+py-koch PY_koch 0,940,1080,1500
+py-walk PY_walk 0,940,1080,1500
+py-walk-shell PY_walk_shell 0,190,1080,700
+py-mandel PY_mandel 0,940,1080,1500
+py-running PY_running 0,190,1080,2160 360
+py-stopped PY_stopped 0,190,1080,700
+video py-run PY_run
+# programmer (Ivory)
+prog-calc PR_0
+prog-menu PR_menu
+prog-192 PR_192
+prog-hex PR_hex
+prog-neg PR_neg
+prog-subnet PR_and
+prog-logic PR_logic
+prog-prefix PR_prefix
+prog-45 PR_45
+prog-bits PR_bits45
+video prog-bits PR_bits
+# probability (Modern Dark)
+prob-setup PB_setup
+prob-object PB_menu
+prob-run PB_r1
+prob-two-dice PB_res360
+prob-tools PB_resmenu
+prob-graph-menu PB_graphmenu
+prob-bias PB_bias2
+prob-loaded PB_loaded
+prob-loaded-results PB_loadedres
+video prob-roll PB_roll
+# finance (Forest)
+fin-menu FI_menu
+fin-loan FI_loan
+fin-loan-result FI_loanres
+fin-schedule FI_sch
+fin-row FI_row
+fin-savings FI_savsetup
+fin-savings-result FI_savres
+fin-conv FI_conv
+fin-conv-result FI_convres
+fin-cf FI_cf
+fin-cf-result FI_cfres
+fin-dep-type FI_deptype
+fin-dep FI_dep
+fin-dep-schedule FI_depsch
+fin-bond FI_bond1
+fin-bond-result FI_bondres
+fin-simple FI_si0
+fin-simple-result FI_si
+fin-csm FI_csm0
+fin-csm-result FI_csm
+# geometry (Modern Light)
+geo-menu GE_menu
+geo-construct GE_construct
+geo-bisector-hint GE_pb0
+geo-bisector1 GE_pb1
+geo-bisectors GE_pb2
+geo-intersection GE_int
+geo-objects GE_objs
+geo-circumcircle GE_circ2
+geo-measure GE_meas
+geo-measure-menu GE_measmenu
+geo-draw GE_draw
+geo-special GE_special
+geo-transform GE_transform
+video geo-drag GE_drag
+# reference (Graphite)
+ref-table RF_0
+ref-iron RF_el
+ref-hydrogen RF_h
+ref-sulfur RF_sfacts
+ref-molar RF_calc
+ref-constants RF_c
+ref-constant-e RF_e
+ref-photon RF_calc2
+# example: projectile (Graphite)
+ex-proj-functions EX_p1
+ex-proj-graph EX_p2
+ex-proj-trace-prompt EX_ptrace
+ex-proj-max EX_p4
+ex-proj-range EX_p5
+video ex-proj-trace EX_proj
+# example: half-life (Forest)
+ex-hl-data EX_h0
+ex-hl-setup EX_h2
+ex-hl-result EX_h3
+ex-hl-plot EX_h4
+ex-hl-calc EX_h5
+# example: loans (Ivory)
+ex-loan-a EX_lA0
+ex-loan-a-result EX_lA1
+ex-loan-b EX_lB0
+ex-loan-b-result EX_lB1
+ex-loan-b-schedule EX_lB2
+# example: chi-squared (Modern Light)
+ex-chi-matrix EX_c0
+ex-chi-setup EX_c1
+ex-chi-result EX_c2
+ex-chi-expected EX_c3
+# example: binomial QC (Modern Dark)
+ex-qc-setup EX_b0
+ex-qc-result EX_b1
+ex-qc-graph EX_b2
+ex-qc-result10 EX_b3
+ex-qc-graph10 EX_b4
+# example: ellipse from equation (Forest)
+ex-ell-form EX_e0
+ex-ell-graph EX_e1
+ex-ell-focus EX_e2
+ex-ell-centre EX_e3
+ex-ell-ecc EX_e4
+ex-ell-yint EX_e5
+# example: 3D critical points (Ivory)
+ex-3d-functions EX_3a
+ex-3d-surface EX_3b
+ex-3d-min EX_3t1
+ex-3d-saddle EX_3t2
+ex-3d-cross-saddle EX_3c1
+ex-3d-cross-min EX_3c2
+# example: birthday (Modern Dark)
+ex-bday-editor EX_py0 0,190,1080,1365
+ex-bday-shell EX_py1 0,190,1080,760
+# example: two's complement (Modern Light)
+ex-tc-37 EX_t0
+ex-tc-neg EX_t1
+ex-tc-sum EX_t2
+ex-tc-byte EX_t3
+# example: incircle (Graphite)
+ex-inc-triangle EX_g0
+ex-inc-hint EX_g1
+ex-inc-bisector1 EX_g2
+ex-inc-bisectors EX_g3
+ex-inc-centre EX_g4
+ex-inc-circle EX_g6
+# example: linear programming (Forest)
+ex-lp-functions EX_lp0
+ex-lp-graph EX_lp1
+ex-lp-vertex EX_lp3
+fin-prompt FI_prompt
+sheet-seq-prompt SS_seqexpr
+sheet-seq-menu SS_seq1
+sheet-seq-done SS_seqdone
+sheet-ranges SS_ranges
+sheet-ranges-prompt SS_rangep
