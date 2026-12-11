@@ -45,4 +45,4 @@ If this policy changes (for example, if an optional feature ever needs data), th
 
 ## Contact
 
-Questions about this policy: <span class="em" data-u="support" data-d="riemann-calc.app">support [at] riemann-calc [dot] app</span>
+Questions about this policy: <span class="em" data-e="[[112,112,117,115],[64,116,114,111],[109,101,105,114],[45,110,110,97],[99,108,97,99],[112,112,97,46]]">email: enable JavaScript to view</span>

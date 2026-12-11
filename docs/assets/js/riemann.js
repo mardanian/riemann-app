@@ -2,11 +2,15 @@
    navigation (document$ is the theme's page-load observable). */
 (function () {
   function setup() {
-    // Contact address: assembled from data attributes so the full address
-    // never appears in the HTML or JS source. Without JS the readable
-    // "name [at] domain [dot] com" text stays.
-    document.querySelectorAll(".em[data-u][data-d]").forEach(function (e) {
-      var a = e.getAttribute("data-u") + "@" + e.getAttribute("data-d");
+    // Contact address: stored in data-e as 4-character chunks, each chunk's
+    // character codes reversed, so no readable address is in the HTML or JS.
+    // Without JS the "email: enable JavaScript to view" text stays.
+    document.querySelectorAll(".em[data-e]").forEach(function (e) {
+      var a = JSON.parse(e.getAttribute("data-e")).map(function (k) {
+        return k.slice().reverse().map(function (n) {
+          return String.fromCharCode(n);
+        }).join("");
+      }).join("");
       var l = document.createElement("a");
       l.href = "mai" + "lto:" + a;
       l.textContent = a;
