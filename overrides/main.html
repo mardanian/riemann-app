@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{#- Social cards and canonical metadata. -#}
+{% block extrahead %}
+  {%- set title = (page.meta.title if page and page.meta and page.meta.title else (page.title if page and page.title else config.site_name)) -%}
+  {%- set desc = (page.meta.description if page and page.meta and page.meta.description else config.site_description) -%}
+  {%- set image = config.site_url ~ "assets/img/og-feature-graphic.png" -%}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ title | e }}">
+  <meta property="og:description" content="{{ desc | e }}">
+  {% if page and page.canonical_url %}<meta property="og:url" content="{{ page.canonical_url }}">{% endif %}
+  <meta property="og:image" content="{{ image }}">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="500">
+  <meta property="og:image:alt" content="Riemann — Graphing Calculator: the app icon and name on a dark green background">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ title | e }}">
+  <meta name="twitter:description" content="{{ desc | e }}">
+  <meta name="twitter:image" content="{{ image }}">
+  <link rel="apple-touch-icon" href="{{ 'assets/img/apple-touch-icon.png' | url }}">
+  <meta name="theme-color" content="#1A2521">
+{% endblock %}

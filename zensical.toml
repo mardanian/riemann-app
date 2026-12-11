@@ -1,0 +1,182 @@
+# Riemann user guide and website. Build with ./build.sh (or `zensical build`).
+# Docs: https://zensical.org/docs/
+
+[project]
+site_name = "Riemann — Graphing Calculator"
+site_url = "https://riemann-calc.app/"
+site_description = "User guide for Riemann, an offline graphing calculator for Android: exact answers, graphs, statistics, distributions, equations, 3D graphs and Python."
+site_author = "Yousaf Shah"
+copyright = "&copy; 2026 Yousaf Shah"
+docs_dir = "docs"
+site_dir = "site"
+use_directory_urls = true
+
+nav = [
+  { "Home" = "index.md" },
+  { "Getting started" = "getting-started/index.md" },
+  { "Tools" = [
+    "tools/index.md",
+    { "Calculator" = "tools/calculator.md" },
+    { "Graphs" = "tools/graphs.md" },
+    { "Statistics" = "tools/statistics.md" },
+    { "Distributions" = "tools/distributions.md" },
+    { "Equations" = "tools/equations.md" },
+    { "Spreadsheet" = "tools/spreadsheet.md" },
+    { "Sequences" = "tools/sequences.md" },
+    { "Inequalities" = "tools/inequalities.md" },
+    { "Conics" = "tools/conics.md" },
+    { "3D Graphs" = "tools/3d-graphs.md" },
+    { "Python" = "tools/python.md" },
+    { "Programmer" = "tools/programmer.md" },
+    { "Geometry" = "tools/geometry.md" },
+    { "Probability" = "tools/probability.md" },
+    { "Finance" = "tools/finance.md" },
+    { "Reference" = "tools/reference.md" },
+    { "Data" = "tools/data.md" },
+    { "Settings" = "tools/settings.md" },
+  ] },
+  { "Worked examples" = [
+    "examples/index.md",
+    { "Quadratic and turning point" = "examples/quadratic-turning-point.md" },
+    { "Where two curves meet" = "examples/intersection-of-curves.md" },
+    { "Area under a curve" = "examples/area-under-curve.md" },
+    { "Three simultaneous equations" = "examples/simultaneous-equations.md" },
+    { "Regression and prediction" = "examples/linear-regression.md" },
+    { "Normal distribution" = "examples/normal-distribution.md" },
+    { "Projectile motion" = "examples/projectile-motion.md" },
+    { "Half-life from data" = "examples/half-life.md" },
+    { "Comparing two loans" = "examples/loan-comparison.md" },
+    { "χ² test on survey data" = "examples/chi-squared-survey.md" },
+    { "Binomial quality control" = "examples/binomial-quality-control.md" },
+    { "An ellipse from its equation" = "examples/ellipse-from-equation.md" },
+    { "Critical points of a surface" = "examples/surface-critical-points.md" },
+    { "The birthday problem in Python" = "examples/birthday-problem.md" },
+    { "Two's complement" = "examples/twos-complement.md" },
+    { "The incircle of a triangle" = "examples/incircle-construction.md" },
+    { "Linear programming" = "examples/linear-programming.md" },
+  ] },
+  { "FAQ" = "faq.md" },
+  { "Privacy Policy" = "privacy.md" },
+  { "Terms of Use" = "terms.md" },
+]
+
+extra_css = ["assets/css/riemann.css", "assets/katex/katex.min.css"]
+extra_javascript = [
+  "assets/katex/katex.min.js",
+  "assets/js/riemann.js",
+]
+
+[project.theme]
+custom_dir = "overrides"
+language = "en"
+logo = "assets/img/icon-128.png"
+favicon = "assets/img/icon-48.png"
+# System fonts only: the site makes no requests to third-party servers.
+font = false
+features = [
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.sections",
+  "navigation.tabs",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "toc.follow",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+sane_lists = {}
+tables = {}
+toc.permalink = true
+pymdownx.arithmatex.generic = true
+pymdownx.betterem = {}
+pymdownx.details = {}
+pymdownx.superfences = {}
+pymdownx.smartsymbols = {}
+pymdownx.tabbed.alternate_style = true
+# Calculator key chips: ++k-shift++ and so on; see docs/assets/css/riemann.css.
+pymdownx.keys.camel_case = false
+pymdownx.keys.separator = ""
+pymdownx.keys.strict = false
+[project.markdown_extensions.pymdownx.keys.key_map]
+k-shift = "SHIFT"
+k-alpha = "ALPHA"
+k-angle = "RAD"
+k-home = "HOME"
+k-undo = "UNDO"
+k-back = "BACK"
+k-ok = "OK"
+k-up = "▲"
+k-down = "▼"
+k-left = "◀"
+k-right = "▶"
+k-tabl = "|◀"
+k-tabr = "▶|"
+k-pgup = "⇈"
+k-pgdn = "⇊"
+k-var = "VARIABLE"
+k-catalog = "CATALOG"
+k-tools = "TOOLS"
+k-sd = "S⇔D"
+k-x = "x"
+k-frac = "a/b"
+k-sqrt = "√x"
+k-pow = "xⁿ"
+k-sq = "x²"
+k-exp = "eˣ"
+k-comma = ","
+k-sin = "sin"
+k-cos = "cos"
+k-tan = "tan"
+k-lp = "("
+k-rp = ")"
+k-del = "DEL"
+k-ac = "AC"
+k-mul = "×"
+k-div = "÷"
+k-add = "+"
+k-sub = "−"
+k-dot = "."
+k-x10 = "×10ⁿ"
+k-exe = "="
+k-0 = "0"
+k-1 = "1"
+k-2 = "2"
+k-3 = "3"
+k-4 = "4"
+k-5 = "5"
+k-6 = "6"
+k-7 = "7"
+k-8 = "8"
+k-9 = "9"

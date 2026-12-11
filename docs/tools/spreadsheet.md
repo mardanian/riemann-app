@@ -1,0 +1,210 @@
+---
+title: "Spreadsheet — cells, formulas, statistics and charts"
+description: "How to use Riemann's Spreadsheet: type numbers and formulas with cell references and ranges, fill down, sort, select ranges, calculate statistics and regressions from cells, draw column charts and scatter plots, and send columns to lists."
+---
+
+# Spreadsheet
+
+A grid of cells, 26 columns (A–Z) by 999 rows, that hold numbers, text or formulas. Formulas use cell references such as A1 and ranges such as A1:C1, and recalculate when a cell they use changes. Open it with ++k-home++ ++k-5++. Screenshots on this page use the **Graphite** finish.
+
+The Spreadsheet has three tabs: **Sheet** (the grid), **Chart** and **Results** (statistics); switch with ++k-tabl++ ++k-tabr++. The top line shows the selected cell and its contents; the line at the bottom says what the keys do.
+
+## Moving around and typing
+
+Move the cursor with the arrow keys; ++k-pgup++ ++k-pgdn++ move a screenful. ++k-tools++ › **Jump** goes to a cell by name, or to the top or bottom row or the first or last column.
+
+To fill a cell, just start typing a number: a box opens for the cell. Press ++k-exe++ to store it; the cursor then moves down to the next cell (Setup can make it move right instead), so a column of numbers is quick to type.
+
+<figure class="shot" markdown>
+![Typing 64 into cell A1: a box titled A1 = holds 64; the hint line reads ALPHA letter+digits: A1, SHIFT , : range, ALPHA = : Sum(](../assets/shots/sheet-typing.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span">Typing into A1.</figcaption>
+</figure>
+
+- ++k-ok++ edits the selected cell, keeping what is there.
+- ++k-del++ clears the selected cell (or the selected range).
+- ++k-undo++ takes back the last change to the sheet.
+- ++k-back++ returns to Home; your sheet is kept.
+
+### Formulas
+
+Press ++k-exe++ on an empty cell to start a formula, or type one that contains a cell reference. In the box:
+
+- ++k-alpha++ and a letter, then digits, type a reference: ++k-alpha+k-x++ ++k-1++ is A1, ++k-alpha+k-sqrt++ ++k-1++ is C1 (the blue letters on the keys).
+- ++k-shift+k-comma++ types the range colon, as in A1:C1.
+- ++k-alpha+k-exe++ types **Sum(**.
+- Any calculator function works, including the list functions in ++k-catalog++ ++k-9++: a range in a formula acts as a list, so **Mean**(A1:C1), **Max**(A1:A20) and **StdDev**(B1:B30) all work.
+
+With the phone keyboard you can type text labels as well: tap ⌨ at the right of the input line and type, for example "Test 1", or a formula starting with =, such as =SUM(A1:A3). While you type a formula this way, tap or drag across cells to insert their references. The row above the phone keyboard has ◀ ▶, ▲ ▼ (confirm and move), UNDO, OK and CALC (back to the calculator keys). Text cells are skipped by ranges.
+
+## Example: a grade book
+
+Six students sat three tests (marks out of 100). Find each student's mean mark, then the class average and spread.
+
+| Student | Test 1 | Test 2 | Test 3 |
+|---|---|---|---|
+| 1 | 64 | 71 | 68 |
+| 2 | 82 | 77 | 85 |
+| 3 | 55 | 62 | 58 |
+| 4 | 90 | 88 | 93 |
+| 5 | 73 | 69 | 75 |
+| 6 | 47 | 58 | 61 |
+
+1. Clear the sheet: ++k-tools++ ++k-1++ ++k-9++ (Edit › Clear all), then ++k-1++ to confirm.
+2. In A1, type the Test 1 column: ++k-6+k-4++ ++k-exe++ ++k-8+k-2++ ++k-exe++ ++k-5+k-5++ ++k-exe++ ++k-9+k-0++ ++k-exe++ ++k-7+k-3++ ++k-exe++ ++k-4+k-7++ ++k-exe++. Go back up to row 1 and ++k-right++ to B1, and type Test 2 the same way, then Test 3 in column C.
+3. In D1, type the formula for the first student's mean: ++k-exe++ ++k-catalog++ ++k-9++ ++k-4++ ++k-alpha+k-x++ ++k-1++ ++k-shift+k-comma++ ++k-alpha+k-sqrt++ ++k-1++ ++k-rp++ ++k-exe++. D1 shows 67.666…
+
+<figure class="shot" markdown>
+![Cell D1 being given the formula =Mean(A1:C1); columns A, B and C hold the six students' marks](../assets/shots/sheet-formula.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span">The formula =Mean(A1:C1) in D1.</figcaption>
+</figure>
+
+4. **Fill down**: with the cursor on D1, press ++k-shift+k-0++ to start a range, ++k-down++ five times to reach D6, then ++k-tools++ ++k-1++ ++k-1++ (Edit › Fill down). The formula is copied down, and its references move with it: D6 holds =Mean(A6:C6).
+
+<figure class="anim" markdown>
+<video autoplay loop muted playsinline preload="metadata" width="720" height="474" poster="../../assets/video/sheet-fill-poster.webp" aria-label="Animation: SHIFT 0 starts a range at D1, the down arrow extends it to D6, TOOLS opens the menu, Edit and Fill down copy the formula so D1 to D6 show each student's mean"><source src="../assets/video/sheet-fill.mp4" type="video/mp4"></video>
+<img class="rm-poster" src="../assets/video/sheet-fill-poster.webp" alt="Animation: SHIFT 0 starts a range at D1, the down arrow extends it to D6, TOOLS opens the menu, Edit and Fill down copy the formula so D1 to D6 show each student's mean" width="720" height="474" loading="lazy">
+<figcaption markdown="span">Selecting D1:D6 and filling the formula down.</figcaption>
+</figure>
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![D1:D6 selected: the range is shaded and the top line shows D1:D6; the hint reads Range: ◀▶▲▼ extend, BACK cancel, TOOLS](../assets/shots/sheet-select.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span">A range from D1 to D6.</figcaption>
+</figure>
+<figure class="shot" markdown>
+![Column D now holds the means 67.666…, 81.333…, 58.333…, 90.333…, 72.333…, 55.333…; D6 shows =Mean(A6:C6)](../assets/shots/sheet-filled.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span">After Fill down.</figcaption>
+</figure>
+</div>
+
+5. **Statistics**: with D1:D6 still selected (select it again if not), choose ++k-tools++ ++k-6++ ++k-1++ (Statistics › 1-Variable). The Results tab shows the mean of the six means, x̄ = 70.89, with σx = 12.24 and sx = 13.41; scroll with ++k-down++ for the median and quartiles.
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![The Statistics menu: 1-Variable, 2-Variable, Regression, Histogram (1-Var), Scatter plot (2-Var), Data ranges, Column chart](../assets/shots/sheet-stats-menu.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> <span class="keys"><kbd class="key-k-6">6</kbd></span>: Statistics.</figcaption>
+</figure>
+<figure class="shot" markdown>
+![Results: x̄ = 70.88888889, Σx = 425.3333333, Σx² = 31050.66667, σx = 12.24240757, sx = 13.41088557, n = 6, minX = 55.33333333](../assets/shots/sheet-1var.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span">1-Variable statistics of D1:D6.</figcaption>
+</figure>
+</div>
+
+6. **Chart**: select D1:D6 again and choose ++k-tools++ ++k-6++ ++k-7++ (Column chart). The Chart tab shows one bar per student. ++k-left++ ++k-right++ change the column charted; ++k-exe++ goes back to the sheet.
+
+<figure class="shot" markdown>
+![Column chart of column D: six bars, the tallest for student 4 at about 90 and the shortest for student 6 at about 55](../assets/shots/sheet-column-chart.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span">The students' means as a column chart.</figcaption>
+</figure>
+
+The answers check by hand: student 1's mean is $\frac{64+71+68}{3}=\frac{203}{3}=67.67$, and the class mean is $\frac{425.33}{6}=70.89$.
+
+## Statistics and regression from cells
+
+++k-tools++ ++k-6++ (**Statistics**) works on the selected range:
+
+| Choice | Uses |
+|---|---|
+| 1-Variable | one column of data; a second selected column is used as frequencies |
+| 2-Variable | two columns, x then y (a third column is frequencies) |
+| Regression | the same two columns, with any of the regression models of [Statistics](statistics.md) |
+| Histogram (1-Var) | one column |
+| Scatter plot (2-Var) | two columns |
+| Column chart | one column |
+
+If nothing is selected, the cells in **Data ranges** are used. ++k-tools++ ++k-6++ ++k-6++ lists **X cells**, **Y cells** and **Frequency**; choose one and a box opens with the current range selected. Type the new range, such as ++k-alpha+k-x++ ++k-1++ ++k-shift+k-comma++ ++k-alpha+k-x++ ++k-6++ for A1:A6, and press ++k-exe++. A Frequency of 1 means every value counts once.
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![Data ranges: X cells A1:A7, Y cells B1:B7, Frequency 1](../assets/shots/sheet-ranges.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> <span class="keys"><kbd class="key-k-6">6</kbd></span> <span class="keys"><kbd class="key-k-6">6</kbd></span>: Data ranges.</figcaption>
+</figure>
+<figure class="shot" markdown>
+![A box titled X cells (A1:A7) holding A1:A7, selected](../assets/shots/sheet-ranges-prompt.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span">Editing X cells.</figcaption>
+</figure>
+</div>
+
+**Example.** Is a good Test 1 mark a sign of a good Test 2 mark? Select A1:B6 (++k-shift+k-0++ on A1, ++k-right++, then ++k-down++ five times) and choose ++k-tools++ ++k-6++ ++k-3++ ++k-1++ (Regression › Linear Reg ax+b):
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![Linear Reg (ax+b): y = 0.6307x + 27.63, a = 0.6306882287, b = 27.63118967, r = 0.9558332404, r² = 0.9136171835, MSe = 12.5003134](../assets/shots/sheet-reg.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span">The regression line of Test 2 on Test 1.</figcaption>
+</figure>
+<figure class="shot" markdown>
+![Scatter plot of Test 2 against Test 1 with the red regression line](../assets/shots/sheet-reg-plot.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-tabl">|◀</kbd></span>: the scatter plot with the line.</figcaption>
+</figure>
+</div>
+
+The correlation is strong ($r = 0.956$); the line predicts a Test 2 mark of $0.6307\times 70+27.63 \approx 72$ for a student who scored 70 in Test 1.
+
+## The TOOLS menu
+
+<figure class="shot" markdown>
+![The Spreadsheet menu: Edit, Select, Insert / Delete, Jump, Sequence, Statistics, Store / Recall, Recalculate, Setup](../assets/shots/sheet-menu.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> on the Sheet tab.</figcaption>
+</figure>
+
+| Menu | Items |
+|---|---|
+| 1 Edit | Fill down, Fill right, Copy, Cut, Paste, Sort ascending, Sort descending, Clear, Clear all |
+| 2 Select | Range (the same as ++k-shift+k-0++), Column, Row, All, Cancel selection |
+| 3 Insert / Delete | Insert row, Insert column, Delete row, Delete column (references in formulas move to follow) |
+| 4 Jump | Go to cell, Move to the Top Row, Bottom Row, First Column, Last Column |
+| 5 Sequence | fill cells from a formula: Expression, Variable, Start, End, Increment, 1st Cell, then Execute |
+| 6 Statistics | above |
+| 7 Store / Recall | Store to List, Matrix or Vector; Recall List, Matrix or Vector into the sheet |
+| 8 Recalculate | recalculate every formula now |
+| 9 Setup | Auto Recalculation (On/Off), Cursor Moves (Down/Right) |
+
+**Copy and paste**: select a cell or range, choose Edit › Copy (or Cut), move to where it should go and press ++k-ok++ to paste. Formulas are pasted with their references moved, as with Fill.
+
+**Sort** sorts the numbers in the selected column (or the cursor's column).
+
+**Sequence** fills cells from a formula in one variable, from Start to End in steps of Increment, starting at the 1st Cell (the cursor's cell unless you change it). Choose an item with its number: a box opens with the current value selected, so typing replaces it. **Execute** fills the cells, down a column (or along a row if Cursor Moves is Right).
+
+For example, to list the first ten square numbers in column F: put the cursor on F1, choose ++k-tools++ ++k-5++, then ++k-1++ (Expression) and type ++k-x++ ++k-sq++ ++k-exe++; Variable X, Start 1, End 10 and Increment 1 are already set. Choose ++k-7++ (Execute).
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![The Expression box over the sheet, holding x+1, selected](../assets/shots/sheet-seq-prompt.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> <span class="keys"><kbd class="key-k-5">5</kbd></span> <span class="keys"><kbd class="key-k-1">1</kbd></span>: the old expression is selected.</figcaption>
+</figure>
+<figure class="shot" markdown>
+![Sequence: Expression x^2, Variable X, Start 1, End 10, Increment 1, 1st Cell F1, Execute](../assets/shots/sheet-seq-menu.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span">Ready to fill F1 to F10.</figcaption>
+</figure>
+</div>
+
+<figure class="shot" markdown>
+![Column F holds 1, 4, 9, 16, 25, 36 in rows 1 to 6 (and continues to 100 in row 10)](../assets/shots/sheet-seq-done.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span">After Execute.</figcaption>
+</figure>
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![The Edit menu: Fill down, Fill right, Copy, Cut, Paste, Sort ascending, Sort descending, Clear, Clear all](../assets/shots/sheet-edit-menu.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span">Edit.</figcaption>
+</figure>
+<figure class="shot" markdown>
+![Setup: Auto Recalculation On, Cursor Moves Down](../assets/shots/sheet-setup.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span">Setup.</figcaption>
+</figure>
+</div>
+
+### Lists, matrices and vectors
+
+**Store to List** copies the selected column into a list (it asks for the list number, 1 to 26), ready for the [Statistics](statistics.md) tool or the list functions of the [Calculator](calculator.md#lists). **Store to Matrix** and **Store to Vector** do the same for a block of cells. **Recall** copies a list, matrix or vector into the sheet, starting at the cursor (a list goes down a column, or along a row if Cursor Moves is Right). For example, select D1:D6 and choose ++k-tools++ ++k-7++ ++k-1++, then ++k-3++ ++k-exe++: the six means are now List 3 (check in [Data](data.md)).
+
+<figure class="shot" markdown>
+![The Store / Recall menu: Store to List, Store to Matrix, Store to Vector, Recall List, Recall Matrix, Recall Vector](../assets/shots/sheet-store.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> <span class="keys"><kbd class="key-k-7">7</kbd></span>: Store / Recall.</figcaption>
+</figure>
+
+## Tips
+
+- If a formula shows **ERROR**, a cell it uses is empty or holds text, or the formula divides by zero; ++k-ok++ on the cell shows the formula to fix.
+- Turn **Auto Recalculation** off in Setup for very large sheets, and use **Recalculate** when you want new values.
+- A cell shows a shortened value (67.666…); the top line shows what is in the selected cell (a formula's text). For the full value, use the Results tab or store the column to a list.
