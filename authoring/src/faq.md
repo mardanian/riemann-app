@@ -1,6 +1,6 @@
 ---
 title: Frequently asked questions
-description: Answers about Riemann — Graphing Calculator: offline use, privacy, exams, refunds, supported Android versions, themes and how to contact support.
+description: Answers about Riemann — Graphing Calculator: offline use, privacy, exams, refunds, supported devices, themes and how to contact support.
 ---
 
 # Frequently asked questions
@@ -19,18 +19,18 @@ None. There is no account, no analytics, no advertising and no crash reporting, 
 
 ## How do I get a refund?
 
-<!--android-->Riemann is sold through Google Play, so purchases and refunds are handled by Google under the Google Play refund policy. Request a refund through Google Play; you can also contact us (below).<!--/android--><!--ios Riemann is sold through the App Store, so purchases and refunds are handled by Apple. Request a refund at reportaproblem.apple.com; you can also contact us (below).--> See the [Terms of Use](terms.md).
+<!--android-->On Android, purchases and refunds are handled by Google under the Google Play refund policy: request a refund through Google Play.<!--/android--> <!--ios-->On iPhone, purchases and refunds are handled by Apple: request a refund at reportaproblem.apple.com.<!--/ios--> You can also contact us (below). See the [Terms of Use](terms.md).
 
 <!--android-->
 ## Which Android versions are supported?
 
 Android 8.0 (Oreo) or newer.
 <!--/android-->
-<!--ios
+<!--ios-->
 ## Which iPhones are supported?
 
 Any iPhone with iOS 15 or newer.
--->
+<!--/ios-->
 
 ## Can I change how it looks?
 

@@ -1,6 +1,6 @@
 ---
-title: Offline graphing calculator for Android
-description: Riemann is an offline graphing calculator for Android with exact fractions and surds, graphs, statistics, distributions, equations, a spreadsheet, 3D graphs, geometry, finance and Python. No ads, no account, no data collected.
+title: Offline graphing calculator for iPhone and Android
+description: Riemann is an offline graphing calculator for iPhone and Android with exact fractions and surds, graphs, statistics, distributions, equations, a spreadsheet, 3D graphs, geometry, finance and Python. No ads, no account, no data collected.
 hide:
   - navigation
   - toc
@@ -12,24 +12,26 @@ hide:
 
 # Riemann — Graphing Calculator
 
-<p class="rm-tagline">A full scientific and graphing calculator for Android, with physical-style keys and textbook maths. It works offline, with no ads, no account and no data collection.</p>
+<p class="rm-tagline">A full scientific and graphing calculator for iPhone and Android, with physical-style keys and textbook maths. It works offline, with no ads, no account and no data collection.</p>
 
-<!-- TODO: when the app is published, replace this span with
+<!-- TODO: when each store listing is live, replace its span with
+     <a class="rm-play" href="(App Store URL)">Download on the App Store</a> or
      <a class="rm-play" href="(Google Play listing URL)">Get it on Google Play</a> -->
+<span class="rm-play rm-play--soon" role="note" aria-disabled="true">Coming soon to the App Store</span>
 <span class="rm-play rm-play--soon" role="note" aria-disabled="true">Coming soon to Google Play</span>
 <a class="rm-secondary" href="getting-started/">Read the guide</a>
 </div>
 </div>
 
 <div class="rm-gallery">
-<img src="assets/img/store-textbook-maths-exact-answers.webp" alt="Calculator screen showing a sum written as a fraction series with the exact answer 20/21, and an integral with its decimal value" width="540" height="960" loading="lazy">
-<img src="assets/img/store-home-16-tools.webp" alt="Home screen with a grid of tools: Calculator, Graphs, Statistics, Distributions, Spreadsheet, Sequences, Equations, Inequalities, Conics, 3D Graphs, Python and Programmer" width="540" height="960" loading="lazy">
-<img src="assets/img/store-graph-trace-solve.webp" alt="Graphs screen showing a curve and a line with their intersection marked and its coordinates" width="540" height="960" loading="lazy">
-<img src="assets/img/store-polar-parametric.webp" alt="Polar and parametric curves drawn in several colours" width="540" height="960" loading="lazy">
-<img src="assets/img/store-3d-surfaces.webp" alt="A 3D surface drawn as a wireframe, which can be rotated by dragging" width="540" height="960" loading="lazy">
-<img src="assets/img/store-python.webp" alt="Python editor with a short program and its plotted output" width="540" height="960" loading="lazy">
-<img src="assets/img/store-private-by-design.webp" alt="Privacy summary: works offline, no ads, no account, no data collected, no permissions" width="540" height="960" loading="lazy">
-<img src="assets/img/store-make-it-yours.webp" alt="The five finishes: Forest, Ivory, Modern Light, Modern Dark and Graphite" width="540" height="960" loading="lazy">
+<img src="assets/img/iphone-textbook-maths.webp" alt="Calculator on an iPhone: a sum written as a fraction series with the exact answer 20/21, and an integral with its decimal value" width="540" height="1171" loading="lazy">
+<img src="assets/img/iphone-home-16-tools.webp" alt="Home screen on an iPhone with a grid of tools: Calculator, Graphs, Statistics, Distributions, Spreadsheet, Sequences, Equations, Inequalities, Conics, 3D Graphs, Python and Programmer" width="540" height="1171" loading="lazy">
+<img src="assets/img/iphone-graph-trace-solve.webp" alt="Graphs on an iPhone: a curve and a line with their intersection marked and its coordinates" width="540" height="1171" loading="lazy">
+<img src="assets/img/iphone-polar-parametric.webp" alt="Polar and parametric curves drawn in several colours on an iPhone" width="540" height="1171" loading="lazy">
+<img src="assets/img/iphone-3d-surfaces.webp" alt="A 3D surface drawn as a wireframe on an iPhone, which can be rotated by dragging" width="540" height="1171" loading="lazy">
+<img src="assets/img/iphone-python.webp" alt="Python editor on an iPhone with a Fourier series program and its plotted output" width="540" height="1171" loading="lazy">
+<img src="assets/img/iphone-make-it-yours.webp" alt="The five finishes on iPhones: Graphite, Forest, Modern Dark, Ivory and Modern Light" width="540" height="1171" loading="lazy">
+<img src="assets/img/iphone-private-by-design.webp" alt="Privacy summary: works offline, no ads, no account, no data collected, no permissions" width="540" height="1171" loading="lazy">
 </div>
 
 ## What it does
