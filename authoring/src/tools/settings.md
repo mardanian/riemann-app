@@ -101,4 +101,4 @@ Page 2 of Settings ({{UP}} from Angle goes straight there) has **Help**, which o
 
 ## Resetting
 
-There is no single "reset settings" item: change each one back. The defaults are Radian, Real, Norm1, Math, d/c, √π On, ×10□, Toggle, Graphite (Sharp) and Digit Grouping On. To clear stored values rather than settings, use {{SHIFT AC}} › **Everything** in the Calculator, or the [Data](data.md) tool.
+There is no single "reset settings" item: change each one back. The defaults are Radian, Real, Norm1, Math, d/c, √π On, ×10□, Toggle, Graphite (Sharp) and Digit Grouping On. To clear stored values rather than settings, use {{SHIFT AC}} (CLR ALL) in the Calculator, or the [Data](data.md) tool.

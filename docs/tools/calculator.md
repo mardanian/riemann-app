@@ -18,7 +18,7 @@ Type the calculation and press ++k-exe++. The input appears on the left and the 
 - **Logs**: ++k-shift+k-sq++ log, ++k-shift+k-exp++ ln, ++k-shift+k-pow++ log to any base; ++k-exp++ is eˣ.
 - **π, i and more**: ++k-shift+k-7++ π, ++k-shift+k-9++ i, ++k-shift+k-3++ x!, ++k-shift+k-mul++ nPr, ++k-shift+k-div++ nCr, ++k-shift+k-rp++ |x|.
 - **Negative numbers**: ++k-sub++ works as a minus sign at the start of a line; ++k-shift+k-sub++ types the (−) sign.
-- **Editing**: move with ++k-left++ ++k-right++, delete with ++k-del++, clear the line with ++k-ac++. ++k-shift+k-del++ (INS): in Math input, the next template you choose (such as a root or a fraction) wraps around the value just before the cursor; in Line input it switches between inserting and overwriting.
+- **Editing**: move with ++k-left++ ++k-right++, delete with ++k-del++, and clear the screen (the line and the history) with ++k-ac++; ++k-undo++ brings it back. ++k-shift+k-del++ (INS): in Math input, the next template you choose (such as a root or a fraction) wraps around the value just before the cursor; in Line input it switches between inserting and overwriting.
 
 ## Exact and decimal answers
 
@@ -309,7 +309,7 @@ Binary, octal and hexadecimal are in their own tool, [Programmer](programmer.md)
 
 ## History, undo and clearing
 
-++k-shift+k-up++ opens the History list; choose an entry to recall its input, insert its result or delete it. ++k-undo++ takes back your last change and ++k-shift+k-undo++ redoes it. ++k-ac++ clears only the line you are typing; ++k-shift+k-ac++ (CLR ALL) clears the history, or everything.
+++k-shift+k-up++ opens the History list; choose an entry to recall its input, insert its result or delete it. ++k-undo++ takes back your last change and ++k-shift+k-undo++ redoes it. ++k-ac++ clears the screen: the line you are typing and the whole history (++k-undo++ brings them back). ++k-shift+k-ac++ (CLR ALL) clears variables and memory after asking: the letters A to Z, Ans, lists, matrices and vectors. It leaves the history and settings alone.
 
 <div class="shot-row" markdown>
 <figure class="shot" markdown>
@@ -317,7 +317,7 @@ Binary, octal and hexadecimal are in their own tool, [Programmer](programmer.md)
 <figcaption markdown="span">Choosing a History entry.</figcaption>
 </figure>
 <figure class="shot" markdown>
-![The CLR ALL dialog: Clear what? History, Everything, Cancel](../assets/shots/calc-clear-all.webp){ width="720" height="473" loading=lazy }
+![The CLR ALL dialog: Clear variables and memory? OK, Cancel](../assets/shots/calc-clear-all.webp){ width="720" height="473" loading=lazy }
 <figcaption markdown="span"><span class="keys"><kbd class="key-k-shift">SHIFT</kbd><kbd class="key-k-ac">AC</kbd></span>: CLR ALL.</figcaption>
 </figure>
 </div>
@@ -330,7 +330,7 @@ To reuse a whole earlier calculation, it is quicker to use History › **Recall 
 
 ## Error messages
 
-An error opens a box: ++k-ac++ clears the line, and ++k-left++ or ++k-right++ puts the cursor back where the problem is so you can fix it.
+An error opens a box: ++k-ac++ closes it, and ++k-left++ or ++k-right++ puts the cursor back where the problem is so you can fix it.
 
 | Message | Usual cause |
 |---|---|

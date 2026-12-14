@@ -18,7 +18,7 @@ Type the calculation and press {{=}}. The input appears on the left and the answ
 - **Logs**: {{SHIFT SQ}} log, {{SHIFT EXP}} ln, {{SHIFT POW}} log to any base; {{EXP}} is eˣ.
 - **π, i and more**: {{SHIFT 7}} π, {{SHIFT 9}} i, {{SHIFT 3}} x!, {{SHIFT ×}} nPr, {{SHIFT ÷}} nCr, {{SHIFT )}} |x|.
 - **Negative numbers**: {{−}} works as a minus sign at the start of a line; {{SHIFT −}} types the (−) sign.
-- **Editing**: move with {{LEFT}} {{RIGHT}}, delete with {{DEL}}, clear the line with {{AC}}. {{SHIFT DEL}} (INS): in Math input, the next template you choose (such as a root or a fraction) wraps around the value just before the cursor; in Line input it switches between inserting and overwriting.
+- **Editing**: move with {{LEFT}} {{RIGHT}}, delete with {{DEL}}, and clear the screen (the line and the history) with {{AC}}; {{UNDO}} brings it back. {{SHIFT DEL}} (INS): in Math input, the next template you choose (such as a root or a fraction) wraps around the value just before the cursor; in Line input it switches between inserting and overwriting.
 
 ## Exact and decimal answers
 
@@ -221,11 +221,11 @@ Binary, octal and hexadecimal are in their own tool, [Programmer](programmer.md)
 
 ## History, undo and clearing
 
-{{SHIFT UP}} opens the History list; choose an entry to recall its input, insert its result or delete it. {{UNDO}} takes back your last change and {{SHIFT UNDO}} redoes it. {{AC}} clears only the line you are typing; {{SHIFT AC}} (CLR ALL) clears the history, or everything.
+{{SHIFT UP}} opens the History list; choose an entry to recall its input, insert its result or delete it. {{UNDO}} takes back your last change and {{SHIFT UNDO}} redoes it. {{AC}} clears the screen: the line you are typing and the whole history ({{UNDO}} brings them back). {{SHIFT AC}} (CLR ALL) clears variables and memory after asking: the letters A to Z, Ans, lists, matrices and vectors. It leaves the history and settings alone.
 
 @row
 @shot calc-history-entry | The History entry menu: Recall input, Insert result, Delete entry, Cancel | Choosing a History entry.
-@shot calc-clear-all | The CLR ALL dialog: Clear what? History, Everything, Cancel | {{SHIFT AC}}: CLR ALL.
+@shot calc-clear-all | The CLR ALL dialog: Clear variables and memory? OK, Cancel | {{SHIFT AC}}: CLR ALL.
 @endrow
 
 ## Copy and paste
@@ -236,7 +236,7 @@ To reuse a whole earlier calculation, it is quicker to use History › **Recall 
 
 ## Error messages
 
-An error opens a box: {{AC}} clears the line, and {{LEFT}} or {{RIGHT}} puts the cursor back where the problem is so you can fix it.
+An error opens a box: {{AC}} closes it, and {{LEFT}} or {{RIGHT}} puts the cursor back where the problem is so you can fix it.
 
 | Message | Usual cause |
 |---|---|

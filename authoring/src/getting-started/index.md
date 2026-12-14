@@ -65,7 +65,7 @@ Three rows of pill-shaped keys hold the maths functions. Main faces and their SH
 | {{1}} {{2}} {{3}} | digits | r, θ, x! | U, V, W |
 | {{0}} {{.}} | digits | copy, paste | Z, space |
 | {{DEL}} | delete | INS (insert mode) | |
-| {{AC}} | clear the line | CLR ALL | |
+| {{AC}} | clear the screen | CLR ALL (memory) | |
 | {{×}} {{÷}} | multiply, divide | nPr, nCr | S, T |
 | {{+}} {{−}} | add, subtract | °′″ (degrees, minutes, seconds), (−) negative sign | X, Y |
 | {{×10}} | times ten to a power | Ran# (random number) | " (quote) |
@@ -106,7 +106,8 @@ The calculator keeps a history of your calculations.
 
 - {{UP}} on an empty line walks back through earlier lines in place.
 - {{SHIFT UP}} opens the **History** list, newest first. Choose an entry with {{OK}} to **Recall input** (put the calculation back on the line to edit), **Insert result** or **Delete entry**.
-- {{SHIFT AC}} (CLR ALL) asks what to clear: **History**, or **Everything** (history, variables, lists and matrices).
+- {{AC}} clears the screen: the line and the whole history. {{UNDO}} brings it back.
+- {{SHIFT AC}} (CLR ALL) clears variables and memory (A to Z, Ans, lists, matrices and vectors) after asking.
 
 @shot gs-history | The History list in the Calculator, newest entry first, each with its input on the left and its answer on the right | The History list (SHIFT + ▲).
 

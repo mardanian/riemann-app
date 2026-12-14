@@ -71,7 +71,7 @@ Three rows of pill-shaped keys hold the maths functions. Main faces and their SH
 | ++k-1++ ++k-2++ ++k-3++ | digits | r, θ, x! | U, V, W |
 | ++k-0++ ++k-dot++ | digits | copy, paste | Z, space |
 | ++k-del++ | delete | INS (insert mode) | |
-| ++k-ac++ | clear the line | CLR ALL | |
+| ++k-ac++ | clear the screen | CLR ALL (memory) | |
 | ++k-mul++ ++k-div++ | multiply, divide | nPr, nCr | S, T |
 | ++k-add++ ++k-sub++ | add, subtract | °′″ (degrees, minutes, seconds), (−) negative sign | X, Y |
 | ++k-x10++ | times ten to a power | Ran# (random number) | " (quote) |
@@ -122,7 +122,8 @@ The calculator keeps a history of your calculations.
 
 - ++k-up++ on an empty line walks back through earlier lines in place.
 - ++k-shift+k-up++ opens the **History** list, newest first. Choose an entry with ++k-ok++ to **Recall input** (put the calculation back on the line to edit), **Insert result** or **Delete entry**.
-- ++k-shift+k-ac++ (CLR ALL) asks what to clear: **History**, or **Everything** (history, variables, lists and matrices).
+- ++k-ac++ clears the screen: the line and the whole history. ++k-undo++ brings it back.
+- ++k-shift+k-ac++ (CLR ALL) clears variables and memory (A to Z, Ans, lists, matrices and vectors) after asking.
 
 <figure class="shot" markdown>
 ![The History list in the Calculator, newest entry first, each with its input on the left and its answer on the right](../assets/shots/gs-history.webp){ width="720" height="473" loading=lazy }

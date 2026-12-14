@@ -52,7 +52,7 @@ To change the items of a list or matrix, use the tool that made them: [Statistic
 @shot data-tools | The Data menu: Delete all in this tab… | {{TOOLS}}: delete everything on this tab.
 @endrow
 
-Deleted something by mistake? {{UNDO}} brings it back. To clear the whole memory at once (history, variables, lists and matrices), use {{SHIFT AC}} › **Everything** in the [Calculator](calculator.md#history-undo-and-clearing).
+Deleted something by mistake? {{UNDO}} brings it back. To clear variables, lists and matrices at once, use {{SHIFT AC}} (CLR ALL) in the [Calculator](calculator.md#history-undo-and-clearing); {{AC}} there clears the history.
 
 !!! tip "Start each topic clean"
     Old values in A, B or List 1 can quietly change a later answer. A quick look at Data before a new exercise, or an exam-style practice paper, avoids surprises.
