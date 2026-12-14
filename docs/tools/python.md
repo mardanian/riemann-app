@@ -107,9 +107,11 @@ The number of correct digits roughly doubles at each step, as expected for Newto
 
 The Files tab lists your programs with their lengths. Tap a file to select it and tap it again to open it in the editor. **[New]** makes a new file, **[Rename]** renames the selected one and **[Delete]** deletes it (after asking). Names are letters, digits and `_`, ending in `.py`. A program can `import` another of your files by name, so you can keep useful functions in one file.
 
+Riemann comes with example programs to run and change: **fourier.py** (a square wave from its Fourier series), **taylor.py** (Taylor polynomials of sin x), **euler_rk4.py** (Euler's method against Runge–Kutta), **projectile.py** (with and without air resistance), **binomial.py** (the normal approximation to the binomial), **sir.py** (the SIR epidemic model), **logistic.py** (period doubling in the logistic map), **lorenz.py** (the Lorenz attractor) and **mandelbrot.py**, along with the small triangle.py, primes.py and dice.py.
+
 <figure class="shot" markdown>
 ![Files: fourier.py, triangle.py, primes.py, dice.py, montecarlo.py, newton.py, koch.py, walk.py, mandel.py, forever.py, each with its number of lines; [New] [Rename] [Delete] at the bottom](../assets/shots/py-files.webp){ width="360" height="707" loading=lazy }
-<figcaption markdown="span">The Files tab. Riemann starts with four sample programs.</figcaption>
+<figcaption markdown="span">The Files tab.</figcaption>
 </figure>
 
 ## Drawing
