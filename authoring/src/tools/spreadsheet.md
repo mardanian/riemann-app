@@ -15,7 +15,7 @@ Move the cursor with the arrow keys; {{PGUP}} {{PGDN}} move a screenful. {{TOOLS
 
 To fill a cell, just start typing a number: a box opens for the cell. Press {{=}} to store it; the cursor then moves down to the next cell (Setup can make it move right instead), so a column of numbers is quick to type.
 
-@shot sheet-typing | Typing 64 into cell A1: a box titled A1 = holds 64; the hint line reads ALPHA letter+digits: A1, SHIFT , : range, ALPHA = : Sum( | Typing into A1.
+@shot sheet-typing | Typing 64 into cell A1: a box titled A1 = holds 64; the hint line reads ALPHA letter: A1, SHIFT , : range, S⇔D: $A$1, ALPHA = : Sum( | Typing into A1.
 
 - {{OK}} edits the selected cell, keeping what is there.
 - {{DEL}} clears the selected cell (or the selected range).
@@ -28,6 +28,7 @@ Press {{=}} on an empty cell to start a formula, or type one that contains a cel
 
 - {{ALPHA}} and a letter, then digits, type a reference: {{ALPHA x}} {{1}} is A1, {{ALPHA SQRT}} {{1}} is C1 (the blue letters on the keys).
 - {{SHIFT ,}} types the range colon, as in A1:C1.
+- {{SD}} makes the reference just before the cursor absolute, and pressing it again cycles through the mixed forms: A1 → $A$1 → A$1 → $A1 → A1. See [Absolute references](#absolute-references).
 - {{ALPHA =}} types **Sum(**.
 - Any calculator function works, including the list functions in {{CATALOG}} {{9}}: a range in a formula acts as a list, so **Mean**(A1:C1), **Max**(A1:A20) and **StdDev**(B1:B30) all work.
 
@@ -59,6 +60,12 @@ Six students sat three tests (marks out of 100). Find each student's mean mark, 
 @row
 @shot sheet-select | D1:D6 selected: the range is shaded and the top line shows D1:D6; the hint reads Range: ◀▶▲▼ extend, BACK cancel, TOOLS | A range from D1 to D6.
 @shot sheet-filled | Column D now holds the means 67.666…, 81.333…, 58.333…, 90.333…, 72.333…, 55.333…; D6 shows =Mean(A6:C6) | After Fill down.
+
+### Absolute references
+
+A reference such as A1 is *relative*: when a formula is filled or copied, it moves with it. Put $ in front of the column letter, the row number or both to keep that part fixed: $D$1 always means D1, $A1 keeps column A but lets the row move, and A$1 keeps row 1. While typing a formula, {{SD}} cycles the reference before the cursor through A1, $A$1, A$1 and $A1.
+
+For example, with a rate in D1, type =A1×$D$1 into B1 and fill it down to B6: each row multiplies its own A cell by the same D1 (B6 holds =A6×$D$1). Inserting or deleting rows and columns still moves an absolute reference with the cell it points to.
 @endrow
 
 5. **Statistics**: with D1:D6 still selected (select it again if not), choose {{TOOLS}} {{6}} {{1}} (Statistics › 1-Variable). The Results tab shows the mean of the six means, x̄ = 70.89, with σx = 12.24 and sx = 13.41; scroll with {{DOWN}} for the median and quartiles.
