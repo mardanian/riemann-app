@@ -4,7 +4,7 @@
 [project]
 site_name = "Riemann — Graphing Calculator"
 site_url = "https://riemann-calc.app/"
-site_description = "User guide for Riemann, an offline graphing calculator for Android: exact answers, graphs, statistics, distributions, equations, 3D graphs and Python."
+site_description = "User guide for Riemann, an offline graphing calculator for iPhone and Android: exact answers, graphs, statistics, distributions, equations, 3D graphs and Python."
 site_author = "Yousaf Shah"
 copyright = "&copy; 2026 Yousaf Shah"
 docs_dir = "docs"
