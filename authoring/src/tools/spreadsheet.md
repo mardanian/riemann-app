@@ -13,7 +13,7 @@ The Spreadsheet has three tabs: **Sheet** (the grid), **Chart** and **Results** 
 
 Move the cursor with the arrow keys; {{PGUP}} {{PGDN}} move a screenful. {{TOOLS}} › **Jump** goes to a cell by name, or to the top or bottom row or the first or last column.
 
-To fill a cell, just start typing a number: a box opens for the cell. Press {{=}} to store it; the cursor then moves down to the next cell (Setup can make it move right instead), so a column of numbers is quick to type.
+With the calculator keys (CALC), to fill a cell just start typing a number: a box opens for the cell. Press {{=}} to store it; the cursor then moves down to the next cell (Setup can make it move right instead), so a column of numbers is quick to type.
 
 @shot sheet-typing | Typing 64 into cell A1: a box titled A1 = holds 64; the hint line reads ALPHA letter: A1, SHIFT , : range, S⇔D: $A$1, ALPHA = : Sum( | Typing into A1.
 
@@ -32,7 +32,7 @@ Press {{=}} on an empty cell to start a formula, or type one that contains a cel
 - {{ALPHA =}} types **Sum(**.
 - Any calculator function works, including the list functions in {{CATALOG}} {{9}}: a range in a formula acts as a list, so **Mean**(A1:C1), **Max**(A1:A20) and **StdDev**(B1:B30) all work.
 
-With the phone keyboard you can type text labels as well: tap ⌨ at the right of the input line and type, for example "Test 1", or a formula starting with =, such as =SUM(A1:A3). While you type a formula this way, tap or drag across cells to insert their references. The row above the phone keyboard has ◀ ▶, ▲ ▼ (confirm and move), UNDO, OK and CALC (back to the calculator keys). Text cells are skipped by ranges.
+The Spreadsheet opens with your phone's own keyboard: type numbers, text labels such as "Test 1", or formulas starting with =, such as =SUM(A1:A3). While you type a formula, tap or drag across cells to insert their references. The row above the keyboard has ◀ ▶, ▲ ▼ (confirm and move), UNDO, OK and CALC. **CALC** brings back the calculator keys, for {{SHIFT}}, the {{TOOLS}} menus and the key shortcuts on this page; tap ⌨ at the right of the input line to return to the phone keyboard. Text cells are skipped by ranges.
 
 ## Example: a grade book
 
