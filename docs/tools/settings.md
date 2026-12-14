@@ -5,7 +5,7 @@ description: "Every Riemann setting explained with an example: angle unit, compl
 
 # Settings
 
-Open Settings with ++k-shift+k-home++, or from page 2 of Home: ++k-home++ ++k-cos++ (badge I). Choose a setting with its number key, or select it and press ++k-ok++; then choose an option the same way. The current option has a filled dot. ++k-back++ closes a list. Settings apply to every tool and are kept when you close the app. Screenshots on this page use the **Modern Light** finish.
+Open Settings with ++k-shift+k-home++, or from page 2 of Home: ++k-home++ ++k-cos++ (badge I). Choose a setting with its number key (the 10th row is 0), or select it and press ++k-ok++; then choose an option the same way. The current option has a filled dot. ++k-back++ closes a list. Settings apply to every tool and are kept when you close the app. Screenshots on this page use the **Modern Light** finish.
 
 <figure class="shot" markdown>
 ![Settings: 1 Angle Radian, 2 Complex Mode Real, 3 Display Norm1, 4 Input/Output Math, 5 Fraction Result d/c, 6 √π Result On, 7 ×10ⁿ Key ×10□, 8 S⇔D Key Toggle, 9 Finish Modern Light](../assets/shots/settings-1.webp){ width="720" height="473" loading=lazy }
@@ -124,7 +124,7 @@ All three give the same answer; choose the one that matches how you like to read
 
 ## 10 Digit Grouping
 
-**On (1,234)** (the default) writes the whole-number part of answers with a comma every three digits: 1234567 × 8 is 9,876,536 and −12345 is −12,345. **Off** writes 9876536 and −12345. This setting toggles directly when you choose it. It is the last item on page 1 of Settings, below Finish and with no number key: select it with ++k-down++ and press ++k-ok++.
+**On (1,234)** (the default) writes the whole-number part of answers with a comma every three digits: 1234567 × 8 is 9,876,536 and −12345 is −12,345. **Off** writes 9876536 and −12345. This setting toggles directly when you choose it. It is item 0, the last on page 1 of Settings, below Finish: press ++k-0++.
 
 Grouping applies to answers only. Numbers you type are never grouped, the decimal digits are left alone (1,234,567.891), and hexadecimal, binary and other Programmer results, scientific form and ENG notation are not grouped. When you insert a result into the line with History › **Insert result**, or copy it, the commas are left out, because the comma key separates arguments in input. In a list, the group commas look like the list's own, so {1,234, 5} is the list 1234 and 5; switch grouping off if that is confusing.
 
