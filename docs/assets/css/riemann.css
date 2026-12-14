@@ -60,6 +60,22 @@
 }
 .md-typeset .keys kbd::before, .md-typeset .keys kbd::after { content: none !important; }
 .md-typeset .keys span { padding: 0 0.1em; }
+/* keys whose face is an icon, not text: keep the text (a/b, DEL) for
+   search and screen readers, hide it, and draw the key's icon on top */
+.md-typeset .keys kbd.key-k-frac, .md-typeset .keys kbd.key-k-del { position: relative; color: transparent !important; }
+.md-typeset .keys kbd.key-k-frac::after, .md-typeset .keys kbd.key-k-del::after {
+  content: "" !important; position: absolute; inset: 0;
+  -webkit-mask: var(--key-icon) center / auto 78% no-repeat; mask: var(--key-icon) center / auto 78% no-repeat;
+}
+.md-typeset .keys kbd.key-k-frac::after { -webkit-mask-size: auto 100%; mask-size: auto 100%; }
+.md-typeset .keys kbd.key-k-frac::after {
+  background: #f0ebe3;
+  --key-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 2 14 18'%3E%3Crect x='3' y='3.6' width='8' height='5.5'/%3E%3Crect x='0' y='10.3' width='14' height='1.4'/%3E%3Crect x='3.7' y='13.6' width='6.6' height='4.1' fill='none' stroke='%23000' stroke-width='1.4'/%3E%3C/svg%3E");
+}
+.md-typeset .keys kbd.key-k-del::after {
+  background: #fff;
+  --key-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M8 5h12a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H8l-6-7z'/%3E%3Cpath d='M11 9l6 6M17 9l-6 6'/%3E%3C/svg%3E");
+}
 /* function and system keys: dark slate */
 .md-typeset .keys kbd[class*="key-k-"] { color: #f0ebe3; background: linear-gradient(#5e5a55, #45413d); border-color: #2c2a27; box-shadow: 0 0.1em 0 #23211f; }
 /* digits and the decimal point: cream */
