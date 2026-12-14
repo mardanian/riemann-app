@@ -35,7 +35,7 @@ Press ++k-exe++ on an empty cell to start a formula, or type one that contains a
 - ++k-alpha+k-exe++ types **Sum(**.
 - Any calculator function works, including the list functions in ++k-catalog++ ++k-9++: a range in a formula acts as a list, so **Mean**(A1:C1), **Max**(A1:A20) and **StdDev**(B1:B30) all work.
 
-The Spreadsheet opens with your phone's own keyboard: type numbers, text labels such as "Test 1", or formulas starting with =, such as =SUM(A1:A3). While you type a formula, tap or drag across cells to insert their references. The row above the keyboard has ◀ ▶, ▲ ▼ (confirm and move), UNDO, OK and CALC. **CALC** brings back the calculator keys, for ++k-shift++, the ++k-tools++ menus and the key shortcuts on this page; tap ⌨ at the right of the input line to return to the phone keyboard. Text cells are skipped by ranges.
+The Spreadsheet opens with your phone's own keyboard: type numbers, text labels such as "Test 1", or formulas starting with =, such as =SUM(A1:A3). Drag the sheet with one finger to scroll it; touch and hold a cell, then drag, to select a range (for Fill, Statistics or a Chart, through CALC and ++k-tools++). While you type a formula, tap or drag across cells to insert their references instead. The row above the keyboard has ◀ ▶, ▲ ▼ (confirm and move), UNDO, OK and CALC. **CALC** brings back the calculator keys, for ++k-shift++, the ++k-tools++ menus and the key shortcuts on this page; tap ⌨ at the right of the input line to return to the phone keyboard. Text cells are skipped by ranges.
 
 ## Example: a grade book
 
