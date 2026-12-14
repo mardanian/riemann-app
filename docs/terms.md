@@ -7,19 +7,19 @@ description: "Terms of Use for Riemann — Graphing Calculator: licence, purchas
 
 **Riemann — Graphing Calculator**
 
-**Effective date:** 9 December 2026
+**Effective date:** 14 December 2026
 
-These terms apply to the Riemann app ("the app"), published on Google Play by Shahy Labs (Yousaf Shah, "we", "us"). By installing or using the app you agree to them. They do not affect your statutory rights as a consumer.
+These terms apply to the Riemann app ("the app"), published by Shahy Labs (Yousaf Shah, "we", "us"). By installing or using the app you agree to them. They do not affect your statutory rights as a consumer.
 
 ## Licence
 
-When you buy the app on Google Play you get a personal, non-exclusive, non-transferable licence to install and use it on the Android devices linked to your Google account, for your own personal, educational or professional use. You may not copy, resell, redistribute or modify the app, or try to extract its source code except where the law allows it.
+When you buy the app you get a personal, non-exclusive, non-transferable licence to install and use it on the devices linked to the app store account you bought it with, for your own personal, educational or professional use. You may not copy, resell, redistribute or modify the app, or try to extract its source code except where the law allows it.
 
 Some parts of the app are open-source software used under their own licences; these are listed in the app under **Settings → About Riemann → Licences**, and those licences apply to those parts.
 
 ## Purchases and refunds
 
-Purchases are handled by Google Play under Google's terms. Refund requests follow Google Play's refund policy; you can also contact us. Nothing in these terms limits any rights you have under consumer law, including the Consumer Rights Act 2015 in the UK, for digital content that is faulty or not as described.
+Purchases are handled by the app store you bought the app from, under its terms. Refund requests follow that store's refund policy; you can also contact us. Nothing in these terms limits any rights you have under consumer law, including the Consumer Rights Act 2015 in the UK, for digital content that is faulty or not as described.
 
 ## Using the app responsibly
 

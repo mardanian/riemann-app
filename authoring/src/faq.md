@@ -19,11 +19,18 @@ None. There is no account, no analytics, no advertising and no crash reporting, 
 
 ## How do I get a refund?
 
-Riemann is sold through Google Play, so purchases and refunds are handled by Google under the Google Play refund policy. Request a refund through Google Play; you can also contact us (below). See the [Terms of Use](terms.md).
+<!--android-->Riemann is sold through Google Play, so purchases and refunds are handled by Google under the Google Play refund policy. Request a refund through Google Play; you can also contact us (below).<!--/android--><!--ios Riemann is sold through the App Store, so purchases and refunds are handled by Apple. Request a refund at reportaproblem.apple.com; you can also contact us (below).--> See the [Terms of Use](terms.md).
 
+<!--android-->
 ## Which Android versions are supported?
 
 Android 8.0 (Oreo) or newer.
+<!--/android-->
+<!--ios
+## Which iPhones are supported?
+
+Any iPhone with iOS 15 or newer.
+-->
 
 ## Can I change how it looks?
 
@@ -47,7 +54,7 @@ Yes: this guide is built into the app and works offline. Press {{SHIFT TOOLS}} (
 
 ## How do I contact support?
 
-Email <span class="em" data-e="[[112,112,117,115],[64,116,114,111],[109,101,105,114],[45,110,110,97],[99,108,97,99],[112,112,97,46]]">email: enable JavaScript to view</span>. Please say which phone and Android version you use and what you were doing when the problem happened.
+Email <span class="em" data-e="[[112,112,117,115],[64,116,114,111],[109,101,105,114],[45,110,110,97],[99,108,97,99],[112,112,97,46]]">email: enable JavaScript to view</span>. Please say which phone and system version you use and what you were doing when the problem happened.
 
 ## Legal
 

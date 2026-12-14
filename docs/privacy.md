@@ -7,9 +7,9 @@ description: "Privacy Policy for Riemann — Graphing Calculator. Riemann collec
 
 **Riemann — Graphing Calculator**
 
-**Effective date:** 8 December 2026
+**Effective date:** 14 December 2026
 
-Riemann ("the app") is a graphing calculator for Android (and later iOS), published by Yousaf Shah ("we").
+Riemann ("the app") is a graphing calculator app, published by Yousaf Shah ("we").
 
 ## Summary
 
@@ -37,7 +37,7 @@ The app is suitable for students of all ages and collects no data from anyone, i
 
 ## Payments
 
-If you buy the app, the purchase is handled by Google Play (or the Apple App Store) under their privacy policies; we do not receive your payment details.
+If you buy the app, the purchase is handled by the app store you buy it from, under its privacy policy; we do not receive your payment details.
 
 ## Changes
 
