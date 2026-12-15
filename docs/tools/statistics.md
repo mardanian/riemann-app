@@ -87,7 +87,9 @@ With **Do** set to Calculate Regression, ++k-exe++ shows the coefficients, the c
 <figcaption markdown="span">Calculate Regression.</figcaption>
 </figure>
 
-So height ≈ 0.908 × arm span + 16.5, with a very strong positive correlation (r = 0.992). The coefficients a, b, r and the other results are kept in ++k-catalog++ › Statistics, so you can use them in the Calculator (see [Regression and prediction](../examples/linear-regression.md)).
+So height ≈ 0.908 × arm span + 16.5, with a very strong positive correlation (r = 0.992). The coefficients a, b, r and the other results are kept in ++k-catalog++ › Statistics, so you can use them in the Calculator (see [Regression and prediction](../examples/linear-regression.md)). For Med-Med, the line's three summary points are kept there too, as x₁, y₁, x₂, y₂, x₃ and y₃. These results are kept when you close the app.
+
+On the Result tab of a regression, ++k-tools++ saves more of it: **Copy y= to Graphs** puts the fitted equation, with its coefficients, into the first empty y= of [Graphs](graphs.md), and **Residuals to a list** puts each point's y − f(x) into the first empty list.
 
 <figure class="anim" markdown>
 <video autoplay loop muted playsinline preload="metadata" width="720" height="474" poster="../../assets/video/stats-regressions-poster.webp" aria-label="Animation: on Setup, the regression Type changes from Linear to Quadratic to Exponential, and each time Draw Plot shows the data with the new fitted curve and its r or r² value"><source src="../assets/video/stats-regressions.mp4" type="video/mp4"></video>
@@ -113,5 +115,9 @@ Set **Do** to Hypothesis Test. The **Test** line chooses: 1-Sample Z, 2-Sample Z
 </div>
 
 The p-value is 0.377, far above 0.05, so there is no evidence that the mean height differs from 165 cm.
+
+After a test, the **Plot** tab draws the test's distribution (normal for z, t, χ² or F) with the statistic marked and the p-value shaded: both tails for a two-sided test, one tail otherwise.
+
+For χ² tests, ++k-tools++ on the Result tab saves the details: a Goodness-of-Fit test's contributions to the first empty list, and a Two-Way test's expected counts or contributions to the first unused matrix letter.
 
 **Confidence Interval** works the same way, with 1-Sample Z, 2-Sample Z, 1-Proportion Z, 2-Proportion Z, 1-Sample t and 2-Sample t intervals and a C-Level.
