@@ -150,7 +150,7 @@ The correlation is strong ($r = 0.956$); the line predicts a Test 2 mark of $0.6
 ## The TOOLS menu
 
 <figure class="shot" markdown>
-![The Spreadsheet menu: Edit, Select, Insert / Delete, Jump, Sequence, Statistics, Store / Recall, Recalculate, Setup](../assets/shots/sheet-menu.webp){ width="720" height="473" loading=lazy }
+![The Spreadsheet menu: Edit, Select, Insert / Delete, Jump, Sequence, Statistics, Store / Recall, Recalculate, Setup, File (SHEET1)](../assets/shots/sheet-menu.webp){ width="720" height="473" loading=lazy }
 <figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> on the Sheet tab.</figcaption>
 </figure>
 
@@ -165,6 +165,7 @@ The correlation is strong ($r = 0.956$); the line predicts a Test 2 mark of $0.6
 | 7 Store / Recall | Store to List, Matrix or Vector; Recall List, Matrix or Vector into the sheet |
 | 8 Recalculate | recalculate every formula now |
 | 9 Setup | Auto Recalculation (On/Off), Cursor Moves (Down/Right) |
+| 0 File | New, Open, Save as, Delete, Import CSV, Export CSV ([below](#files-and-csv)) |
 
 **Copy and paste**: select a cell or range, choose Edit › Copy (or Cut), move to where it should go and press ++k-ok++ to paste. Formulas are pasted with their references moved, as with Fill.
 
@@ -208,6 +209,28 @@ For example, to list the first ten square numbers in column F: put the cursor on
 <figure class="shot" markdown>
 ![The Store / Recall menu: Store to List, Store to Matrix, Store to Vector, Recall List, Recall Matrix, Recall Vector](../assets/shots/sheet-store.webp){ width="720" height="473" loading=lazy }
 <figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> <span class="keys"><kbd class="key-k-7">7</kbd></span>: Store / Recall.</figcaption>
+</figure>
+
+### Files and CSV
+
+You can keep several sheets. The open sheet's name is on the **File** item (++k-tools++ ++k-0++); the first is SHEET1.
+
+- **New** puts the open sheet away and starts a blank one (SHEET2, SHEET3, …).
+- **Open** lists your other sheets; choosing one puts the open sheet away and opens it.
+- **Save as** gives the open sheet a new name: up to 12 letters and digits (type letters with ++k-alpha++).
+- **Delete** lists the other sheets; the one you choose is deleted.
+
+Sheets are kept with the rest of the app's data; nothing needs saving by hand.
+
+**Import CSV** opens your phone's file picker. The file you choose becomes a new sheet named after it, and the open sheet is kept. Numbers become numbers, fields starting with `=` become formulas, and anything else becomes a label. Commas or semicolons both work as separators.
+
+**Export CSV** saves the open sheet as a `.csv` file wherever you choose (Downloads, Drive, …), ready for Excel, Google Sheets or another app. Formulas are written as their values.
+
+Riemann never sees your other files: the phone's picker shows them, and only the file you choose is read or written. No storage permission is needed.
+
+<figure class="shot" markdown>
+![The File menu: New, Open, Save as, Delete, Import CSV, Export CSV; the title reads File: SHEET1](../assets/shots/sheet-file.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> <span class="keys"><kbd class="key-k-0">0</kbd></span>: File.</figcaption>
 </figure>
 
 ## Tips

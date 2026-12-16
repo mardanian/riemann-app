@@ -7,7 +7,7 @@ description: Privacy Policy for Riemann — Graphing Calculator. Riemann collect
 
 **Riemann — Graphing Calculator**
 
-**Effective date:** 14 December 2026
+**Effective date:** 16 December 2026
 
 Riemann ("the app") is a graphing calculator app, published by Yousaf Shah ("we").
 
@@ -24,12 +24,13 @@ Everything you create — calculation history, variables, lists, matrices, graph
 - No account or sign-in.
 - No analytics, tracking, advertising or advertising identifiers.
 - No crash reporting to us or third parties.
-- No access to your contacts, location, camera, microphone or files outside the app.
+- No access to your contacts, location, camera or microphone.
+- No access to files outside the app, except one you choose yourself: when you import or export a spreadsheet (CSV) or Python file, your device's own file picker opens, and only the file you pick is read or written. Nothing is read or written in the background.
 - No network requests.
 
 ## Permissions
 
-The app requests no runtime permissions.
+The app requests no runtime permissions. Importing and exporting files uses your device's file picker, which needs no storage permission.
 
 ## Children
 

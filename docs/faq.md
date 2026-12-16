@@ -11,7 +11,7 @@ Yes. Riemann works entirely on your phone and never needs an internet connection
 
 ## What data does Riemann collect?
 
-None. There is no account, no analytics, no advertising and no crash reporting, and the app asks for no permissions. Your calculations, graphs, lists, spreadsheets, figures and Python files are saved only in the app's own storage on your phone, and uninstalling the app deletes them. See the [Privacy Policy](privacy.md).
+None. There is no account, no analytics, no advertising and no crash reporting, and the app asks for no permissions. Your calculations, graphs, lists, spreadsheets, figures and Python files are saved only in the app's own storage on your phone, and uninstalling the app deletes them. Files leave or enter the app only when you export or import one yourself, through your phone's file picker. See the [Privacy Policy](privacy.md).
 
 ## Can I use Riemann in an exam?
 

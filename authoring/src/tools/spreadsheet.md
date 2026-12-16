@@ -112,7 +112,7 @@ The correlation is strong ($r = 0.956$); the line predicts a Test 2 mark of $0.6
 
 ## The TOOLS menu
 
-@shot sheet-menu | The Spreadsheet menu: Edit, Select, Insert / Delete, Jump, Sequence, Statistics, Store / Recall, Recalculate, Setup | {{TOOLS}} on the Sheet tab.
+@shot sheet-menu | The Spreadsheet menu: Edit, Select, Insert / Delete, Jump, Sequence, Statistics, Store / Recall, Recalculate, Setup, File (SHEET1) | {{TOOLS}} on the Sheet tab.
 
 | Menu | Items |
 |---|---|
@@ -125,6 +125,7 @@ The correlation is strong ($r = 0.956$); the line predicts a Test 2 mark of $0.6
 | 7 Store / Recall | Store to List, Matrix or Vector; Recall List, Matrix or Vector into the sheet |
 | 8 Recalculate | recalculate every formula now |
 | 9 Setup | Auto Recalculation (On/Off), Cursor Moves (Down/Right) |
+| 0 File | New, Open, Save as, Delete, Import CSV, Export CSV ([below](#files-and-csv)) |
 
 **Copy and paste**: select a cell or range, choose Edit › Copy (or Cut), move to where it should go and press {{OK}} to paste. Formulas are pasted with their references moved, as with Fill.
 
@@ -151,6 +152,25 @@ For example, to list the first ten square numbers in column F: put the cursor on
 **Store to List** copies the selected column into a list (it asks for the list number, 1 to 26), ready for the [Statistics](statistics.md) tool or the list functions of the [Calculator](calculator.md#lists). **Store to Matrix** and **Store to Vector** do the same for a block of cells. **Recall** copies a list, matrix or vector into the sheet, starting at the cursor (a list goes down a column, or along a row if Cursor Moves is Right). For example, select D1:D6 and choose {{TOOLS}} {{7}} {{1}}, then {{3}} {{=}}: the six means are now List 3 (check in [Data](data.md)).
 
 @shot sheet-store | The Store / Recall menu: Store to List, Store to Matrix, Store to Vector, Recall List, Recall Matrix, Recall Vector | {{TOOLS}} {{7}}: Store / Recall.
+
+### Files and CSV
+
+You can keep several sheets. The open sheet's name is on the **File** item ({{TOOLS}} {{0}}); the first is SHEET1.
+
+- **New** puts the open sheet away and starts a blank one (SHEET2, SHEET3, …).
+- **Open** lists your other sheets; choosing one puts the open sheet away and opens it.
+- **Save as** gives the open sheet a new name: up to 12 letters and digits (type letters with {{ALPHA}}).
+- **Delete** lists the other sheets; the one you choose is deleted.
+
+Sheets are kept with the rest of the app's data; nothing needs saving by hand.
+
+**Import CSV** opens your phone's file picker. The file you choose becomes a new sheet named after it, and the open sheet is kept. Numbers become numbers, fields starting with `=` become formulas, and anything else becomes a label. Commas or semicolons both work as separators.
+
+**Export CSV** saves the open sheet as a `.csv` file wherever you choose (Downloads, Drive, …), ready for Excel, Google Sheets or another app. Formulas are written as their values.
+
+Riemann never sees your other files: the phone's picker shows them, and only the file you choose is read or written. No storage permission is needed.
+
+@shot sheet-file | The File menu: New, Open, Save as, Delete, Import CSV, Export CSV; the title reads File: SHEET1 | {{TOOLS}} {{0}}: File.
 
 ## Tips
 
