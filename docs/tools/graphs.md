@@ -73,19 +73,19 @@ Press ++k-ok++ on the Graph tab to start tracing. ++k-left++ ++k-right++ move al
 |---|---|
 | Trace | the same as ++k-ok++ |
 | Solve | roots, maximum, minimum, intersection, y-intercept, ∫dx, x-Cal, y-Cal (below) |
-| Zoom | In, Out, Auto, Standard, Trigonometric, Initial, Square, Box, Integer, Previous |
+| Zoom | In, Out, Auto, Standard, Trigonometric, Initial, Square, Box, Integer, Previous; Round and Factor on page 2 |
 | View Window | set Xmin, Xmax, Xscale, Ymin, Ymax, Yscale, Tmin, Tmax |
 | Sketch | draw a tangent, normal, inverse, point, line, circle, vertical or horizontal line on the graph |
 | Colour | change a graph's colour |
 | Full screen | hide the tabs |
 | Modify | change the letters in your functions with the arrow keys (below) |
-| Table with Graph | show the table under the graph |
+| Table with Graph | show the table under the graph; while you trace, it moves to the row nearest the cursor |
 | Show V-Win | show the window settings |
-| Derivative | show dy/dx while tracing (page 2 of the menu) |
+| Derivative | show dy/dx while tracing, and a y′ column beside each y in the table (page 2 of the menu) |
 
 ### Zoom and View Window
 
-++k-tools++ ++k-3++ opens **Zoom**. **Auto** fits the y-range to your graphs; **Standard** is −10 to 10; **Trigonometric** suits sin and cos in the current angle unit; **Square** makes circles look round; **Box** zooms to a box you mark with the cursor; **Previous** goes back.
+++k-tools++ ++k-3++ opens **Zoom**. **Auto** fits the y-range to your graphs; **Standard** is −10 to 10; **Trigonometric** suits sin and cos in the current angle unit; **Square** makes circles look round; **Box** zooms to a box you mark with the cursor; **Previous** goes back. On page 2, **Round** makes each step of the cursor a round number (such as 0.05), so tracing lands on values like x = 0.25, and **Factor** sets how much **In** and **Out** zoom, separately for x and y (2 at first).
 
 <figure class="shot" markdown>
 ![The Zoom menu: In, Out, Auto, Standard, Trigonometric, Initial, Square, Box, Integer, Previous](../assets/shots/graphs-zoom.webp){ width="720" height="473" loading=lazy }
@@ -178,7 +178,7 @@ Use letters in a function, like $y_1=Ax^2+B$ (type ++k-alpha+k-x++ for A and ++k
 <figcaption markdown="span">Sliders appear for each letter.</figcaption>
 </figure>
 
-On the Graph tab, **Modify** (++k-tools++ ++k-8++) does the same while you watch the graph: ++k-up++ ++k-down++ choose the letter, ++k-left++ ++k-right++ step it, and typing a number sets it exactly.
+On the Graph tab, **Modify** (++k-tools++ ++k-8++) does the same while you watch the graph: ++k-up++ ++k-down++ choose the letter, ++k-left++ ++k-right++ step it, and typing a number sets it exactly. ++k-ok++ copies the graph, with the letters' current values written in, to the next empty line: keep a fit you like and carry on changing the letters.
 
 <figure class="anim" markdown>
 <video autoplay loop muted playsinline preload="metadata" width="720" height="474" poster="../../assets/video/graphs-modify-poster.webp" aria-label="Animation: Modify on the graph of y = Ax² + B. Stepping B moves the parabola up and down; stepping A makes it narrower or wider"><source src="../assets/video/graphs-modify.mp4" type="video/mp4"></video>

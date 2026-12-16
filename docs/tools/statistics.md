@@ -118,6 +118,8 @@ The p-value is 0.377, far above 0.05, so there is no evidence that the mean heig
 
 After a test, the **Plot** tab draws the test's distribution (normal for z, t, χ² or F) with the statistic marked and the p-value shaded: both tails for a two-sided test, one tail otherwise.
 
+**ANOVA** is one-way (a factor list and a data list) or two-way (two factor lists). Two-way ANOVA works with any number of values in each combination of levels: when the groups are unequal it uses Type III sums of squares, and when a combination has no values, or none has two, the interaction row is left out.
+
 For χ² tests, ++k-tools++ on the Result tab saves the details: a Goodness-of-Fit test's contributions to the first empty list, and a Two-Way test's expected counts or contributions to the first unused matrix letter.
 
 **Confidence Interval** works the same way, with 1-Sample Z, 2-Sample Z, 1-Proportion Z, 2-Proportion Z, 1-Sample t and 2-Sample t intervals and a C-Level.
