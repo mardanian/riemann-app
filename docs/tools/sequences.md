@@ -24,7 +24,7 @@ On the Define tab, ++k-tools++ opens **Type**:
 | aₙ₊₁ from aₙ | each term from the one before, with a first term a₁ | $a_{n+1} = 1.05a_n$, $a_1 = 200$ |
 | aₙ₊₂ from aₙ, aₙ₊₁ | each term from the two before, with a₁ and a₂ | $a_{n+2} = a_{n+1} + a_n$ |
 
-**Add sequence** adds a second sequence bₙ and then a third, cₙ, of the same type; their formulas can use each other's terms. **Remove last sequence** removes the last one, and the last item switches the selected sequence off (it stays defined but leaves the table and graph).
+**Add sequence** adds a second sequence bₙ and then a third, cₙ, of the same type; their formulas can use each other's terms. Choosing a type with the cursor on the **Type** line sets it for every sequence; with the cursor on a sequence's own lines it sets just that one, so you can mix them: for example aₙ = 2n with bₙ₊₁ = bₙ + aₙ. The Type line then reads *mixed*. **Remove last sequence** removes the last one, and the last item switches the selected sequence off (it stays defined but leaves the table and graph).
 
 ## Type the formulas
 
@@ -88,13 +88,14 @@ The sum is one less than $F_{22} = 17711$, an identity you can prove by inductio
 The Graph tab draws the sequences. ++k-tools++ on it chooses what to draw:
 
 <figure class="shot" markdown>
-![The Graph menu: Terms aₙ against n, Sums Σaₙ against n, Web graph aₙ₊₁ = f(aₙ)](../assets/shots/seq-graph-menu.webp){ width="720" height="473" loading=lazy }
+![The Graph menu: Terms aₙ against n, Sums Σaₙ against n, Web graph aₙ₊₁ = f(aₙ), Phase bₙ against aₙ, Help: Sequences](../assets/shots/seq-graph-menu.webp){ width="720" height="473" loading=lazy }
 <figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> on the Graph tab.</figcaption>
 </figure>
 
 - **Terms aₙ against n** plots the terms as points joined by lines; ++k-up++ ++k-down++ move along them and the value shows at the bottom.
 - **Sums Σaₙ against n** plots the running sums.
-- **Web graph** (for aₙ₊₁ from aₙ) draws $y = f(x)$ and $y = x$, then the cobweb one step for each ++k-ok++.
+- **Web graph** (for aₙ₊₁ from aₙ) draws $y = f(x)$ and $y = x$, then the cobweb one step for each ++k-ok++. It starts from the term at **n from** on the Define tab (a₁ unless you change it).
+- **Phase bₙ against aₙ** (with two sequences) plots each pair (aₙ, bₙ) as a point, joined in order of n: the path of linked sequences such as predator and prey populations.
 
 ### Example: a web graph
 

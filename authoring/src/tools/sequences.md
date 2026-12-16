@@ -21,7 +21,7 @@ On the Define tab, {{TOOLS}} opens **Type**:
 | aₙ₊₁ from aₙ | each term from the one before, with a first term a₁ | $a_{n+1} = 1.05a_n$, $a_1 = 200$ |
 | aₙ₊₂ from aₙ, aₙ₊₁ | each term from the two before, with a₁ and a₂ | $a_{n+2} = a_{n+1} + a_n$ |
 
-**Add sequence** adds a second sequence bₙ and then a third, cₙ, of the same type; their formulas can use each other's terms. **Remove last sequence** removes the last one, and the last item switches the selected sequence off (it stays defined but leaves the table and graph).
+**Add sequence** adds a second sequence bₙ and then a third, cₙ, of the same type; their formulas can use each other's terms. Choosing a type with the cursor on the **Type** line sets it for every sequence; with the cursor on a sequence's own lines it sets just that one, so you can mix them: for example aₙ = 2n with bₙ₊₁ = bₙ + aₙ. The Type line then reads *mixed*. **Remove last sequence** removes the last one, and the last item switches the selected sequence off (it stays defined but leaves the table and graph).
 
 ## Type the formulas
 
@@ -69,11 +69,12 @@ The sum is one less than $F_{22} = 17711$, an identity you can prove by inductio
 
 The Graph tab draws the sequences. {{TOOLS}} on it chooses what to draw:
 
-@shot seq-graph-menu | The Graph menu: Terms aₙ against n, Sums Σaₙ against n, Web graph aₙ₊₁ = f(aₙ) | {{TOOLS}} on the Graph tab.
+@shot seq-graph-menu | The Graph menu: Terms aₙ against n, Sums Σaₙ against n, Web graph aₙ₊₁ = f(aₙ), Phase bₙ against aₙ, Help: Sequences | {{TOOLS}} on the Graph tab.
 
 - **Terms aₙ against n** plots the terms as points joined by lines; {{UP}} {{DOWN}} move along them and the value shows at the bottom.
 - **Sums Σaₙ against n** plots the running sums.
-- **Web graph** (for aₙ₊₁ from aₙ) draws $y = f(x)$ and $y = x$, then the cobweb one step for each {{OK}}.
+- **Web graph** (for aₙ₊₁ from aₙ) draws $y = f(x)$ and $y = x$, then the cobweb one step for each {{OK}}. It starts from the term at **n from** on the Define tab (a₁ unless you change it).
+- **Phase bₙ against aₙ** (with two sequences) plots each pair (aₙ, bₙ) as a point, joined in order of n: the path of linked sequences such as predator and prey populations.
 
 ### Example: a web graph
 
