@@ -10,6 +10,12 @@ Each example states a problem, shows every key press, and checks the answer. The
 | Example | Level | Tools |
 |---|---|---|
 | [Quadratic and turning point](quadratic-turning-point.md) | GCSE / A level | Equations, Graphs |
+| [Mean and standard deviation](standard-deviation.md) | GCSE / A level | Statistics |
+| [Compound interest](compound-interest.md) | GCSE / A level | Calculator |
+| [Right-angled trigonometry](right-angled-trigonometry.md) | GCSE | Calculator |
+| [The cosine rule and the sine rule](sine-cosine-rule.md) | GCSE / A level | Calculator |
+| [The tangent to a curve](tangent-to-a-curve.md) | A level | Calculator, Graphs |
+| [Exponential equations and logarithms](logarithms.md) | GCSE / A level | Calculator |
 | [Where two curves meet](intersection-of-curves.md) | GCSE / A level | Graphs |
 | [Area under a curve](area-under-curve.md) | A level | Graphs, Calculator |
 | [Three simultaneous equations](simultaneous-equations.md) | A level / university | Equations |

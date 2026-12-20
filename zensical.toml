@@ -39,6 +39,12 @@ nav = [
   { "Worked examples" = [
     "examples/index.md",
     { "Quadratic and turning point" = "examples/quadratic-turning-point.md" },
+    { "Mean and standard deviation" = "examples/standard-deviation.md" },
+    { "Compound interest" = "examples/compound-interest.md" },
+    { "Right-angled trigonometry" = "examples/right-angled-trigonometry.md" },
+    { "The cosine rule and the sine rule" = "examples/sine-cosine-rule.md" },
+    { "The tangent to a curve" = "examples/tangent-to-a-curve.md" },
+    { "Exponential equations and logarithms" = "examples/logarithms.md" },
     { "Where two curves meet" = "examples/intersection-of-curves.md" },
     { "Area under a curve" = "examples/area-under-curve.md" },
     { "Three simultaneous equations" = "examples/simultaneous-equations.md" },
