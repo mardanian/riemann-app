@@ -195,6 +195,26 @@ turtle.hideturtle()
 <figcaption markdown="span">The Koch snowflake. Each level multiplies the perimeter by $\frac43$.</figcaption>
 </figure>
 
+
+All the turtle functions (the short names are aliases):
+
+| Function | What it does |
+|---|---|
+| `forward(d)` `fd` · `backward(d)` `back` `bk` | move d units, drawing if the pen is down |
+| `left(a)` `lt` · `right(a)` `rt` | turn a degrees |
+| `goto(x, y)` `setpos` `setposition` · `setx(x)` · `sety(y)` | move to a point |
+| `setheading(a)` `seth` · `home()` | face a direction (0 is right, 90 up); back to (0, 0) facing right |
+| `penup()` `pu` `up` · `pendown()` `pd` `down` · `isdown()` | lift or lower the pen |
+| `pencolor(c)` `color` · `pensize(w)` `width` | colour (a name such as "red", or (r, g, b)) and line width (up to 5); with no argument they return the current value |
+| `circle(r[, extent])` | a circle of radius r, or an arc of `extent` degrees, turning left |
+| `dot([size][, colour])` · `write(text)` | a filled dot; text at the turtle |
+| `position()` `pos` · `xcor()` · `ycor()` · `heading()` | where the turtle is and which way it faces |
+| `distance(x, y)` · `towards(x, y)` | the distance to a point, and the heading that faces it |
+| `hideturtle()` `ht` · `showturtle()` `st` · `isvisible()` | hide or show the turtle |
+| `clear()` · `reset()` | clear the drawing; `reset` also sends the turtle home |
+| `done()` `mainloop()` | show the drawing now (the end of the program does the same) |
+| `speed(n)` · `shape(name)` | accepted so programs written for desktop Python run; drawing is always instant |
+
 ### Pixels: lcdplot
 
 `from lcdplot import *` draws single pixels on a 384 × 192 screen, with (0, 0) at the top left: `set_pixel(x, y, color)`, `get_pixel(x, y)`, `draw_string(x, y, "text", color, size)` (size `"small"`, `"medium"` or `"large"`), `clear_screen()` and `show_screen()`. Colours are (red, green, blue) tuples from 0 to 255.

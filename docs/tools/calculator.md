@@ -156,14 +156,35 @@ For example, the number of ways to choose 6 numbers from 49 is ++k-4++ ++k-9++ +
 
 The random functions give a new value each time: **Ran#** (++k-shift+k-x10++) a number from 0 to 1, **RanInt#**(1, 6) a dice roll, **RanNorm#**(σ, μ) a normal value, **RanBin#**(n, p) a binomial count, **RanList#**(n) a list of n random numbers and **RanSamp#**(list, n) a sample of n items from a list (add a third argument 1 to sample without replacement). RanInt#, RanNorm# and RanBin# take an optional last argument, a count, to give a whole list: RanInt#(1, 6, 50) rolls fifty dice at once.
 
+### Other functions
+
+- **Inverse hyperbolic functions**: sinh⁻¹, cosh⁻¹ and tanh⁻¹ are in ++k-catalog++ › Hyperbolic, next to sinh, cosh and tanh.
+- **Second derivative**: d²/dx² (++k-catalog++ ++k-1++ ++k-2++) works like d/dx: d²/dx²(x³)|x=2 = 12.
+- **Int, Intg and Frac**: Int is the integer part (towards zero: Int(−2.5) = −2), Intg the greatest integer ≤ x (Intg(−2.5) = −3), and Frac the fractional part (Frac(−2.5) = −0.5).
+- **MOD**(a, b): the remainder of a ÷ b for whole numbers, with the sign of b: MOD(17, 5) = 2 and MOD(−17, 5) = 3.
+- **|x|**: the absolute value, also ++k-shift+k-rp++; for a complex number, its modulus.
+- **Range (~)**: stores one value in a run of letters. 0→A~F sets A, B, C, D, E and F to 0 in one go (→ is ++k-shift+k-x++; ~ is in ++k-catalog++ › Other).
+
 ### Distribution functions
 
-The distribution functions calculate inside any expression. The arguments go in this order:
+The distribution functions calculate inside any expression. PD is the probability (or density) at x; CD is a cumulative probability; the Inv functions go from a probability back to x. Square brackets mark arguments you can leave out.
 
-- **NormCD**(lower, upper[, σ, μ]), **NormPD**(x[, σ, μ]); σ = 1 and μ = 0 if you leave them out.
-- **InvNormCD**([tail,] p[, σ, μ]): the x with area p to its left. For example InvNormCD(0.975) = 1.959963985, the 95% two-sided critical value.
-- **BinomialPD**(x, n, p) and **BinomialCD**(x, n, p) for P(X = x) and P(X ≤ x); **PoissonPD**(x, λ) and **PoissonCD**(x, λ) likewise.
-- tCD, ChiCD and FCD take (lower, upper, degrees of freedom). Their inverses take the **upper**-tail area: InvTCD(0.025, 9) = 2.262157163 is the 5% two-sided t critical value for 9 degrees of freedom, and InvChiCD(0.05, 2) = 5.991464547.
+| Distribution | PD | CD | Inverse |
+|---|---|---|---|
+| Normal | NormPD(x[, σ, μ]) | NormCD(lower, upper[, σ, μ]) | InvNormCD([tail,] p[, σ, μ]) |
+| Student t | tPD(x, df) | tCD(lower, upper, df) | InvTCD(p, df) |
+| χ² | ChiPD(x, df) | ChiCD(lower, upper, df) | InvChiCD(p, df) |
+| F | FPD(x, n df, d df) | FCD(lower, upper, n df, d df) | InvFCD(p, n df, d df) |
+| Binomial | BinomialPD(x, n, p) | BinomialCD([lower,] upper, n, p) | InvBinomialCD(P, n, p) |
+| Poisson | PoissonPD(x, λ) | PoissonCD([lower,] upper, λ) | InvPoissonCD(P, λ) |
+| Geometric | GeoPD(x, p) | GeoCD([lower,] upper, p) | InvGeoCD(P, p) |
+| Hypergeometric | HypergeoPD(x, n, M, N) | HypergeoCD([lower,] upper, n, M, N) | InvHypergeoCD(P, n, M, N) |
+
+- **Normal**: σ = 1 and μ = 0 if you leave them out. InvNormCD's tail is −1 (left, the default), 0 (central) or 1 (right): InvNormCD(0.975) = 1.959963985, the 95% two-sided critical value.
+- **t, χ² and F**: the inverses take the **upper**-tail area. InvTCD(0.025, 9) = 2.262157163 is the 5% two-sided t critical value for 9 degrees of freedom, and InvChiCD(0.05, 2) = 5.991464547.
+- **Discrete CDs**: with one bound they give P(X ≤ upper); with two, P(lower ≤ X ≤ upper). BinomialCD(5, 10, 0.5) = 0.623046875, and PoissonCD(2, 3) = 0.4231900811 is P(X ≤ 2) when λ = 3. The discrete inverses give the smallest x with P(X ≤ x) at least P.
+- **Geometric**: X is the number of the trial with the first success (1, 2, 3, …): GeoCD(1, 2, 0.8) = 0.96.
+- **Hypergeometric**: n items drawn from N, of which M are successes: HypergeoPD(1, 5, 10, 20) = 0.1354489164 is the chance of exactly one success in 5 draws from 20 items, 10 of them successes.
 
 For a probability with a picture and a choice of tails, use the [Distributions](distributions.md) tool.
 
@@ -285,6 +306,24 @@ After a calculation in [Statistics](statistics.md), its results are in ++k-catal
 <figcaption markdown="span">60 mph in m/s, and an oven temperature in °C.</figcaption>
 </figure>
 </div>
+
+The units in each category:
+
+| Category | Units |
+|---|---|
+| Length | fm, Å (ångström), μm, mm, cm, m, km, AU (astronomical unit), l.y. (light year), pc (parsec), Mil (thousandth of an inch), in, ft, yd, fath (fathom), rd (rod), mile, n mile (nautical mile) |
+| Area | cm², m², ha (hectare), km², in², ft², yd², acre, mile² |
+| Volume | cm³, mL, L, m³, in³, ft³, fl oz (UK and US), gal (US and UK), pt (pint), qt (quart), tsp, tbsp, cup |
+| Time | ns, μs, ms, s, min, h, day, week, yr (year), s-yr (sidereal year), t-yr (tropical year) |
+| Temperature | °C, K, °F, °R (Rankine) |
+| Velocity | m/s, km/h, knot, ft/s, mile/h |
+| Mass | u (atomic mass unit), mg, g, kg, mton (metric ton), oz, lb, slug, ton (short), ton (long) |
+| Force | N, lbf (pound-force), tonf, dyne, kgf (kilogram-force) |
+| Pressure | Pa, kPa, mmH₂O, mmHg, atm, inH₂O, inHg, lbf/in² (psi), bar, kgf/cm² |
+| Energy | eV, J, cal (thermochemical, 15 °C and IT), kcal (the same three), l-atm (litre-atmosphere), kW·h, ft·lbf, Btu, erg, kgf·m |
+| Power | W, cal/s, hp (horsepower), ft·lbf/s, Btu/min |
+
+For example, a tyre at 32 psi is 32[lbf/in²]▶[kPa] = 220.6 kPa (to 4 figures), and 1 kW·h is 3600000 J.
 
 Temperature conversions include the offset (0 °C is 273.15 K), so convert a single temperature, not a difference. Units from different categories cannot be converted: you get **Can't convert**.
 
