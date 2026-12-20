@@ -14,9 +14,11 @@ hide:
 
 <p class="rm-tagline">A full scientific and graphing calculator for iPhone and Android, with physical-style keys and textbook maths. It works offline, with no ads, no account and no data collection.</p>
 
-<!-- TODO: when the Play listing is live, replace its span with
-     <a class="rm-play" href="(Google Play listing URL)">Get it on Google Play</a> -->
-<a class="rm-play" href="https://apps.apple.com/app/id6847099295">Download on the App Store</a>
+<!-- The official store badges, unaltered (Apple Marketing Tools; Google Play
+     badges). Google's badge must link to the live listing: until production,
+     the text note stays. Then replace the span with
+     <a class="rm-badge rm-badge--play" href="(Google Play listing URL)"><img src="assets/img/badges/google-play.png" alt="Get it on Google Play" width="646" height="250"></a> -->
+<a class="rm-badge" href="https://apps.apple.com/app/id6847099295"><img src="assets/img/badges/app-store-black.svg" alt="Download on the App Store" width="120" height="40"></a>
 <span class="rm-play rm-play--soon" role="note" aria-disabled="true">Coming soon to Google Play</span>
 <a class="rm-secondary" href="getting-started/">Read the guide</a>
 </div>
