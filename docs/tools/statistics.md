@@ -116,10 +116,44 @@ Set **Do** to Hypothesis Test. The **Test** line chooses: 1-Sample Z, 2-Sample Z
 
 The p-value is 0.377, far above 0.05, so there is no evidence that the mean height differs from 165 cm.
 
+### Which test, and what to enter
+
+**Data** chooses where the numbers come from: **List** (the data in lists) or **Variable** (summary values you type, such as a mean and a sample size). **Alt** is the alternative hypothesis: ≠ (two-sided), < or >.
+
+| Test | Use it to ask | You enter |
+|---|---|---|
+| 1-Sample Z | is a mean equal to μ0, when σ is known? | μ0, σ, and a list or x̄ and n |
+| 2-Sample Z | are two means equal, when both σ are known? | σ1, σ2, and two lists or x̄1, n1, x̄2, n2 |
+| 1-Proportion Z | is a proportion equal to p0? | p0, the count of successes x, and n |
+| 2-Proportion Z | are two proportions equal? | x1, n1, x2, n2 |
+| 1-Sample t | is a mean equal to μ0 (σ unknown)? | μ0, and a list or x̄, sx and n |
+| 2-Sample t | are two means equal (σ unknown)? | two lists or x̄1, sx1, n1, x̄2, sx2, n2; **Pooled** On assumes equal variances |
+| Linear Regression t | is the slope of y on x zero (is there a linear relationship)? | XList, YList, Freq |
+| χ² Goodness-of-Fit | do counts fit the expected counts? | Observed and Expected lists; df (0 works it out as categories − 1) |
+| χ² Two-Way | are two classifications independent? | Observed: a matrix of counts (see [Matrices](calculator.md#matrices-and-vectors)) |
+| 2-Sample F | are two variances equal? | two lists or sx1, n1, sx2, n2 |
+| ANOVA | do the means of three or more groups differ? | How Many factors (1 or 2), the factor list(s) and the data (Dependnt) list |
+
+Every test gives its statistic (z, t, χ² or F), the p-value and the degrees of freedom where there are any, then the summary values it used. A small p-value (below 0.05, say) is evidence against the null hypothesis.
+
+### More examples
+
+**A poll (1-Proportion Z).** 520 of 1000 people say yes. Is that evidence that the true proportion is not one half, or could it be chance? Choose 1-Proportion Z Test, **Alt** prop≠p0, **p0** 0.5, **x** 520, **n** 1000: z = 1.265, p = 0.206. Not significant: 52% is within the range chance would give.
+
+**Two treatments (2-Proportion Z).** 45 of 100 patients improve on treatment A, 30 of 100 on treatment B. Choose 2-Proportion Z Test with **x1** 45, **n1** 100, **x2** 30, **n2** 100: z = 2.191, p = 0.0285, with p̂ = 0.375 the pooled proportion. Significant at the 5% level.
+
+**Two classes (2-Sample t, from summary values).** Class 1: mean 78, sx 8, 25 students; class 2: mean 72, sx 10, 30 students. Choose 2-Sample t Test, **Data** Variable, **Alt** μ1≠μ2, type the six values and leave **Pooled** Off: t = 2.472, p = 0.0167, df = 52.93 (Welch's test, so df need not be a whole number).
+
+**Is the die fair? (χ² Goodness-of-Fit).** 120 rolls gave 18, 22, 16, 25, 19 and 20 of each face. Put the counts in List 1 and six 20s (the expected counts) in List 2, and choose χ² Goodness-of-Fit Test with **Observed** List 1, **Expected** List 2, **df** 0: χ² = 2.5, p = 0.776, df = 5. No evidence that the die is biased.
+
+**Independence (χ² Two-Way).** In a survey, 20 of 50 men and 30 of 50 women prefer option A. Store the counts as a 2 × 2 matrix, Mat A = [[20, 30], [30, 20]], and choose χ² Two-Way Test with **Observed** Mat A: χ² = 4, p = 0.0455, df = 1. The expected counts (all 25 here) are on the Result tab too.
+
+**Three fertilisers (one-way ANOVA).** Put the fertiliser number of each plot (1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3) in List 1 and the yields (23, 25, 21, 22, 28, 30, 27, 29, 24, 26, 25, 23) in List 2. Choose ANOVA, **How Many** 1, **Factor A** List 1, **Dependnt** List 2: F = 16.68, p = 0.00094, with 2 and 9 degrees of freedom. The fertilisers differ.
+
 After a test, the **Plot** tab draws the test's distribution (normal for z, t, χ² or F) with the statistic marked and the p-value shaded: both tails for a two-sided test, one tail otherwise.
 
 **ANOVA** is one-way (a factor list and a data list) or two-way (two factor lists). Two-way ANOVA works with any number of values in each combination of levels: when the groups are unequal it uses Type III sums of squares, and when a combination has no values, or none has two, the interaction row is left out.
 
 For χ² tests, ++k-tools++ on the Result tab saves the details: a Goodness-of-Fit test's contributions to the first empty list, and a Two-Way test's expected counts or contributions to the first unused matrix letter.
 
-**Confidence Interval** works the same way, with 1-Sample Z, 2-Sample Z, 1-Proportion Z, 2-Proportion Z, 1-Sample t and 2-Sample t intervals and a C-Level.
+**Confidence Interval** works the same way, with 1-Sample Z, 2-Sample Z, 1-Proportion Z, 2-Proportion Z, 1-Sample t and 2-Sample t intervals and a C-Level. It takes the same inputs as the matching test, without μ0, p0 or Alt, and gives the **Lower** and **Upper** ends: for the heights in List 2, a 1-Sample t Interval at C-Level 0.95 is 158.1 to 180.2 cm.
