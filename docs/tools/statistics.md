@@ -1,5 +1,5 @@
 ---
-title: "Statistics — summary statistics, regression and tests"
+title: "Statistics calculator: standard deviation, regression and tests"
 description: "How to enter data in Riemann's Statistics tool, calculate one- and two-variable statistics, fit regressions, draw plots, and run hypothesis tests and confidence intervals."
 ---
 

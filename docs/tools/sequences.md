@@ -1,5 +1,5 @@
 ---
-title: "Sequences — recurrence relations, tables and web graphs"
+title: "Sequences and series: recurrence relations, tables and cobweb graphs"
 description: "How to use Riemann's Sequences tool: general-term and recursive sequences, up to three linked sequences, tables with running sums, graphs of terms and sums, and step-by-step web (cobweb) graphs."
 ---
 

@@ -59,6 +59,7 @@ nav = [
     { "Cubic equation" = "examples/cubic-equation.md" },
     { "Where two curves meet" = "examples/intersection-of-curves.md" },
     { "Area under a curve" = "examples/area-under-curve.md" },
+    { "Riemann sums" = "examples/riemann-sums.md" },
     { "Three simultaneous equations" = "examples/simultaneous-equations.md" },
     { "Regression and prediction" = "examples/linear-regression.md" },
     { "Normal distribution" = "examples/normal-distribution.md" },

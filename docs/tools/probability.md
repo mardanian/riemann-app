@@ -1,5 +1,5 @@
 ---
-title: "Probability — simulate coins, dice, spinners and cards"
+title: "Probability simulator: coins, dice, spinners and cards"
 description: "Riemann's Probability tool simulates coin tosses, dice, spinners, card draws and random numbers, fair or biased, and compares the counts with the expected numbers: experimental against theoretical probability."
 ---
 

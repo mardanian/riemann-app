@@ -1,5 +1,5 @@
 ---
-title: "Python — write and run programs"
+title: "Python on your phone: write, run and plot programs offline"
 description: "Riemann's Python tool: an editor with syntax colouring, a shell, files, input(), turtle graphics, matplotlib.pyplot-style plots and pixel drawing with lcdplot, with example programs for Newton–Raphson, a Monte Carlo estimate of π, a random walk, a Koch snowflake and the Mandelbrot set."
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Inequalities — polynomial inequalities on a number line"
+title: "Inequality solver: quadratic and polynomial inequalities"
 description: "Solve polynomial inequalities of degree 2 to 6 with Riemann's Inequalities tool, see the answer as intervals on a number line, and check it on a graph."
 ---
 

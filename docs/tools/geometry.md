@@ -1,5 +1,5 @@
 ---
-title: "Geometry — constructions, measurements and transformations"
+title: "Geometry: constructions, measurements and transformations"
 description: "Riemann's Geometry tool: draw points, segments, lines, circles and polygons with your finger, construct perpendicular bisectors, angle bisectors, tangents and intersections, measure lengths, angles and areas, transform shapes, drag points and watch the figure follow."
 ---
 

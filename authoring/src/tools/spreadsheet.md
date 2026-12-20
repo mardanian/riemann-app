@@ -1,5 +1,5 @@
 ---
-title: Spreadsheet — cells, formulas, statistics and charts
+title: "Spreadsheet calculator: formulas, statistics and charts"
 description: How to use Riemann's Spreadsheet: type numbers and formulas with cell references and ranges, fill down, sort, select ranges, calculate statistics and regressions from cells, draw column charts and scatter plots, and send columns to lists.
 ---
 

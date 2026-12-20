@@ -1,5 +1,5 @@
 ---
-title: Distributions — probabilities and inverses
+title: Normal, binomial and Poisson distribution calculator
 description: How to find probabilities with Riemann's Distributions tool: normal, binomial, Poisson, geometric, hypergeometric, Student t, chi-squared and F, with cumulative and inverse calculations and a graph.
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: Reference — periodic table and physical constants
+title: Periodic table and physical constants
 description: Riemann's Reference tool: a periodic table with atomic number, mass, period, group and category for every element, and a list of physical constants, each of which can be sent to the Calculator for molar masses and physics calculations.
 ---
 

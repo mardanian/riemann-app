@@ -1,5 +1,5 @@
 ---
-title: "Programmer — binary, hex, two's complement and logic"
+title: "Binary, hex and two's complement calculator"
 description: "Riemann's Programmer tool: 32-bit integer arithmetic in decimal, hexadecimal, octal and binary at once, two's complement with Neg, bitwise and, or, xor, xnor and Not, number prefixes, and a grid of the 32 bits you can toggle."
 ---
 

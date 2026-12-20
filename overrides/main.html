@@ -1,7 +1,10 @@
 {% extends "base.html" %}
 {#- Short titles for search results: "Page · Riemann". -#}
 {% block htmltitle %}
-  {%- if page and page.meta and page.meta.title -%}
+  {%- if page and page.url in ['', './', 'index.html'] and page.meta and page.meta.title -%}
+    {#- the home page's title already starts with the name -#}
+    <title>{{ page.meta.title }}</title>
+  {%- elif page and page.meta and page.meta.title -%}
     <title>{{ page.meta.title }} · Riemann</title>
   {%- elif page and page.title and page.url not in ['', './', 'index.html'] -%}
     <title>{{ page.title | striptags }} · Riemann</title>
@@ -15,7 +18,7 @@
   {%- set desc = (page.meta.description if page and page.meta and page.meta.description else config.site_description) -%}
   {%- set image = config.site_url ~ "assets/img/og-feature-graphic.png" -%}
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:site_name" content="Riemann">
   <meta property="og:title" content="{{ title | e }}">
   <meta property="og:description" content="{{ desc | e }}">
   {% if page and page.canonical_url %}<meta property="og:url" content="{{ page.canonical_url }}">{% endif %}
@@ -33,9 +36,20 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Riemann",
+    "alternateName": ["Riemann Calculator", "Riemann — Graphing Calculator"],
+    "url": "{{ config.site_url }}"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "Riemann — Graphing Calculator",
-    "operatingSystem": "iOS 15 or later, Android 8.0 or later",
+    "alternateName": "Riemann Calculator",
+    "operatingSystem": "iOS 15 or later, iPadOS, Android 8.0 or later",
+    "installUrl": "https://apps.apple.com/app/id6847099295",
     "applicationCategory": "EducationalApplication",
     "description": {{ desc | tojson }},
     "url": "{{ config.site_url }}",

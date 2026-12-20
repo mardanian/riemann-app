@@ -1,5 +1,5 @@
 ---
-title: Conics — parabolas, circles, ellipses and hyperbolas
+title: "Conics calculator: parabolas, circles, ellipses and hyperbolas"
 description: Draw parabolas, circles, ellipses and hyperbolas in Riemann's Conics tool and read off their focus, directrix, vertex, centre, radius, asymptotes, eccentricity and intercepts.
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: Graphs — plot, trace, zoom and solve
+title: "Graphing calculator: plot, trace and solve graphs"
 description: How to graph functions in Riemann, then trace, zoom, set the view window, find roots, maxima, minima, intersections and integrals, use the table of values and change parameters with sliders.
 ---
 

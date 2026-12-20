@@ -30,6 +30,7 @@ Each example states a problem, shows every key press, and checks the answer. The
 | [Solve a cubic equation](cubic-equation.md) | A level | Equations |
 | [Where two curves meet](intersection-of-curves.md) | GCSE / A level | Graphs |
 | [Area under a curve](area-under-curve.md) | A level | Graphs, Calculator |
+| [Riemann sums](riemann-sums.md) | A level / university | Calculator |
 | [Three simultaneous equations](simultaneous-equations.md) | A level / university | Equations |
 | [Regression and prediction](linear-regression.md) | A level / university | Statistics, Calculator |
 | [Normal distribution](normal-distribution.md) | A level / university | Distributions |

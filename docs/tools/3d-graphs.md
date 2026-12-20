@@ -1,5 +1,5 @@
 ---
-title: "3D Graphs — surfaces, planes and lines in space"
+title: "3D graphing calculator: surfaces, planes and lines"
 description: "Draw up to four surfaces z = f(x, y) in Riemann's 3D Graphs, rotate and zoom them, trace values, draw cross sections, and use templates for spheres, planes, lines, cylinders and cones, including the line where two planes meet."
 ---
 

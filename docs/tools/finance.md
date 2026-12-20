@@ -1,5 +1,5 @@
 ---
-title: "Finance — loans, savings, interest rates, cash flow, depreciation and bonds"
+title: "Finance calculator: loans, compound interest, NPV, IRR and bonds"
 description: "Riemann's Finance tool: compound interest (time value of money) with any one unknown, amortisation schedules, simple interest, APR and effective rates, cost, sell and margin, NPV and IRR from cash flows, depreciation and bond prices, with worked examples."
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: Calculator — exact fractions, surds and π
+title: Scientific calculator with exact fractions, surds and π
 description: How to use the Riemann Calculator: fractions, surds and π in textbook form, exact and decimal answers, variables, calculus, complex numbers, matrices, vectors, lists, distribution functions, unit conversions, copy and paste and error messages.
 ---
 

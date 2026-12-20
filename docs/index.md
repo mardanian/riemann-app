@@ -1,6 +1,6 @@
 ---
-title: "Offline graphing calculator for iPhone and Android"
-description: "Riemann is an offline graphing calculator for iPhone and Android with exact fractions and surds, graphs, statistics, distributions, equations, a spreadsheet, 3D graphs, geometry, finance and Python. No ads, no account, no data collected."
+title: "Riemann Calculator: offline graphing calculator app for iPhone, iPad and Android"
+description: "Riemann Calculator is an offline graphing and scientific calculator app for iPhone, iPad and Android with exact fractions and surds, graphs, statistics, distributions, equations, a spreadsheet, 3D graphs, geometry, finance and Python. No ads, no account, no data collected."
 hide:
   - navigation
   - toc
@@ -12,7 +12,7 @@ hide:
 
 # Riemann — Graphing Calculator
 
-<p class="rm-tagline">A full scientific and graphing calculator for iPhone and Android, with physical-style keys and textbook maths. It works offline, with no ads, no account and no data collection.</p>
+<p class="rm-tagline">A full scientific and graphing calculator for iPhone, iPad and Android, with physical-style keys and textbook maths. It works offline, with no ads, no account and no data collection.</p>
 
 <!-- The official store badges, unaltered (Apple Marketing Tools; Google Play
      badges). Google's badge must link to the live listing: until production,

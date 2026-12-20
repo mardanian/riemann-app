@@ -1,5 +1,5 @@
 ---
-title: Equations — simultaneous, polynomial and solver
+title: "Equation solver: simultaneous, quadratic, cubic and any equation"
 description: How to solve simultaneous linear equations with up to four unknowns, polynomial equations up to degree 6, and any equation for any variable with Riemann's Equations tool.
 ---
 
