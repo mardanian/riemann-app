@@ -120,6 +120,9 @@
 .shot-row { display: flex; flex-wrap: wrap; gap: 0.8rem; justify-content: center; }
 .shot-row figure { flex: 1 1 240px; max-width: 360px; margin: 0.4em 0; }
 .md-typeset .shot-row figure img { max-width: 100%; }
+/* tablet shots: the full text width; two side by side in a row */
+.md-typeset figure.shot.tablet img { max-width: 100%; }
+.shot-row figure.tablet { flex: 1 1 300px; max-width: none; }
 .md-typeset .badge-soon { display: inline-block; font-size: 0.65rem; font-weight: 700; padding: 0.1em 0.6em; border-radius: 1em; background: var(--md-accent-fg-color--transparent); color: var(--md-accent-fg-color); border: 1px solid var(--md-accent-fg-color); }
 
 /* ---------- landing page ---------- */

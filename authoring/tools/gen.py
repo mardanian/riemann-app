@@ -43,12 +43,12 @@ def page(rel):
     src = re.sub(r"(?m)^(title: |description: )(.*)$", fm, src)
     out = []
     for line in src.split("\n"):
-        m = re.match(r"@(shot|phone)\s+(\S+)\s*\|\s*([^|]+?)\s*(?:\|\s*(.+))?$", line)
+        m = re.match(r"@(shot|phone|tablet)\s+(\S+)\s*\|\s*([^|]+?)\s*(?:\|\s*(.+))?$", line)
         v = re.match(r"@video\s+(\S+)\s*\|\s*([^|]+?)\s*(?:\|\s*(.+))?$", line)
         if m:
             kind, name, alt, cap = m.groups()
             w, h = dims(DOCS + f"assets/shots/{name}.webp")
-            cls = "shot" if kind == "shot" else "shot phone"
+            cls = {"shot": "shot", "phone": "shot phone", "tablet": "shot tablet"}[kind]
             out.append(f'<figure class="{cls}" markdown>\n![{alt}]({md_up}assets/shots/{name}.webp){{ width="{w}" height="{h}" loading=lazy }}')
             if cap: out.append(f'<figcaption markdown="span">{cap_keys(cap)}</figcaption>')
             out.append("</figure>")
