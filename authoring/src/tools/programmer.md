@@ -73,4 +73,5 @@ The Bits tab shows the 32 bits as a grid, four rows of eight, from bit 31 at the
 
 - Values run from −2147483648 to 2147483647 (hex 80000000 to 7FFFFFFF). A sum or product outside that range gives **Can't calculate**: 7FFFFFFF + 1 does not wrap round.
 - Division gives a whole number, rounded towards zero: 7 ÷ 2 = 3 and −7 ÷ 2 = −3.
+- Pressing a logic operator or a number prefix again replaces the last one, so a slip is fixed with the right key. Pressing **Neg** or **Not** again straight away removes it.
 - For fractions, decimals and roots, use the [Calculator](calculator.md).
