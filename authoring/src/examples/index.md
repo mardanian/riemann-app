@@ -22,6 +22,12 @@ Each example states a problem, shows every key press, and checks the answer. The
 | [The Poisson distribution](poisson-distribution.md) | A level / university | Distributions |
 | [A confidence interval for a mean](confidence-interval.md) | A level / university | Statistics |
 | [Constant acceleration (suvat)](suvat.md) | GCSE / A level physics | Calculator |
+| [The angle between two vectors](angle-between-vectors.md) | A level / university | Calculator |
+| [Integration by substitution](integration-by-substitution.md) | A level | Calculator |
+| [A coefficient in a binomial expansion](binomial-expansion.md) | A level | Calculator |
+| [Newton–Raphson iteration](newton-raphson.md) | A level / university | Sequences |
+| [A probability tree](probability-tree.md) | GCSE / A level | Calculator |
+| [Solve a cubic equation](cubic-equation.md) | A level | Equations |
 | [Where two curves meet](intersection-of-curves.md) | GCSE / A level | Graphs |
 | [Area under a curve](area-under-curve.md) | A level | Graphs, Calculator |
 | [Three simultaneous equations](simultaneous-equations.md) | A level / university | Equations |
