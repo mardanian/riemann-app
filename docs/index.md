@@ -35,6 +35,26 @@ hide:
 <img src="assets/img/iphone-private-by-design.webp" alt="Privacy summary: works offline, no ads, no account, no data collected, no permissions" width="540" height="1171" loading="lazy">
 </div>
 
+## On iPad and Android tablets
+
+<div class="rm-tablet" markdown>
+<img class="rm-tablet__main" src="assets/shots/tablet-graphs.webp" alt="Graphs on an iPad: a cubic and a line meeting at three points; beside the graph, the info display lists the functions, all three intersections and the window, above the graph-solving keys and the keypad" width="1400" height="1050" loading="lazy">
+<div class="rm-tablet__side" markdown>
+<p class="rm-lead">The same calculator, with room to spare.</p>
+
+- **Every tool in the rail**, one tap away
+- **An info display** with the last answer, variables, or every intersection of a graph
+- **Extra keys for each tool**, beside or below the screen
+
+<a class="rm-secondary" href="getting-started/tablets/">See the tablet layout</a>
+</div>
+</div>
+<div class="rm-gallery rm-gallery--tablet3">
+<figure><img src="assets/shots/tablet-landscape.webp" alt="The Calculator on an iPad in landscape, with the info display showing the last answer and variables" width="1400" height="1050" loading="lazy"><figcaption>Calculator</figcaption></figure>
+<figure><img src="assets/shots/tablet-16x10.webp" alt="Statistics on a 16:10 Android tablet: data lists beside a short info display and the Statistics keys" width="1400" height="875" loading="lazy"><figcaption>Statistics, 16:10 Android tablet</figcaption></figure>
+<figure><img src="assets/shots/tablet-band.webp" alt="An iPad with the keypad below the screen in three blocks" width="1400" height="1050" loading="lazy"><figcaption>Keypad below the screen</figcaption></figure>
+</div>
+
 ## What it does
 
 <div class="rm-features" markdown>

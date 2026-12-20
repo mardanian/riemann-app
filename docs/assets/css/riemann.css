@@ -174,3 +174,11 @@
   padding-left: 6px; display: none; cursor: pointer;
 }
 .video-wrap.paused .video-play { display: block; }
+
+/* Home: the tablet section (one large shot with points beside it, three below) */
+.rm-gallery--tablet3 { grid-template-columns: repeat(3, 1fr); }
+.md-typeset .rm-gallery figure { margin: 0; }
+.md-typeset .rm-gallery figcaption { font-size: 0.7rem; margin-top: 0.3rem; }
+.rm-tablet { display: grid; grid-template-columns: 2fr 1fr; gap: 1.2rem; align-items: center; margin: 1rem 0; }
+.md-typeset .rm-tablet__main { width: 100%; height: auto; border-radius: 0.6rem; box-shadow: 0 0.15rem 0.6rem rgba(0,0,0,0.2); }
+@media (max-width: 700px) { .rm-tablet, .rm-gallery--tablet3 { grid-template-columns: 1fr; } }
