@@ -103,6 +103,20 @@ Three modules draw on the Graph tab. Each program starts with a clean drawing.
 
 `import matplotlib.pyplot as plt` gives a subset of the familiar plotting functions: `plot(x, y)`, `scatter(x, y)`, `bar(x, heights)`, `hist(data)`, `arrow(x, y, dx, dy)`, `text(x, y, "label")`, `axis([xmin, xmax, ymin, ymax])` (or `axis("off")`), `grid(True)` and `show()`. Colours can be given as `color="red"` or as a format letter such as `"b"`, `"r"`, `"g"`, `"k"`.
 
+| Function | What it draws |
+|---|---|
+| `plot([x,] y[, fmt])` | a line through the points; with only `y`, x is 0, 1, 2, …; two numbers instead of lists plot one point |
+| `scatter(x, y)` | the points, unjoined |
+| `bar(x, heights[, width])` | a bar at each x (width 0.8 unless given) |
+| `hist(data[, bins])` | a histogram: `bins` is a number of equal bins (10 unless given) or a list of bin edges |
+| `arrow(x, y, dx, dy)` | an arrow from (x, y) by (dx, dy); `head_width=` and `head_length=` size the head |
+| `text(x, y, s)` | text at (x, y) |
+| `axis([xmin, xmax, ymin, ymax])` | the window; `axis("off")` hides the axes, `axis("auto")` fits the data again |
+| `grid(True)` | grid lines (`grid()` alone switches them on and off) |
+| `show()` | shows the plot (the end of the program does the same) |
+
+Colours: `color=` (or `c=`) takes `"blue"`, `"red"`, `"green"`, `"magenta"`, `"black"`, `"cyan"`, `"yellow"` or `"white"`, or their first letters (`"k"` for black); a format string such as `"ro"` or `"b-"` works too. Without a colour, each new series takes the next colour in turn.
+
 A random walk of 200 steps of ±1:
 
 ```python
@@ -171,7 +185,7 @@ All the turtle functions (the short names are aliases):
 | `goto(x, y)` `setpos` `setposition` · `setx(x)` · `sety(y)` | move to a point |
 | `setheading(a)` `seth` · `home()` | face a direction (0 is right, 90 up); back to (0, 0) facing right |
 | `penup()` `pu` `up` · `pendown()` `pd` `down` · `isdown()` | lift or lower the pen |
-| `pencolor(c)` `color` · `pensize(w)` `width` | colour (a name such as "red", or (r, g, b)) and line width (up to 5); with no argument they return the current value |
+| `pencolor(c)` `color` · `pensize(w)` `width` | colour (a name such as "red", or (r, g, b) with each from 0 to 1) and line width (up to 5); with no argument they return the current value |
 | `circle(r[, extent])` | a circle of radius r, or an arc of `extent` degrees, turning left |
 | `dot([size][, colour])` · `write(text)` | a filled dot; text at the turtle |
 | `position()` `pos` · `xcor()` · `ycor()` · `heading()` | where the turtle is and which way it faces |

@@ -53,6 +53,36 @@ Taps near an existing point use that point; elsewhere they make a new one. Tappe
 @shot geo-special | Special shape: Triangle, Isosceles triangle, Right triangle, Rectangle, Square, Regular n-gon, Function f(x) | Special shape…
 @endrow
 
+### What each item asks you to tap
+
+After choosing an item, tap the objects it asks for, in this order; the hint line under the canvas says which comes next. A line can be a segment, ray, line or a side of a polygon.
+
+| Item | Tap | Then |
+|---|---|---|
+| Ray | the start point, a point on the ray | |
+| Vector | the start point, the end point | |
+| Arc | the centre, the start point, the end point | the arc runs anticlockwise |
+| Semicircle | one end of the diameter, the other end | |
+| Text | where the text goes | type the text |
+| Triangle | two base points | a third vertex appears; drag it anywhere |
+| Isosceles triangle | two base points | the apex stays on the perpendicular bisector of the base |
+| Right triangle | the first point, the right-angle corner | |
+| Rectangle | one corner, the opposite corner | |
+| Square, Regular n-gon | one corner, the next corner | n-gon: type the number of sides (3 to 12) |
+| Function f(x) | | type y = f(x): its graph, which you can construct on |
+| Perpendicular bisector, Midpoint | a segment, or two points | |
+| Perpendicular line, Parallel line | a point, a line | the line through the point |
+| Intersection point | a line or circle, another line or circle | every point where they meet |
+| Angle bisector | a line, another line | the bisector through their crossing |
+| Tangent | a circle, a point on it or outside it | one tangent, or both from an outside point |
+| Attached angle | a line, another line | the angle between them, marked and measured |
+| Reflection | an object, the mirror line | |
+| Translation (vector) | an object, a vector | |
+| Translation (enter) | an object | type the x and y shifts |
+| Rotation | an object, the centre | type the angle in degrees (anticlockwise) |
+| Dilation | an object, the centre | type the scale factor |
+| Point reflection | an object, the centre | a half-turn about the centre |
+
 ## Example: the circumcircle of a triangle
 
 Construct the circle through the vertices of the triangle A(3, 2), B(11, 2), C(6, 7), and find its centre and radius.

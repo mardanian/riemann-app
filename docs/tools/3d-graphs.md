@@ -109,6 +109,16 @@ Each cut $x^2 - y^2 = c$ is a level curve of the function: a pair of lines at $c
 <figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> › Template.</figcaption>
 </figure>
 
+| Template | It asks for |
+|---|---|
+| Sphere | the centre (x, y, z) and the radius |
+| Plane aX+bY+cZ+d=0 | a, b, c and d |
+| Plane (point, normal) | a point on the plane, then the normal vector (a, b, c) |
+| Line (point, direction) | a point on the line, then its direction (a, b, c) |
+| Line through 2 points | the two points P1 and P2 |
+| Cylinder | the axis direction (1 for x, 2 for y, 3 for z), a point on the axis, the radius, and where it runs from and to along the axis |
+| Cone | the axis direction (1, 2 or 3), the apex, the radius of the base and the height |
+
 ### Example: where two planes meet
 
 Find the line of intersection of the planes $x + y + z = 6$ and $2x - y + z = 3$.
