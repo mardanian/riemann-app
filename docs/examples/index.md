@@ -16,6 +16,12 @@ Each example states a problem, shows every key press, and checks the answer. The
 | [The cosine rule and the sine rule](sine-cosine-rule.md) | GCSE / A level | Calculator |
 | [The tangent to a curve](tangent-to-a-curve.md) | A level | Calculator, Graphs |
 | [Exponential equations and logarithms](logarithms.md) | GCSE / A level | Calculator |
+| [Simultaneous equations with an inverse matrix](matrix-inverse.md) | A level Further Maths | Calculator |
+| [Arithmetic and geometric series](arithmetic-geometric-series.md) | A level | Calculator |
+| [A quadratic with complex roots](complex-roots.md) | A level Further Maths | Equations |
+| [The Poisson distribution](poisson-distribution.md) | A level / university | Distributions |
+| [A confidence interval for a mean](confidence-interval.md) | A level / university | Statistics |
+| [Constant acceleration (suvat)](suvat.md) | GCSE / A level physics | Calculator |
 | [Where two curves meet](intersection-of-curves.md) | GCSE / A level | Graphs |
 | [Area under a curve](area-under-curve.md) | A level | Graphs, Calculator |
 | [Three simultaneous equations](simultaneous-equations.md) | A level / university | Equations |
