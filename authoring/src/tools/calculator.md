@@ -63,7 +63,7 @@ In Settings › Input/Output › **Line**, everything is typed on one line. {{FR
 
 - **Store** a value: type it, then {{SHIFT x}} (→) and a letter with {{ALPHA}}, then {{=}}. For example {{7}} {{SHIFT x}} {{ALPHA x}} {{=}} stores 7 in A.
 - **Use** a variable: {{ALPHA}} and its letter, for example {{ALPHA x}} for A. {{VARIABLE}} › Alpha lists them all with their values.
-- **Ans** is the last answer: {{ALPHA =}}. If you start a line with an operator such as {{×}}, Ans is put in front for you.
+- **Ans** is the last answer: {{ALPHA =}}. If you start a line with an operator such as {{×}} straight after an answer, Ans is put in front for you; once you have cleared the line with {{DEL}}, an operator is just itself, so {{−}} 6 {{−}} 8 gives −14.
 
 @shot calc-store | 7 stored in A, then A² − 1 = 48, √A = √7 exactly, and √A with ≈ giving 2.645751311 | Storing 7 in A and using it.
 

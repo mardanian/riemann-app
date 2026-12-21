@@ -40,7 +40,7 @@ Press {{=}} to draw it:
 |---|---|
 | Range… | the x and y ranges drawn (z is scaled to fit); each box opens with the current value selected |
 | Reset view | the starting angle and zoom |
-| Grid density… | 12, 18, 24, 36 or 48 lines across each surface |
+| Grid density… | 12, 18, 24, 36 or 48 lines across each surface (48 to start with) |
 | Template… | a ready-made surface on the selected line (below) |
 | Cross section… | cut the graph with a plane x, y or z = constant (below) |
 | Intersection | where two lines or planes meet (below) |
@@ -48,7 +48,7 @@ Press {{=}} to draw it:
 | View settings… | 3D Axes, Box and 3D Label on or off |
 
 @row
-@shot g3d-grid | Grid density: 12, 18 (current), 24, 36 and 48 lines | Grid density.
+@shot g3d-grid | Grid density: 12, 18, 24, 36 and 48 (current) lines | Grid density.
 @shot g3d-view | View settings: 3D Axes On, Box Off, 3D Label On | View settings.
 @endrow
 

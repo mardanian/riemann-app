@@ -56,7 +56,7 @@ Press ++k-exe++ to draw it:
 |---|---|
 | Range… | the x and y ranges drawn (z is scaled to fit); each box opens with the current value selected |
 | Reset view | the starting angle and zoom |
-| Grid density… | 12, 18, 24, 36 or 48 lines across each surface |
+| Grid density… | 12, 18, 24, 36 or 48 lines across each surface (48 to start with) |
 | Template… | a ready-made surface on the selected line (below) |
 | Cross section… | cut the graph with a plane x, y or z = constant (below) |
 | Intersection | where two lines or planes meet (below) |
@@ -65,7 +65,7 @@ Press ++k-exe++ to draw it:
 
 <div class="shot-row" markdown>
 <figure class="shot" markdown>
-![Grid density: 12, 18 (current), 24, 36 and 48 lines](../assets/shots/g3d-grid.webp){ width="720" height="473" loading=lazy }
+![Grid density: 12, 18, 24, 36 and 48 (current) lines](../assets/shots/g3d-grid.webp){ width="720" height="473" loading=lazy }
 <figcaption markdown="span">Grid density.</figcaption>
 </figure>
 <figure class="shot" markdown>
