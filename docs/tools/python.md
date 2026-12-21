@@ -13,7 +13,7 @@ There are four tabs along the bottom of the display, **Editor**, **Shell**, **Fi
 
 ## The editor
 
-The editor shows the open file with line numbers and syntax colouring: keywords, strings, numbers and comments each have their own colour. Type with the phone keyboard. Pressing Enter keeps the indentation of the line above, and adds four spaces after a line that ends in `:`. On a tablet it is the tablet's own keyboard too, with the row of symbols above it, and with the tablet on its side the code gets smaller while the keyboard is up so more of it stays in view. With a computer keyboard (on a Mac, or a tablet with a keyboard attached), type into the editor directly.
+The editor shows the open file with line numbers and syntax colouring: keywords, strings, numbers and comments each have their own colour. Type with the phone keyboard. Pressing Enter keeps the indentation of the line above, and adds four spaces after a line that ends in `:`; Backspace takes four away again. On a tablet it is the tablet's own keyboard too, with the row of symbols above it, and with the tablet on its side the code gets smaller while the keyboard is up so more of it stays in view. With a computer keyboard (on a Mac, or a tablet with a keyboard attached), type into the editor directly.
 
 <figure class="shot" markdown>
 ![The editor with montecarlo.py: lines 8 to 23 of a program using random.random, an if/else inside a for loop, print and plt.scatter; the file name at the bottom left and [Run] at the bottom right](../assets/shots/py-editor.webp){ width="720" height="783" loading=lazy }
@@ -265,7 +265,7 @@ show_screen()
 
 ## Stopping a program
 
-While a program runs, the status line says **Running…** and **[Stop]** appears. Tap **[Stop]** to interrupt it: the program gets a `KeyboardInterrupt`, and the traceback shows the line it was on. A program that runs for more than five minutes without waiting for input is stopped for you.
+While a program runs, the status line says **Running…** and **[Stop]** appears. Tap **[Stop]** to interrupt it: the program gets a `KeyboardInterrupt`, and the traceback shows the line it was on. A program that catches the interrupt (a bare `except:` does) is ended half a second later. If you go to Home or another tool while a program runs, Riemann asks first: **Keep running** stays, **Stop and leave** ends the program and goes. A program that runs for more than five minutes without waiting for input is stopped for you.
 
 <div class="shot-row" markdown>
 <figure class="shot" markdown>
