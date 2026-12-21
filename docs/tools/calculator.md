@@ -87,7 +87,7 @@ In Settings › Input/Output › **Line**, everything is typed on one line. ++k-
 ## Variables and Ans
 
 - **Store** a value: type it, then ++k-shift+k-x++ (→) and a letter with ++k-alpha++, then ++k-exe++. For example ++k-7++ ++k-shift+k-x++ ++k-alpha+k-x++ ++k-exe++ stores 7 in A.
-- **Use** a variable: ++k-alpha++ and its letter, for example ++k-alpha+k-x++ for A. ++k-var++ › Alpha lists them all with their values. A letter you haven't stored anything in is an error ("A has no value"), not 0, so a slip such as typing SIN without its bracket can't quietly give a wrong answer. (In Graphs, a letter has a slider instead, which starts at 0.)
+- **Use** a variable: ++k-alpha++ and its letter, for example ++k-alpha+k-x++ for A. ++k-var++ › Alpha lists them all with their values (— for a letter with nothing in it). A letter you haven't stored anything in is an error ("A has no value"), not 0, so a slip such as typing SIN without its bracket can't quietly give a wrong answer. (In Graphs, a letter has a slider instead, which starts at 0.)
 - **Ans** is the last answer: ++k-alpha+k-exe++. If you start a line with an operator such as ++k-mul++ straight after an answer, Ans is put in front for you; once you have cleared the line with ++k-del++, an operator is just itself, so ++k-sub++ 6 ++k-sub++ 8 gives −14.
 
 <figure class="shot" markdown>
