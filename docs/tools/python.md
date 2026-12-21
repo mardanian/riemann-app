@@ -13,7 +13,7 @@ There are four tabs along the bottom of the display, **Editor**, **Shell**, **Fi
 
 ## The editor
 
-The editor shows the open file with line numbers and syntax colouring: keywords, strings, numbers and comments each have their own colour. Type with the phone keyboard. Pressing Enter keeps the indentation of the line above, and adds four spaces after a line that ends in `:`. With a computer keyboard (on a Mac, or a tablet with a keyboard attached), type into the editor directly; **HIDE KEYPAD** above the editor (or ⌘\\, Ctrl+\\ on other keyboards) hides the on-screen keyboard so the code takes the whole window.
+The editor shows the open file with line numbers and syntax colouring: keywords, strings, numbers and comments each have their own colour. Type with the phone keyboard. Pressing Enter keeps the indentation of the line above, and adds four spaces after a line that ends in `:`. On a tablet it is the tablet's own keyboard too, with the row of symbols above it, and with the tablet on its side the code gets smaller while the keyboard is up so more of it stays in view. With a computer keyboard (on a Mac, or a tablet with a keyboard attached), type into the editor directly.
 
 <figure class="shot" markdown>
 ![The editor with montecarlo.py: lines 8 to 23 of a program using random.random, an if/else inside a for loop, print and plt.scatter; the file name at the bottom left and [Run] at the bottom right](../assets/shots/py-editor.webp){ width="720" height="783" loading=lazy }

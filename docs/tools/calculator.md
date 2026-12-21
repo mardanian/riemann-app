@@ -87,7 +87,7 @@ In Settings › Input/Output › **Line**, everything is typed on one line. ++k-
 ## Variables and Ans
 
 - **Store** a value: type it, then ++k-shift+k-x++ (→) and a letter with ++k-alpha++, then ++k-exe++. For example ++k-7++ ++k-shift+k-x++ ++k-alpha+k-x++ ++k-exe++ stores 7 in A.
-- **Use** a variable: ++k-alpha++ and its letter, for example ++k-alpha+k-x++ for A. ++k-var++ › Alpha lists them all with their values.
+- **Use** a variable: ++k-alpha++ and its letter, for example ++k-alpha+k-x++ for A. ++k-var++ › Alpha lists them all with their values. A letter you haven't stored anything in is an error ("A has no value"), not 0, so a slip such as typing SIN without its bracket can't quietly give a wrong answer. (In Graphs, a letter has a slider instead, which starts at 0.)
 - **Ans** is the last answer: ++k-alpha+k-exe++. If you start a line with an operator such as ++k-mul++ straight after an answer, Ans is put in front for you; once you have cleared the line with ++k-del++, an operator is just itself, so ++k-sub++ 6 ++k-sub++ 8 gives −14.
 
 <figure class="shot" markdown>
@@ -382,4 +382,5 @@ An error opens a box: ++k-ac++ closes it, and ++k-left++ or ++k-right++ puts the
 | Can't convert | a unit conversion between different kinds of unit |
 | No data | a statistics result before any data was calculated |
 | No solution | SolveN found no root in its range |
+| A has no value | a letter used before anything was stored in it (CLR ALL empties them all) |
 | Too complex | an expression nested too deeply |
