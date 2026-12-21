@@ -203,6 +203,7 @@ Open Settings with ++k-shift+k-home++, or with the **Settings** tool on page 2 o
 
 ## Next steps
 
+- [Computer keyboard](keyboard.md): every shortcut, on a computer or a tablet with a keyboard.
 - [Calculator](../tools/calculator.md): typing, exact answers, variables and functions.
 - [Graphs](../tools/graphs.md): plotting, trace, zoom and solve.
 - [Worked examples](../examples/index.md): six problems from start to finish.

@@ -20,6 +20,8 @@ Type the calculation and press ++k-exe++. The input appears on the left and the 
 - **Negative numbers**: ++k-sub++ works as a minus sign at the start of a line; ++k-shift+k-sub++ types the (−) sign.
 - **Editing**: move with ++k-left++ ++k-right++, delete with ++k-del++, and clear the screen (the line and the history) with ++k-ac++; ++k-undo++ brings it back. ++k-shift+k-del++ (INS): in Math input, the next template you choose (such as a root or a fraction) wraps around the value just before the cursor; in Line input it switches between inserting and overwriting.
 
+**With a computer keyboard** (a Mac, or a tablet with a keyboard), type functions by name in lower case: `sqrt` turns into √, `pi` into π, and `sin`, `ln`, `abs` and the rest become the function when you type what follows, with or without its bracket. `2e5` is 2×10⁵, `e` is Euler's number, and `/`, `*` and `^` are ÷, × and a power. Capitals are the variables A to Z; so are small letters that make no name. A closing bracket steps out of a power by itself, so sin(x^2) can be typed straight through. ⇧Enter gives the decimal answer and ⇧↑ opens the History. Hold ⇧ while you click a key on the screen for its ++k-shift++ meaning, or Alt (Option on a Mac) for its ++k-alpha++ letter. All the shortcuts are on [Computer keyboard](../getting-started/keyboard.md).
+
 ## Exact and decimal answers
 
 In Math input (the default) answers stay exact where possible.
@@ -86,7 +88,7 @@ In Settings › Input/Output › **Line**, everything is typed on one line. ++k-
 
 ## Variables and Ans
 
-- **Store** a value: type it, then ++k-shift+k-x++ (→) and a letter with ++k-alpha++, then ++k-exe++. For example ++k-7++ ++k-shift+k-x++ ++k-alpha+k-x++ ++k-exe++ stores 7 in A.
+- **Store** a value: type it, then ++k-shift+k-x++ (→) and a letter with ++k-alpha++, then ++k-exe++. For example ++k-7++ ++k-shift+k-x++ ++k-alpha+k-x++ ++k-exe++ stores 7 in A. On a computer keyboard, type the arrow as `->`: `7->a`.
 - **Use** a variable: ++k-alpha++ and its letter, for example ++k-alpha+k-x++ for A. ++k-var++ › Alpha lists them all with their values (— for a letter with nothing in it). A letter you haven't stored anything in is an error ("A has no value"), not 0, so a slip such as typing SIN without its bracket can't quietly give a wrong answer. (In Graphs, a letter has a slider instead, which starts at 0.)
 - **Ans** is the last answer: ++k-alpha+k-exe++. If you start a line with an operator such as ++k-mul++ straight after an answer, Ans is put in front for you; once you have cleared the line with ++k-del++, an operator is just itself, so ++k-sub++ 6 ++k-sub++ 8 gives −14.
 

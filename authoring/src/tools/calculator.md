@@ -20,6 +20,8 @@ Type the calculation and press {{=}}. The input appears on the left and the answ
 - **Negative numbers**: {{−}} works as a minus sign at the start of a line; {{SHIFT −}} types the (−) sign.
 - **Editing**: move with {{LEFT}} {{RIGHT}}, delete with {{DEL}}, and clear the screen (the line and the history) with {{AC}}; {{UNDO}} brings it back. {{SHIFT DEL}} (INS): in Math input, the next template you choose (such as a root or a fraction) wraps around the value just before the cursor; in Line input it switches between inserting and overwriting.
 
+**With a computer keyboard** (a Mac, or a tablet with a keyboard), type functions by name in lower case: `sqrt` turns into √, `pi` into π, and `sin`, `ln`, `abs` and the rest become the function when you type what follows, with or without its bracket. `2e5` is 2×10⁵, `e` is Euler's number, and `/`, `*` and `^` are ÷, × and a power. Capitals are the variables A to Z; so are small letters that make no name. A closing bracket steps out of a power by itself, so sin(x^2) can be typed straight through. ⇧Enter gives the decimal answer and ⇧↑ opens the History. Hold ⇧ while you click a key on the screen for its {{SHIFT}} meaning, or Alt (Option on a Mac) for its {{ALPHA}} letter. All the shortcuts are on [Computer keyboard](../getting-started/keyboard.md).
+
 ## Exact and decimal answers
 
 In Math input (the default) answers stay exact where possible.
@@ -61,7 +63,7 @@ In Settings › Input/Output › **Line**, everything is typed on one line. {{FR
 
 ## Variables and Ans
 
-- **Store** a value: type it, then {{SHIFT x}} (→) and a letter with {{ALPHA}}, then {{=}}. For example {{7}} {{SHIFT x}} {{ALPHA x}} {{=}} stores 7 in A.
+- **Store** a value: type it, then {{SHIFT x}} (→) and a letter with {{ALPHA}}, then {{=}}. For example {{7}} {{SHIFT x}} {{ALPHA x}} {{=}} stores 7 in A. On a computer keyboard, type the arrow as `->`: `7->a`.
 - **Use** a variable: {{ALPHA}} and its letter, for example {{ALPHA x}} for A. {{VARIABLE}} › Alpha lists them all with their values (— for a letter with nothing in it). A letter you haven't stored anything in is an error ("A has no value"), not 0, so a slip such as typing SIN without its bracket can't quietly give a wrong answer. (In Graphs, a letter has a slider instead, which starts at 0.)
 - **Ans** is the last answer: {{ALPHA =}}. If you start a line with an operator such as {{×}} straight after an answer, Ans is put in front for you; once you have cleared the line with {{DEL}}, an operator is just itself, so {{−}} 6 {{−}} 8 gives −14.
 

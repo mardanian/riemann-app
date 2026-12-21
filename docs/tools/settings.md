@@ -128,6 +128,16 @@ All three give the same answer; choose the one that matches how you like to read
 
 Grouping applies to answers only. Numbers you type are never grouped, the decimal digits are left alone (1,234,567.891), and hexadecimal, binary and other Programmer results, scientific form and ENG notation are not grouped. When you insert a result into the line with History › **Insert result**, or copy it, the commas are left out, because the comma key separates arguments in input. In a list, the group commas look like the list's own, so {1,234, 5} is the list 1234 and 5; switch grouping off if that is confusing.
 
+## Start With
+
+What Riemann shows when it starts:
+
+- **Where I left off** (the default): the tool you were using. If you were on Home, or in Settings or Help, it starts at Home.
+- **Home**: always the Home screen.
+- **A tool**: always that one, such as Spreadsheet or Calculator.
+
+Home is one press away from any tool: ++k-home++. On Linux, a start option opens a tool just that once, whatever the setting: `--tool=spreadsheet` (see [Computer keyboard](../getting-started/keyboard.md#starting-with-a-tool)).
+
 ## About Riemann
 
 Page 2 of Settings (++k-up++ from Angle goes straight there) has **Help**, which opens this guide in the app, and **About Riemann**: the version number, a feedback address, **Licences** for the open-source parts of the app, and a **Help** button. Tap **‹ BACK** to return.

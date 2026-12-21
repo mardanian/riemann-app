@@ -15,6 +15,7 @@ nav = [
   { "Home" = "index.md" },
   { "Getting started" = "getting-started/index.md" },
   { "Tablets and iPad" = "getting-started/tablets.md" },
+  { "Computer keyboard" = "getting-started/keyboard.md" },
   { "Tools" = [
     "tools/index.md",
     { "Calculator" = "tools/calculator.md" },

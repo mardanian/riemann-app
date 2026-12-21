@@ -1,0 +1,87 @@
+---
+title: Computer keyboard shortcuts in Riemann
+description: Every keyboard shortcut in Riemann on a computer or a tablet with a keyboard: typing functions by name, storing with ->, switching tools, SHIFT and ALPHA with the mouse, the Spreadsheet, Python and the --tool start option.
+---
+
+# Computer keyboard
+
+On a computer, or a tablet with a keyboard attached, you can use Riemann without touching the keys on the screen. A key on the screen lights up when you type it, so you can see which one it was.
+
+**Ctrl** and **⌘** do the same thing here: use whichever your keyboard has.
+
+## Anywhere
+
+| Keys | What it does |
+|---|---|
+| Ctrl+Tab, Ctrl+⇧Tab | the next tool, the one before |
+| Ctrl+1 to Ctrl+9 | the first nine tools on Home: 1 is Calculator, 2 Graphs, 5 Spreadsheet |
+| Ctrl+/ | Help for the tool you are in |
+
+## Calculator keys
+
+These work in every tool that has the calculator's keys. The Spreadsheet and Python have some of their own, below.
+
+| Keys | What it does |
+|---|---|
+| Enter or = | {{=}} |
+| ⇧Enter | the decimal answer, {{SHIFT =}} |
+| Esc | {{AC}} |
+| Backspace | {{DEL}} |
+| Arrow keys, Space | the d-pad and {{OK}} |
+| ⇧↑ | the History, in the Calculator |
+| Tab, ⇧Tab | the next tab, the one before |
+| Page Up, Page Down | a page up or down |
+| Ctrl+Z, Ctrl+Y | undo, redo (Ctrl+⇧Z also redoes) |
+| Ctrl+D | {{SD}}: exact or decimal |
+| Ctrl+K | {{CATALOG}} |
+| Ctrl+M | {{TOOLS}} |
+
+**With the mouse**, hold ⇧ while you click a key on the screen for its {{SHIFT}} meaning, or Alt (Option on a Mac) for its {{ALPHA}} letter.
+
+## Typing maths
+
+Type functions by name, in small letters. The name turns into the function when you type what follows it.
+
+| Type | For |
+|---|---|
+| `sqrt(2)` | √2 |
+| `sin(x)`, `ln(x)`, `abs(x)` | the function; the other functions work the same way |
+| `pi`, `e` | π and Euler's number |
+| `ans` | the last answer |
+| `x^2` | a power; a closing bracket or → leaves it |
+| `*` and `/` | × and ÷ |
+| `2e5` | 2×10⁵ |
+| `3->a` | stores 3 in A |
+| `A` to `Z` | the variables; small letters that make no name are variables too |
+
+## Spreadsheet
+
+| Keys | What it does |
+|---|---|
+| Any letter, digit or = | starts typing in the cell, replacing what it held |
+| Enter or F2 | edits what the cell holds |
+| Enter, ⇧Enter while typing | confirms and moves down, or up |
+| Tab, ⇧Tab | confirms and moves right, or left |
+| Arrow keys | confirm and move; in a formula, after =, (, a comma or an operator, they point at a cell |
+| ⇧ and the arrow keys | select a range, or point at one in a formula |
+| ⇧ and a click | selects up to that cell |
+| Delete | empties the cell, or every cell selected |
+| Esc | drops what you typed, or cancels the range |
+
+## Python
+
+| Keys | What it does |
+|---|---|
+| F5 | runs the file |
+| Ctrl+C | stops a running program |
+| Tab, ⇧Tab | indents, or takes the indent back; every selected line at once |
+
+## Help
+
+The arrow keys, Page Up, Page Down, Space, Home and End scroll the page. Esc goes back.
+
+## Starting with a tool
+
+Riemann opens where you left off. **Settings › [Start With](../tools/settings.md#start-with)** can make it always open Home or one tool.
+
+On Linux, a shortcut or a command can also choose the tool for one launch: add `--tool=` and its name, such as `--tool=spreadsheet` or `--tool=3d-graphs`. `--help` lists the names.
