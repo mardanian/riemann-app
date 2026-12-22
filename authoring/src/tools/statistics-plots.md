@@ -5,7 +5,7 @@ description: How to draw histograms, box plots with outliers, pie charts, bar gr
 
 # Statistics plots
 
-[Statistics](statistics.md) draws eight plots of one list of data, and scatter plots with a fitted curve for two. Screenshots on this page use the **Modern Light** finish.
+[Statistics](statistics.md) draws eight plots of one list of data, compares up to three lists, and draws scatter plots with a fitted curve. You can read values off every plot. Screenshots on this page use the **Modern Light** finish.
 
 ## Draw a plot
 
@@ -14,7 +14,7 @@ description: How to draw histograms, box plots with outliers, pie charts, bar gr
 3. Choose the **Graph** with {{LEFT}} {{RIGHT}}, and the **List**. If the data are a frequency table, set **Freq** to the list of frequencies.
 4. Press {{=}}.
 
-@shot stats-plot-setup | Setup: Do Draw Plot, Type 1-Variable, Graph Histogram, List List 1, Freq 1 | Setup for a histogram.
+@shot stats-plot-setup | Setup: Do Draw Plot, Type 1-Variable, Graph Histogram, List List 1, Compare with None, Freq 1 | Setup for a histogram.
 
 ## Which plot?
 
@@ -65,6 +65,48 @@ Use these for a small number of separate values, such as the pets of 30 househol
 @endrow
 
 A bar graph makes it easier to compare values; a pie chart is better for shares of the whole. For bar charts with names, such as colours or countries, use the [Spreadsheet](spreadsheet.md).
+
+## Compare lists
+
+How long do three makes of battery last? Twelve of each were tested, and the hours noted:
+
+| | |
+|---|---|
+| Make A (List 1) | 21, 23, 24, 24, 25, 26, 26, 27, 28, 29, 30, 32 |
+| Make B (List 2) | 15, 18, 22, 25, 28, 30, 33, 35, 37, 40, 42, 46 |
+| Make C (List 3) | 17, 18, 18, 19, 20, 20, 21, 21, 22, 23, 24, 36 |
+
+On **Setup**, set **Compare with** to List 2. A line **and** appears for a third list.
+
+@row
+@shot stats-compare-setup | Setup: Do Draw Plot, Type 1-Variable, Graph Modified Box, List List 1, Compare with List 2, and List 3, Freq 1 | Three lists in one plot.
+@shot stats-compare-box | Three box plots, one above the other on one scale: List 1 is narrow around 26, List 2 is wide around 31.5, List 3 is narrow around 20.5 with an outlier at 36 | The bottom line gives the three medians.
+@endrow
+
+Make B has the highest median, but it is also the least predictable: some last 15 hours, some 46. Make A is the safer choice if you must know that a battery will last 20 hours. One battery of make C lasted unusually long.
+
+Histograms are drawn one above the other too, with the same classes and the same scale, so the bars can be compared directly:
+
+@shot stats-compare-hist | Three histograms, one above the other, with the same classes: List 2 is spread over all of them, Lists 1 and 3 are concentrated in a few | The same data as histograms.
+
+**Broken Line** and **Normal Density** draw the lists in one plot, each in its own colour. The other graphs show one list. **Freq** applies to every list in the plot.
+
+## Read values off a plot
+
+| Key | What it does |
+|---|---|
+| {{LEFT}} {{RIGHT}} | the next value: a bar, a point, a sector, or the parts of a box plot |
+| {{UP}} {{DOWN}} | the same place in another list |
+| a number, then {{=}} | on **Normal Density** and scatter plots: the height of the curve at that x |
+
+You can also tap a bar or point. Tap it again to clear the reading.
+
+@row
+@shot stats-trace-box | The median of List 2 marked with a dot and a dashed line to the axis: List 2, Med = 31.5 | The median of make B.
+@shot stats-trace-hist | A bar of List 3 highlighted, with its class and count on the bottom line | One bar of make C, with its class and count.
+@endrow
+
+For y at any x on a fitted line, see [Regression](statistics-regression.md#read-y-at-any-x).
 
 ## Is it normal?
 

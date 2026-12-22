@@ -5,7 +5,7 @@ description: "How to draw histograms, box plots with outliers, pie charts, bar g
 
 # Statistics plots
 
-[Statistics](statistics.md) draws eight plots of one list of data, and scatter plots with a fitted curve for two. Screenshots on this page use the **Modern Light** finish.
+[Statistics](statistics.md) draws eight plots of one list of data, compares up to three lists, and draws scatter plots with a fitted curve. You can read values off every plot. Screenshots on this page use the **Modern Light** finish.
 
 ## Draw a plot
 
@@ -15,7 +15,7 @@ description: "How to draw histograms, box plots with outliers, pie charts, bar g
 4. Press ++k-exe++.
 
 <figure class="shot" markdown>
-![Setup: Do Draw Plot, Type 1-Variable, Graph Histogram, List List 1, Freq 1](../assets/shots/stats-plot-setup.webp){ width="720" height="484" loading=lazy }
+![Setup: Do Draw Plot, Type 1-Variable, Graph Histogram, List List 1, Compare with None, Freq 1](../assets/shots/stats-plot-setup.webp){ width="720" height="484" loading=lazy }
 <figcaption markdown="span">Setup for a histogram.</figcaption>
 </figure>
 
@@ -86,6 +86,63 @@ Use these for a small number of separate values, such as the pets of 30 househol
 </div>
 
 A bar graph makes it easier to compare values; a pie chart is better for shares of the whole. For bar charts with names, such as colours or countries, use the [Spreadsheet](spreadsheet.md).
+
+## Compare lists
+
+How long do three makes of battery last? Twelve of each were tested, and the hours noted:
+
+| | |
+|---|---|
+| Make A (List 1) | 21, 23, 24, 24, 25, 26, 26, 27, 28, 29, 30, 32 |
+| Make B (List 2) | 15, 18, 22, 25, 28, 30, 33, 35, 37, 40, 42, 46 |
+| Make C (List 3) | 17, 18, 18, 19, 20, 20, 21, 21, 22, 23, 24, 36 |
+
+On **Setup**, set **Compare with** to List 2. A line **and** appears for a third list.
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![Setup: Do Draw Plot, Type 1-Variable, Graph Modified Box, List List 1, Compare with List 2, and List 3, Freq 1](../assets/shots/stats-compare-setup.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">Three lists in one plot.</figcaption>
+</figure>
+<figure class="shot" markdown>
+![Three box plots, one above the other on one scale: List 1 is narrow around 26, List 2 is wide around 31.5, List 3 is narrow around 20.5 with an outlier at 36](../assets/shots/stats-compare-box.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">The bottom line gives the three medians.</figcaption>
+</figure>
+</div>
+
+Make B has the highest median, but it is also the least predictable: some last 15 hours, some 46. Make A is the safer choice if you must know that a battery will last 20 hours. One battery of make C lasted unusually long.
+
+Histograms are drawn one above the other too, with the same classes and the same scale, so the bars can be compared directly:
+
+<figure class="shot" markdown>
+![Three histograms, one above the other, with the same classes: List 2 is spread over all of them, Lists 1 and 3 are concentrated in a few](../assets/shots/stats-compare-hist.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">The same data as histograms.</figcaption>
+</figure>
+
+**Broken Line** and **Normal Density** draw the lists in one plot, each in its own colour. The other graphs show one list. **Freq** applies to every list in the plot.
+
+## Read values off a plot
+
+| Key | What it does |
+|---|---|
+| ++k-left++ ++k-right++ | the next value: a bar, a point, a sector, or the parts of a box plot |
+| ++k-up++ ++k-down++ | the same place in another list |
+| a number, then ++k-exe++ | on **Normal Density** and scatter plots: the height of the curve at that x |
+
+You can also tap a bar or point. Tap it again to clear the reading.
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![The median of List 2 marked with a dot and a dashed line to the axis: List 2, Med = 31.5](../assets/shots/stats-trace-box.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">The median of make B.</figcaption>
+</figure>
+<figure class="shot" markdown>
+![A bar of List 3 highlighted, with its class and count on the bottom line](../assets/shots/stats-trace-hist.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">One bar of make C, with its class and count.</figcaption>
+</figure>
+</div>
+
+For y at any x on a fitted line, see [Regression](statistics-regression.md#read-y-at-any-x).
 
 ## Is it normal?
 

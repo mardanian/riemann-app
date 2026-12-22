@@ -12,7 +12,7 @@ Regression finds the curve of a chosen kind that fits a set of points best. [Sta
 For two-variable data, set **Type** to a regression model, **XList** to List 1 and **YList** to List 2. Press {{=}} to run it. The example is the arm spans and heights from [Statistics](statistics.md).
 
 @row
-@shot stats-setup-reg | Setup: Do Draw Plot, Type Linear Reg (ax+b), XList List 1, YList List 2 | Setup for a linear regression plot.
+@shot stats-setup-reg | Setup: Do Draw Plot, Type Linear Reg (ax+b), XList List 1, YList List 2, XList 2 None | Setup for a linear regression plot.
 @shot stats-scatter | Scatter plot of height against arm span with the line y = 0.908x + 16.48 and r = 0.992 | Draw Plot: the data and the fitted line.
 @endrow
 
@@ -21,6 +21,32 @@ With **Do** set to Calculate Regression, {{=}} shows the coefficients, the corre
 @shot stats-regression | Linear Reg (ax+b): a = 0.9079708323, b = 16.47623837, r = 0.9924138015, r² = 0.9848851533, MSe = 2.096555192 | Calculate Regression.
 
 So height ≈ 0.908 × arm span + 16.5, with a very strong positive correlation (r = 0.992). The coefficients a, b, r and the other results are kept in {{CATALOG}} › Statistics, so you can use them in the Calculator (see [Regression and prediction](../examples/linear-regression.md)). For Med-Med, the line's three summary points are kept there too, as x₁, y₁, x₂, y₂, x₃ and y₃. These results are kept when you close the app.
+
+## Read y at any x
+
+On the **Plot** tab, type a number and press {{=}}: a dot marks the fitted line at that x, and the bottom line gives y. {{LEFT}} {{RIGHT}}, or a tap, pick the data points instead.
+
+If the x is beyond your data, the plot grows to show it. Be careful with such values: nothing in the data says that the pattern goes on.
+
+## Two groups
+
+Seedlings are grown in the light and in the shade, and their heights measured every two days:
+
+| Day (List 1) | 2 | 4 | 6 | 8 | 10 | 12 |
+|---|---|---|---|---|---|---|
+| Light, cm (List 2) | 1.1 | 2.4 | 3.2 | 4.7 | 5.6 | 7.0 |
+| Shade, cm (List 3) | 0.8 | 1.3 | 2.1 | 2.5 | 3.4 | 3.9 |
+
+With **Do** on Draw Plot, set **XList 2** and **YList 2** to the second group. The days are the same for both, so XList 2 is List 1 again; the groups can also have separate x-lists.
+
+@row
+@shot stats-two-setup | Setup: Do Draw Plot, Type Linear Reg (ax+b), XList List 1, YList List 2, XList 2 List 1, YList 2 List 3 | Two groups of pairs.
+@shot stats-two-groups | Two scatter plots in one: squares and a red line for the light, circles and a less steep blue line for the shade, with both equations at the top | Each group has its own fitted line.
+@endrow
+
+The slopes answer the question. In the light the seedlings grow 0.58 cm a day, and in the shade 0.32 cm: a little over half as fast.
+
+@shot stats-two-read | The point of the second line at x = 9 marked, with dashed lines to both axes | Type 9 {{=}}, then {{DOWN}} for the second group: the height in the shade on day 9.
 
 ## Which model?
 

@@ -38,6 +38,8 @@ Press ++k-exe++ on the Data tab to go to **Setup**. Each line has choices: selec
 - **Type**: 1-Variable, or one of the twelve two-variable regression models (two-variable data).
 - **Graph**: the plot for one-variable data.
 - **List** / **XList**, **YList**: which lists hold the data. ++k-left++ ++k-right++ step through List 1 to 3 and any other list with data in it.
+- **Compare with**, **and**: for Draw Plot, up to two more lists in the [same plot](statistics-plots.md#compare-lists).
+- **XList 2**, **YList 2**: for Draw Plot, a [second group of pairs](statistics-regression.md#two-groups).
 - **Freq**: 1, or a list of frequencies.
 
 ## One-variable statistics

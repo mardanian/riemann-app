@@ -13,7 +13,7 @@ For two-variable data, set **Type** to a regression model, **XList** to List 1 a
 
 <div class="shot-row" markdown>
 <figure class="shot" markdown>
-![Setup: Do Draw Plot, Type Linear Reg (ax+b), XList List 1, YList List 2](../assets/shots/stats-setup-reg.webp){ width="720" height="473" loading=lazy }
+![Setup: Do Draw Plot, Type Linear Reg (ax+b), XList List 1, YList List 2, XList 2 None](../assets/shots/stats-setup-reg.webp){ width="720" height="581" loading=lazy }
 <figcaption markdown="span">Setup for a linear regression plot.</figcaption>
 </figure>
 <figure class="shot" markdown>
@@ -30,6 +30,41 @@ With **Do** set to Calculate Regression, ++k-exe++ shows the coefficients, the c
 </figure>
 
 So height ≈ 0.908 × arm span + 16.5, with a very strong positive correlation (r = 0.992). The coefficients a, b, r and the other results are kept in ++k-catalog++ › Statistics, so you can use them in the Calculator (see [Regression and prediction](../examples/linear-regression.md)). For Med-Med, the line's three summary points are kept there too, as x₁, y₁, x₂, y₂, x₃ and y₃. These results are kept when you close the app.
+
+## Read y at any x
+
+On the **Plot** tab, type a number and press ++k-exe++: a dot marks the fitted line at that x, and the bottom line gives y. ++k-left++ ++k-right++, or a tap, pick the data points instead.
+
+If the x is beyond your data, the plot grows to show it. Be careful with such values: nothing in the data says that the pattern goes on.
+
+## Two groups
+
+Seedlings are grown in the light and in the shade, and their heights measured every two days:
+
+| Day (List 1) | 2 | 4 | 6 | 8 | 10 | 12 |
+|---|---|---|---|---|---|---|
+| Light, cm (List 2) | 1.1 | 2.4 | 3.2 | 4.7 | 5.6 | 7.0 |
+| Shade, cm (List 3) | 0.8 | 1.3 | 2.1 | 2.5 | 3.4 | 3.9 |
+
+With **Do** on Draw Plot, set **XList 2** and **YList 2** to the second group. The days are the same for both, so XList 2 is List 1 again; the groups can also have separate x-lists.
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![Setup: Do Draw Plot, Type Linear Reg (ax+b), XList List 1, YList List 2, XList 2 List 1, YList 2 List 3](../assets/shots/stats-two-setup.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">Two groups of pairs.</figcaption>
+</figure>
+<figure class="shot" markdown>
+![Two scatter plots in one: squares and a red line for the light, circles and a less steep blue line for the shade, with both equations at the top](../assets/shots/stats-two-groups.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">Each group has its own fitted line.</figcaption>
+</figure>
+</div>
+
+The slopes answer the question. In the light the seedlings grow 0.58 cm a day, and in the shade 0.32 cm: a little over half as fast.
+
+<figure class="shot" markdown>
+![The point of the second line at x = 9 marked, with dashed lines to both axes](../assets/shots/stats-two-read.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">Type 9 <span class="keys"><kbd class="key-k-exe">=</kbd></span>, then <span class="keys"><kbd class="key-k-down">▼</kbd></span> for the second group: the height in the shade on day 9.</figcaption>
+</figure>
 
 ## Which model?
 
