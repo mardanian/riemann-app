@@ -5,7 +5,7 @@ description: How to enter data in Riemann's Statistics tool, calculate one- and 
 
 # Statistics
 
-Statistics works with up to three lists of data. Open it with {{HOME}} {{3}}. It has four tabs: **Data**, **Setup**, **Result** and **Plot**; switch with {{TABL}} {{TABR}}. Screenshots on this page use the **Modern Light** finish.
+Statistics works with the calculator's lists, List 1 to List 26: the same ones the [Calculator](calculator.md#lists) and the [Spreadsheet](spreadsheet.md) store. Open it with {{HOME}} {{3}}. It has four tabs: **Data**, **Setup**, **Result** and **Plot**; switch with {{TABL}} {{TABR}}. Screenshots on this page use the **Modern Light** finish.
 
 The example data are the arm spans and heights (in cm) of six students:
 
@@ -15,11 +15,11 @@ The example data are the arm spans and heights (in cm) of six students:
 
 ## Enter data
 
-On the **Data** tab, move to a cell and type a number, then press {{=}}: the value is stored and the cursor moves down. Use {{RIGHT}} and {{UP}} to get to the top of the next list. {{OK}} edits the selected cell and {{DEL}} deletes it.
+On the **Data** tab, move to a cell and type a number, then press {{=}}: the value is stored and the cursor moves down. Use {{RIGHT}} and {{UP}} to get to the top of the next list; keep pressing {{RIGHT}} for List 4 and on. {{OK}} edits the selected cell and {{DEL}} deletes it.
 
 @shot stats-data | Data tab: List 1 holds 152, 160, 165, 171, 178, 183 and List 2 holds 155, 161, 167, 170, 180, 182 | The two lists entered.
 
-{{TOOLS}} on the Data tab has **Delete One List**, **Delete All Lists**, **Insert** (adds a 0 at the cursor), **Sort Ascending** and **Sort Descending**.
+{{TOOLS}} on the Data tab has **Delete One List**, **Delete All Lists**, **Insert** (adds a 0 at the cursor), **Sort Ascending** and **Sort Descending**. The lists are shared, so deleting or changing one here changes it everywhere; {{UNDO}} brings it back.
 
 ## Setup
 
@@ -28,7 +28,7 @@ Press {{=}} on the Data tab to go to **Setup**. Each line has choices: select a 
 - **Do**: Calculate Summary Statistics, Calculate Regression, Draw Plot, Hypothesis Test or Confidence Interval.
 - **Type**: 1-Variable, or one of the twelve two-variable regression models (two-variable data).
 - **Graph**: the plot for one-variable data.
-- **List** / **XList**, **YList**: which lists hold the data.
+- **List** / **XList**, **YList**: which lists hold the data. {{LEFT}} {{RIGHT}} step through List 1 to 3 and any other list with data in it.
 - **Freq**: 1, or a list of frequencies.
 
 ## One-variable statistics
@@ -40,7 +40,7 @@ Set **Do** to Calculate Summary Statistics, **Type** to 1-Variable and **List** 
 @shot stats-1var | Result: one-variable statistics of List 1: mean 168.1666667, Σx = 1009, Σx² = 170343, σx = 10.51057668, sx = 11.51375988, n = 6 | The result.
 @endrow
 
-Scroll with {{DOWN}} for the minimum, quartiles, median and maximum. **σx** is the population standard deviation and **sx** the sample standard deviation.
+Scroll with {{DOWN}} for the minimum, quartiles, median, maximum and mode. **Mode** is the most frequent value (several if they tie, *none* if no value repeats) and **Mode freq** is how often it occurs. **σx** is the population standard deviation and **sx** the sample standard deviation.
 
 @shot stats-1var-more | Further results: n = 6, minX = 152, Q1 = 160, Med = 168, Q3 = 178 | Quartiles and median.
 
