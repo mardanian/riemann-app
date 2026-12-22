@@ -16,6 +16,15 @@ On a computer, or a tablet with a keyboard attached, you can use Riemann without
 | Ctrl+Tab, Ctrl+⇧Tab | the next tool, the one before |
 | Ctrl+1 to Ctrl+9 | the first nine tools on Home: 1 is Calculator, 2 Graphs, 5 Spreadsheet |
 | Ctrl+/ | Help for the tool you are in |
+| Ctrl+, | Settings |
+
+On a Mac, the menu bar has all of this too, each item with its shortcut:
+
+- **File**: in the Spreadsheet and Python, new, open, import and export; in Python also **Run** and **Stop**.
+- **Edit**: undo, redo, cut, copy and paste.
+- **View**: the finish, the display style, and the keypad beside or below the display.
+- **Tools**: every tool, and the ++k-tools++ and ++k-catalog++ menus.
+- **Help**: the page about the tool you are in, this page, and the whole guide.
 
 ## Calculator keys
 
@@ -36,7 +45,7 @@ These work in every tool that has the calculator's keys. The Spreadsheet and Pyt
 | Ctrl+V | in the Calculator, pastes a number or a calculation, from any app |
 | Ctrl+D | ++k-sd++: exact or decimal |
 | Ctrl+K | ++k-catalog++ |
-| Ctrl+M | ++k-tools++ |
+| Ctrl+T | ++k-tools++ |
 
 **With the mouse**, hold ⇧ while you click a key on the screen for its ++k-shift++ meaning, or Alt (Option on a Mac) for its ++k-alpha++ letter. Click a line of the Calculator with the right button to copy its answer or its calculation.
 
