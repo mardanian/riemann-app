@@ -32,6 +32,8 @@ How decimal answers are written:
 
 Choosing **Fix** or **Sci** opens a second list for the number of places or figures. **FIX** or **SCI** shows on the status line. {{SHIFT RAD}} (FMT) cycles Norm1, Norm2, Fix and Sci.
 
+Fix never shows an answer as zero when it is not: one too small for the places chosen is written as in Norm1, so in Fix 1, 1 ÷ 1000 is 1×10⁻³ and not 0.0. Answers of 10¹⁰ or more are written as in Norm1 too.
+
 @row
 @shot settings-display | The Display list: Norm1 (selected), Norm2, Fix, Sci | Display.
 @shot settings-fix | Fix: decimal places, Fix0 to Fix8 on the first page | Display › Fix.
