@@ -14,7 +14,7 @@ description: How to draw histograms, box plots with outliers, pie charts, bar gr
 3. Choose the **Graph** with {{LEFT}} {{RIGHT}}, and the **List**. If the data are a frequency table, set **Freq** to the list of frequencies.
 4. Press {{=}}.
 
-@shot stats-plot-setup | Setup: Do Draw Plot, Type 1-Variable, Graph Histogram, List List 1, Compare with None, Freq 1 | Setup for a histogram.
+@shot stats-plot-setup | Setup: Do Draw Plot, Type 1-Variable, Graph Histogram, List List 1, Compare with None, Classes Auto, Freq 1 | Setup for a histogram.
 
 ## Which plot?
 
@@ -35,7 +35,7 @@ The journey times to school of 20 students, in minutes:
 
 5, 8, 10, 12, 12, 14, 15, 15, 15, 18, 20, 20, 22, 25, 25, 28, 30, 35, 40, 65
 
-A **Histogram** groups them into classes of equal width, which Riemann chooses. A value on a boundary counts in the class above it, so 20 is in 20–30. A **Broken Line** joins the middles of the tops of the same classes.
+A **Histogram** groups them into classes of equal width, which Riemann chooses unless you [set them](#choose-the-classes). A value on a boundary counts in the class above it, so 20 is in 20–30. A **Broken Line** joins the middles of the tops of the same classes.
 
 @row
 @shot stats-plot-histogram | Histogram with classes of width 10 from 0 to 70: 2, 8, 6, 2, 1, 0 and 1 values | Histogram: 8 students take from 10 to 20 minutes.
@@ -43,6 +43,23 @@ A **Histogram** groups them into classes of equal width, which Riemann chooses. 
 @endrow
 
 The data are **skewed to the right**: most journeys are short, with a long tail of longer ones. That pulls the mean (21.7) above the median (19).
+
+### Choose the classes
+
+An exercise often says which classes to use, such as 5–20, 20–35, 35–50 and so on. On **Setup**, change **Classes** to Set with {{RIGHT}}. **Start** and **Width** appear with the automatic values: select each, type your own and press {{=}}.
+
+@row
+@shot stats-classes-setup | Setup: Classes Set, Start 5, Width 15; the bottom line says from 5, width 15: 5 classes | Classes of 15 from 5.
+@shot stats-classes-plot | Histogram with edges at 5, 20, 35, 50, 65 and 80; the bar from 20 to 35 is picked and holds 7 values | {{LEFT}} {{RIGHT}} read the bars.
+@endrow
+
+Values below **Start** are not in the histogram, and the bottom line says how many there are.
+
+How much does the shape depend on the classes? On the **Plot** tab, {{+}} makes them narrower and {{−}} wider:
+
+@shot stats-classes-narrow | The same data in classes of width 5: a more ragged shape with gaps | Width 5: more detail, but also more chance bumps.
+
+All classes have the same width. For classes of different widths, where the height of a bar is the frequency density, work out the densities and draw them by hand or with [Python](python.md).
 
 ## Box plot and outliers
 

@@ -40,6 +40,8 @@ Press ++k-exe++ on the Data tab to go to **Setup**. Each line has choices: selec
 - **List** / **XList**, **YList**: which lists hold the data. ++k-left++ ++k-right++ step through List 1 to 3 and any other list with data in it.
 - **Compare with**, **and**: for Draw Plot, up to two more lists in the [same plot](statistics-plots.md#compare-lists).
 - **XList 2**, **YList 2**: for Draw Plot, a [second group of pairs](statistics-regression.md#two-groups).
+- **Classes**: for a histogram or broken line, automatic, or [your own](statistics-plots.md#choose-the-classes).
+- **Quartiles**: for summary statistics and box plots, [how Q1 and Q3 are found](#quartiles-that-match-your-textbook).
 - **Freq**: 1, or a list of frequencies.
 
 ## One-variable statistics
@@ -74,7 +76,30 @@ Scroll with ++k-down++ for the minimum, quartiles, median, maximum and mode. **M
 | minX, Q1, Med, Q3, maxX | the five-number summary: smallest, lower quartile, median, upper quartile, largest |
 | Mode, Mode freq | the most frequent value, and how often it occurs |
 
-**Q1** and **Q3** are the medians of the lower and the upper half of the data; with an odd number of values, the middle one is left out of both halves. Some textbooks and spreadsheets use other rules, so their quartiles can differ a little.
+### Quartiles that match your textbook
+
+There is no single rule for quartiles, so your book, a spreadsheet and a calculator can give slightly different answers, all of them correct. On **Setup**, select **Quartiles** and press ++k-ok++: the menu shows Q1 and Q3 of your own data by each method. Choose the one that agrees with an answer in your book.
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![Menu: Median left out 13 and 26.5, Median in both halves 13 and 26.5, Position (n+1)/4 12.5 and 27.25, Position n/4 rounded up 13 and 26.5, As in Excel 13.5 and 25.75](../assets/shots/stats-quartiles-menu.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">Five methods, for the 20 journey times in [Statistics plots](statistics-plots.md).</figcaption>
+</figure>
+<figure class="shot" markdown>
+![Result: minX = 5, Q1 = 13.5, Med = 19, Q3 = 25.75, maxX = 65, Quartiles: As in Excel](../assets/shots/stats-quartiles-result.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">The result names the method, unless it is the usual one.</figcaption>
+</figure>
+</div>
+
+| Method | Q1 is |
+|---|---|
+| **Median left out** (the usual one) | the median of the lower half; with an odd number of values, the middle one is in neither half |
+| **Median in both halves** | the same, but the middle one is in both halves |
+| **Position (n+1)/4** | the value at that position in order; between two values, in proportion |
+| **Position n/4, rounded up** | the value at that position, rounded up; if n/4 is whole, halfway to the next value |
+| **As in Excel** | the value at position 1 + (n − 1)/4, in proportion, like Excel's QUARTILE and QUARTILE.INC |
+
+Q3 is found in the same way from the other end. If two methods agree, either is right for these data; try another exercise to tell them apart. Your choice is kept, and box plots and the [Spreadsheet](spreadsheet.md)'s statistics use it too.
 
 ### Example: a frequency table
 
