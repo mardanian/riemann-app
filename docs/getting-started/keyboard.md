@@ -32,11 +32,13 @@ These work in every tool that has the calculator's keys. The Spreadsheet and Pyt
 | Tab, ⇧Tab | the next tab, the one before |
 | Page Up, Page Down | a page up or down |
 | Ctrl+Z, Ctrl+Y | undo, redo (Ctrl+⇧Z also redoes) |
+| Ctrl+C | in the Calculator, copies the highlighted line, or the last answer; a click highlights a line |
+| Ctrl+V | in the Calculator, pastes a number or a calculation, from any app |
 | Ctrl+D | ++k-sd++: exact or decimal |
 | Ctrl+K | ++k-catalog++ |
 | Ctrl+M | ++k-tools++ |
 
-**With the mouse**, hold ⇧ while you click a key on the screen for its ++k-shift++ meaning, or Alt (Option on a Mac) for its ++k-alpha++ letter.
+**With the mouse**, hold ⇧ while you click a key on the screen for its ++k-shift++ meaning, or Alt (Option on a Mac) for its ++k-alpha++ letter. Click a line of the Calculator with the right button to copy its answer or its calculation.
 
 ## Typing maths
 

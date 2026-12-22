@@ -271,7 +271,21 @@ Binary, octal and hexadecimal are in their own tool, [Programmer](programmer.md)
 
 ## Copy and paste
 
-{{SHIFT 0}} (copy) starts a selection at the cursor. Move with {{LEFT}} {{RIGHT}} to cover the part you want and press {{OK}}: choose **Copy** or **Cut**. Then put the cursor where you want it, in this line or a later one, and press {{SHIFT .}} (paste). {{AC}} or {{BACK}} cancels the selection.
+**An answer or a calculation**: touch and hold it on the screen and choose **Copy answer**, **Copy calculation** or **Copy both**, such as 1/e^56 = 4.780892884E-25. With the keys, press {{UP}} until it is highlighted, then {{SHIFT 0}} (copy). {{SHIFT 0}} on an empty line copies the last answer. On a computer, click it and press Ctrl+C (⌘C on a Mac), or click it with the right button for the menu.
+
+**Paste** with {{SHIFT .}}, with Ctrl+V, or by holding the line you are typing. It pastes whatever you copied last, in Riemann or in another app, if it can be read as a calculation.
+
+What you copy fits where you paste it:
+
+| Copied | In the Spreadsheet | In Python | In other apps |
+|---|---|---|---|
+| 4.780892884×10⁻²⁵ | the number, with all the digits Riemann has | `4.780892884E-25` | 4.780892884E-25 |
+| 5√2 | `=5*sqrt(2)`, still exact | `5*sqrt(2)` | 5√2 |
+| 1÷e⁵⁶ | `=1/e^56` | `1/e**56` | 1/e^56 |
+
+A list goes down a column of the Spreadsheet, and a matrix into its rows and columns. In Python, `sqrt`, `pi` and `e` need `from math import *` first; angles in degrees are converted, as `sin(radians(30))`. A calculation with letters in it, or with Ans, goes into a cell as text.
+
+**Part of the line you are typing**: {{SHIFT 0}} starts a selection at the cursor. Move with {{LEFT}} {{RIGHT}} to cover the part you want and press {{OK}}: choose **Copy** or **Cut**. {{AC}} or {{BACK}} cancels the selection.
 
 To reuse a whole earlier calculation, it is quicker to use History › **Recall input**, or {{UP}} to the line and then {{LEFT}} or {{RIGHT}}. Change it if you like and press {{=}}: it is added below as a new calculation, and the old one stays as it was. **Ans** in it is the latest answer.
 
