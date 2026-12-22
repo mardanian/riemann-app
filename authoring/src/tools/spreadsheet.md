@@ -103,6 +103,20 @@ For a pendulum of length L, T² = 4π²L/g, so a graph of T² against L is a str
 
 *gradient* and *intercept* work in any formula, and carry their uncertainties. {{TOOLS}} › Statistics › Best-fit line ± can also put them in the selected cell.
 
+### Show the working
+
+{{TOOLS}} › Working writes out how a number was found, line by line, as you would on paper. Use it on:
+
+- a cell with a formula: the formula, the same with the numbers put in, the answer, then each rule its uncertainty follows;
+- a selected range: its mean and standard deviation;
+- a result: the best-fit line, 1-Variable and 2-Variable statistics, and the regressions that come down to a straight line (linear, logarithmic, exponential and power).
+
+@tablet sheet-working | Working for cell C4: C4 = (B4÷10)² = (17.9÷10)² = 3.2041; B4 = 17.9 ± 0.2 (1.12%); power 2 doubles the percentage to 2.23%; 2.23% × 3.2041 = 0.0716; C4 = 3.20 ± 0.07 | The working of one cell in the T² column.
+
+Here T² is (17.9 ÷ 10)² = 3.2041. The reading is known to 1.12%, squaring doubles that to 2.23%, and 2.23% of 3.2041 is 0.07, so T² = 3.20 ± 0.07 s².
+
+≈ marks a rounded figure; the app itself works with all the digits. {{UP}} {{DOWN}} scroll, and {{BACK}} closes the working. With Setup › Uncertainties at Root of squares, it shows the effect of each measurement and the root of the sum of their squares instead.
+
 ### Your data in Graphs and Python
 
 {{TOOLS}} › Statistics › Plot in Graphs draws the two columns in [Graphs](graphs.md#your-data-on-the-graph), where you can compare them with any function: a half-life example is worked there.
@@ -168,6 +182,8 @@ The answers check by hand: student 1's mean is $\frac{64+71+68}{3}=\frac{203}{3}
 | Histogram (1-Var) | one column |
 | Scatter plot (2-Var) | two columns |
 | Column chart | one column |
+| Best-fit line ± | two columns, with error bars ([above](#the-best-fit-line-and-its-gradient)) |
+| Plot in Graphs | two columns, drawn in [Graphs](graphs.md#your-data-on-the-graph) |
 
 If nothing is selected, the cells in **Data ranges** are used. {{TOOLS}} {{6}} {{6}} lists **X cells**, **Y cells** and **Frequency**; choose one and a box opens with the current range selected. Type the new range, such as {{ALPHA x}} {{1}} {{SHIFT ,}} {{ALPHA x}} {{6}} for A1:A6, and press {{=}}. A Frequency of 1 means every value counts once.
 
@@ -191,7 +207,7 @@ The correlation is strong ($r = 0.956$); the line predicts a Test 2 mark of $0.6
 
 | Menu | Items |
 |---|---|
-| 1 Edit | Fill down, Fill right, Copy, Cut, Paste, Sort ascending, Sort descending, Clear, Clear all |
+| 1 Edit | Fill down, Fill right, Copy, Cut, Paste, Sort ascending, Sort descending, Clear, Clear all, Column heading |
 | 2 Select | Range (the same as {{SHIFT 0}}), Column, Row, All, Cancel selection |
 | 3 Insert / Delete | Insert row, Insert column, Delete row, Delete column (references in formulas move to follow) |
 | 4 Jump | Go to cell, Move to the Top Row, Bottom Row, First Column, Last Column |
@@ -199,8 +215,9 @@ The correlation is strong ($r = 0.956$); the line predicts a Test 2 mark of $0.6
 | 6 Statistics | above |
 | 7 Store / Recall | Store to List, Matrix or Vector; Recall List, Matrix or Vector into the sheet |
 | 8 Recalculate | recalculate every formula now |
-| 9 Setup | Auto Recalculation (On/Off), Cursor Moves (Down/Right) |
+| 9 Setup | Auto Recalculation (On/Off), Cursor Moves (Down/Right), Uncertainties (Add/Root of squares) |
 | 0 File | New, Open, Save as, Delete, Import CSV, Export CSV ([below](#files-and-csv)) |
+| Working | how the selected cell, range or result is worked out ([above](#show-the-working)) |
 
 **Copy and paste**: select a cell or range, choose Edit › Copy (or Cut), move to where it should go and press {{OK}} to paste. Formulas are pasted with their references moved, as with Fill. With a computer keyboard, Ctrl+C (or ⌘C) copies, Ctrl+X cuts and Ctrl+V pastes. A single copied cell fills the whole selection. Cells can also be copied to and from other programs, such as Excel or Google Sheets: they get the values, not the formulas.
 
