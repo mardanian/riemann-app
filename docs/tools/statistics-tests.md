@@ -90,7 +90,7 @@ The two lists belong together, person by person, so test the **differences**. Th
 
 <div class="shot-row" markdown>
 <figure class="shot" markdown>
-![Calculator: List 1 − List 2 → List 3 gives {4, 2, 5, −1, 3, 6, 0, 4}](../assets/shots/stats-paired-calc.webp){ width="720" height="443" loading=lazy }
+![Calculator: List 1 − List 2 → List 3 gives {4, 2, 5, −1, 3, 6, 0, 4}](../assets/shots/stats-paired-calc.webp){ width="720" height="581" loading=lazy }
 <figcaption markdown="span">The differences, in one line.</figcaption>
 </figure>
 <figure class="shot" markdown>

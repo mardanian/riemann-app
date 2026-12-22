@@ -21,7 +21,7 @@ Every tool opens from the [Home screen](../getting-started/index.md#the-home-scr
 | A | [3D Graphs](3d-graphs.md) | Rotatable surfaces z = f(x, y) | Full guide |
 | B | [Python](python.md) | Write and run Python (MicroPython) programs | Full guide |
 | C | [Programmer](programmer.md) | Binary, octal, decimal, hex and logic | Full guide |
-| D | [Probability](probability.md) | Simulated coins, dice, spinners and cards | Full guide |
+| D | [Probability](probability.md) | Simulated coins, dice, spinners, cards and marbles | Full guide |
 | E | [Finance](finance.md) | Interest, loans, cash flow, depreciation, bonds | Full guide |
 | F | [Geometry](geometry.md) | Constructions, measurements and animations | Full guide |
 | G | [Reference](reference.md) | Periodic table and physical constants | Full guide |

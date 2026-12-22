@@ -96,7 +96,7 @@ An editor, a shell and files, with turtle graphics, plots and pixel drawing, bas
 </div>
 <div class="rm-feature" markdown>
 ### Geometry and probability
-Dynamic constructions you can drag, measurements and transformations; simulated coins, dice, spinners and cards against theory. [Geometry](tools/geometry.md) · [Probability](tools/probability.md)
+Dynamic constructions you can drag, measurements and transformations; simulated coins, dice, spinners, cards and marbles against theory. [Geometry](tools/geometry.md) · [Probability](tools/probability.md)
 </div>
 <div class="rm-feature" markdown>
 ### Finance, programming and reference
