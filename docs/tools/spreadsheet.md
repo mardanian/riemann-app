@@ -58,6 +58,38 @@ Cells keep exact values, as the [Calculator](calculator.md) does. If you type a 
 
 Data stays in decimals: the mean of the marks 64, 71 and 68 is 67.66666667, and anything worked out from a number typed with a decimal point is a decimal. ++k-sd++ (Ctrl+D on a computer keyboard) switches the selected cell, or every selected cell, between the two: that mean becomes 203/3. An exact form too long for a cell stays a decimal.
 
+## Measurements
+
+### Uncertainties
+
+Type a reading with its uncertainty: 15.6±0.2, or 47±5%. On a computer or phone keyboard +- also gives ±; on the calculator keys press ++k-add++ then ++k-sub++. Every formula carries it through: with 15.6±0.2 in A1, =(A1/10)^2 shows 2.43 ± 0.06. To give a formula's result an uncertainty of your own, end it with one: =mean(A1:A5)±0.2.
+
+A calculated uncertainty is shown to one significant figure (two if it starts with a 1), and the value to the same decimal place. The cell keeps all the digits, and on a tablet or computer the info display shows them, with the percentage uncertainty.
+
+There are two ways to combine uncertainties, under ++k-tools++ › Setup › Uncertainties:
+
+| Setting | How it works |
+|---|---|
+| Add (school) | As in practical exams: + and − add the absolute uncertainties, × and ÷ add the percentage uncertainties, and a power multiplies the percentage by the power. |
+| Root of squares | As at university: independent uncertainties add as the root of the sum of their squares. A measurement used twice counts as one measurement, so =A1-A1 is exactly 0. |
+
+Sum, Mean, Min, Max and Median carry uncertainties. Other functions of a whole range, such as StdDev, give none.
+
+### Column headings
+
+Tap a column's letter (or ++k-tools++ › Edit › Column heading…) to say what the column holds:
+
+- **Heading / unit**: as in a results table, such as T / s. T^2 / s^2 becomes T² / s².
+- **Uncertainty of each reading**: 0.2 or 5%. It applies to every number typed in the column, unless a cell has its own ±.
+- **Formula for the whole column**: such as =(B/10)^2. Each row that has the data is filled in, and new readings are filled as you type them.
+
+<figure class="shot tablet" markdown>
+![A pendulum experiment in the Spreadsheet: columns L / m with ± 0.005, 10T / s with ± 0.2 and T² / s² filled by the formula (B/10)²; C4 shows 3.20 ± 0.07](../assets/shots/sheet-lab.webp){ width="1400" height="875" loading=lazy }
+<figcaption markdown="span">Lengths of a pendulum, the time for 10 swings, and T² worked out by the column's formula.</figcaption>
+</figure>
+
+In a column formula a letter means that column, in the same row. A heading in brackets does too: =([10T]/10)^2. In any cell, =mean([L]) or =mean(A:A) uses the whole column. A cell you type in yourself replaces the formula's value there; clear it to bring the formula back.
+
 ## Example: a grade book
 
 Six students sat three tests (marks out of 100). Find each student's mean mark, then the class average and spread.
