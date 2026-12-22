@@ -103,6 +103,12 @@ For a pendulum of length L, T² = 4π²L/g, so a graph of T² against L is a str
 
 *gradient* and *intercept* work in any formula, and carry their uncertainties. {{TOOLS}} › Statistics › Best-fit line ± can also put them in the selected cell.
 
+### Your data in Graphs and Python
+
+{{TOOLS}} › Statistics › Plot in Graphs draws the two columns in [Graphs](graphs.md#your-data-on-the-graph), where you can compare them with any function: a half-life example is worked there.
+
+A Python program can read and write the cells: see [Python](python.md#the-spreadsheet).
+
 ## Example: a grade book
 
 Six students sat three tests (marks out of 100). Find each student's mean mark, then the class average and spread.

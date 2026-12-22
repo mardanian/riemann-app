@@ -226,6 +226,39 @@ show_screen()
 
 @shot py-mandel | The Mandelbrot set in black on the pixel screen, with a blue halo of points that escape slowly, and the label Mandelbrot in red | The Mandelbrot set: the points c for which $z \mapsto z^2 + c$ stays bounded.
 
+## The Spreadsheet
+
+`import sheet` lets a program use the cells of the open [Spreadsheet](spreadsheet.md).
+
+| Call | What it does |
+|---|---|
+| `sheet.read("B2")` | the cell's number or text; `None` if it is empty |
+| `sheet.read("B2:B6")` | a list; for several rows and columns, a list of rows |
+| `sheet.read("B")` | the whole column, down to its last value; a heading works too: `sheet.read("T")` |
+| `sheet.write("B2", 9.81)` | puts a number, text, or a formula such as `"=A1*2"` in the cell; `None` empties it |
+| `sheet.write("C1", [1, 2, 3])` | fills downwards from C1; a list of lists fills rows |
+| `sheet.write("C", [1, 2, 3])` | replaces the whole column |
+| `sheet.uncertainty("B")` | the ± of each value, 0 where there is none |
+
+Formulas are worked out as the program goes, so it can write a value and read the result. The Spreadsheet itself changes when the program ends, and one {{UNDO}} there takes it all back. A cell with an error, such as a division by zero, raises a `ValueError` when it is read.
+
+### Example: a cooling cup of tea
+
+Newton's law of cooling for tea at 85 °C in a room at 20 °C, one row for each minute:
+
+```python
+import sheet
+from math import exp
+
+t = list(range(11))
+T = [20 + 65 * exp(-0.08 * x) for x in t]
+sheet.write("A", t)
+sheet.write("B", T)
+print("After 10 minutes:", round(T[10], 1))
+```
+
+It prints 49.2. The table is now in columns A and B of the Spreadsheet, ready for a chart or for [Graphs](graphs.md#your-data-on-the-graph). The program replaces what was in those two columns; to keep it, start a new sheet first ({{TOOLS}} › File › New).
+
 ## Stopping a program
 
 While a program runs, the status line says **Running…** and **[Stop]** appears. Tap **[Stop]** to interrupt it: the program gets a `KeyboardInterrupt`, and the traceback shows the line it was on. A program that catches the interrupt (a bare `except:` does) is ended half a second later. If you go to Home or another tool while a program runs, Riemann asks first: **Keep running** stays, **Stop and leave** ends the program and goes. A program that runs for more than five minutes without waiting for input is stopped for you.
@@ -237,7 +270,7 @@ While a program runs, the status line says **Running…** and **[Stop]** appears
 
 ## What is included
 
-The interpreter supports the core Python 3 language: whole numbers of any size, floats, complex numbers, strings and f-strings, lists, tuples, dictionaries and sets, `if`/`while`/`for`, functions (with default and keyword arguments, `*args`, `lambda` and closures), classes and exceptions. The modules `math`, `cmath`, `random`, `collections`, `turtle`, `matplotlib.pyplot` and `lcdplot` are built in.
+The interpreter supports the core Python 3 language: whole numbers of any size, floats, complex numbers, strings and f-strings, lists, tuples, dictionaries and sets, `if`/`while`/`for`, functions (with default and keyword arguments, `*args`, `lambda` and closures), classes and exceptions. The modules `math`, `cmath`, `random`, `collections`, `turtle`, `matplotlib.pyplot`, `lcdplot` and `sheet` are built in.
 
 It is not a full desktop Python: there is no `open()` (programs cannot read or write files), no network, and only the modules above. Some details of error messages and of the standard library differ from desktop Python, as they do in any MicroPython.
 

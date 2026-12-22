@@ -82,6 +82,7 @@ Press ++k-ok++ on the Graph tab to start tracing. ++k-left++ ++k-right++ move al
 | Table with Graph | show the table under the graph; while you trace, it moves to the row nearest the cursor |
 | Show V-Win | show the window settings |
 | Derivative | show dy/dx while tracing, and a y′ column beside each y in the table (page 2 of the menu) |
+| Spreadsheet data | draw two columns of the Spreadsheet as points (below; page 2) |
 
 ### Zoom and View Window
 
@@ -178,12 +179,32 @@ Use letters in a function, like $y_1=Ax^2+B$ (type ++k-alpha+k-x++ for A and ++k
 <figcaption markdown="span">Sliders appear for each letter.</figcaption>
 </figure>
 
-On the Graph tab, **Modify** (++k-tools++ ++k-8++) does the same while you watch the graph: ++k-up++ ++k-down++ choose the letter, ++k-left++ ++k-right++ step it, and typing a number sets it exactly. ++k-ok++ copies the graph, with the letters' current values written in, to the next empty line: keep a fit you like and carry on changing the letters.
+On the Graph tab, **Modify** (++k-tools++ ++k-8++) does the same while you watch the graph: ++k-up++ ++k-down++ choose the letter, ++k-left++ ++k-right++ step it, and typing a number sets it exactly (after a small one, such as 0.025, the arrow keys take smaller steps). ++k-ok++ copies the graph, with the letters' current values written in, to the next empty line: keep a fit you like and carry on changing the letters.
 
 <figure class="anim" markdown>
 <video autoplay loop muted playsinline preload="metadata" width="720" height="474" poster="../../assets/video/graphs-modify-poster.webp" aria-label="Animation: Modify on the graph of y = Ax² + B. Stepping B moves the parabola up and down; stepping A makes it narrower or wider"><source src="../assets/video/graphs-modify.mp4" type="video/mp4"></video>
 <img class="rm-poster" src="../assets/video/graphs-modify-poster.webp" alt="Animation: Modify on the graph of y = Ax² + B. Stepping B moves the parabola up and down; stepping A makes it narrower or wider" width="720" height="474" loading="lazy">
 <figcaption markdown="span">Modify: stepping B moves the curve up and down, stepping A changes its width.</figcaption>
+</figure>
+
+## Your data on the graph
+
+Two columns of the [Spreadsheet](spreadsheet.md) can be drawn as points, with their error bars, under your functions. In the Spreadsheet, put the cursor in the y column and choose ++k-tools++ › Statistics › Plot in Graphs. Or, on the Graph tab, choose ++k-tools++ › Spreadsheet data › Show; the same menu chooses the x and y columns, and **Zoom to the points** fits the window to them. When you change the cells, the graph has the new values the next time you open it.
+
+Now type any function and compare it with the data. With letters in it, **Modify** fits it by hand.
+
+### Example: a half-life
+
+The count rate of a source, measured every 10 s, is 400, 310, 240, 190, 145, 115. Radioactive decay follows $N=Ae^{-Bt}$, with half-life $\ln 2/B$.
+
+1. In the Spreadsheet, type the times 0 to 50 in A and the count rates in B. With the cursor in B, choose ++k-tools++ › Statistics › Plot in Graphs.
+2. On the Functions tab, enter $y_1=Ae^{-Bx}$.
+3. On the Graph tab, choose ++k-tools++ › Modify. Set A to 400, the first reading, then press ++k-down++ and try values of B: type 0.02, then adjust it with ++k-right++. At about 0.025 the curve passes through the points.
+4. The half-life is ln 2 ÷ 0.025 = 27.7 s. Check it on the graph: the count rate falls from 400 to 200 in about 28 s.
+
+<figure class="shot tablet" markdown>
+![The six count rates as points falling from 400 to 115 over 50 s, with the curve y1 = Ae^(−Bx) through them; A = 400 and B = 0.025 at the bottom](../assets/shots/graphs-halflife.webp){ width="1400" height="875" loading=lazy }
+<figcaption markdown="span">A decay curve fitted by hand with Modify.</figcaption>
 </figure>
 
 ## Tips
