@@ -41,6 +41,19 @@ Select a value line and type the number; press {{OK}} to confirm, and the next l
 
 $P(X\le4)=0.2375$ to 4 significant figures.
 
+### A whole list of values
+
+To work out many values at once, put them in a list with [Statistics](statistics.md#enter-data). Then select the **x** line on Setup and press {{RIGHT}} until it shows the list. (Type a number to go back to a single value.)
+
+**Example:** IQ scores are scaled to a normal distribution with μ = 100 and σ = 15. What share of people score below 85, 100, 112, 120 and 131?
+
+@row
+@shot dist-list-setup | Setup: Normal, Cumulative X≤x, x is the list IQ, μ = 100, σ = 15 | x is a list, here with the name IQ.
+@shot dist-list-result | A table with a row for each score: z −1, 0, 0.8, 1.333, 2.067 and P(X≤x) 0.1587, 0.5, 0.7881, 0.9088, 0.9806 | A row for each value.
+@endrow
+
+{{TOOLS}} saves a column to the first empty list. The graph shows the row you selected. A list works for every distribution, with the types that ask for x.
+
 ## The graph
 
 {{TABR}} to the **Graph** tab draws the distribution with the probability shaded (bars for a discrete distribution, a curve for a continuous one).
@@ -79,6 +92,10 @@ Light bulbs last 1200 hours on average, with standard deviation 80. Between whic
 @shot dist-normal-central-setup | Setup: Normal, Inverse P(a≤X≤b)=p, p = 0.95, μ = 1200, σ = 80 | Setup.
 @shot dist-normal-central-graph | Normal curve with the middle 95% shaded between 1043.202881 and 1356.797119 | From 1043 to 1357 hours.
 @endrow
+
+**z-scores.** For the normal distribution, the Result tab also shows **z**, the number of standard deviations from the mean: $z=\frac{x-\mu}{\sigma}$. It is the number to look up in a printed table, and it lets you compare results on different scales. An IQ of 131 is $\frac{131-100}{15}=2.07$ standard deviations above the mean:
+
+@shot dist-z | Result: P = 0.9806172129, Normal μ = 100, σ = 15, X ≤ 131, z = 2.066666667 | P and z.
 
 More normal examples, step by step: [Normal distribution](../examples/normal-distribution.md).
 

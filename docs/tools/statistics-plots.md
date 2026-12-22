@@ -5,7 +5,7 @@ description: "How to draw histograms, box plots with outliers, pie charts, bar g
 
 # Statistics plots
 
-[Statistics](statistics.md) draws eight plots of one list of data, compares up to three lists, and draws scatter plots with a fitted curve. You can read values off every plot. Screenshots on this page use the **Modern Light** finish.
+[Statistics](statistics.md) draws eight plots of one list of data, compares up to three lists, draws histograms with classes of any width, and draws scatter plots with fitted curves. You can read values off every plot. Screenshots on this page use the **Modern Light** finish.
 
 ## Draw a plot
 
@@ -30,6 +30,7 @@ description: "How to draw histograms, box plots with outliers, pie charts, bar g
 | shares of a whole | Pie Chart |
 | whether the data could be normal | Normal Probability Plot |
 | the normal curve with the data's mean and spread | Normal Density |
+| how something changes over time | [x-y Line](#x-y-line-changes-over-time) |
 | how two quantities are related | a scatter plot: see [Regression](statistics-regression.md) |
 
 ## Histogram and broken line
@@ -77,7 +78,53 @@ How much does the shape depend on the classes? On the **Plot** tab, ++k-add++ ma
 <figcaption markdown="span">Width 5: more detail, but also more chance bumps.</figcaption>
 </figure>
 
-All classes have the same width. For classes of different widths, where the height of a bar is the frequency density, work out the densities and draw them by hand or with [Python](python.md).
+### Classes of different widths
+
+A table often groups its data into classes that are not equally wide. A call centre noted how long 59 callers waited, in minutes:
+
+| Wait | 0–5 | 5–10 | 10–20 | 20–30 | 30–60 |
+|---|---|---|---|---|---|
+| **Callers** | 8 | 14 | 22 | 9 | 6 |
+
+If the bars were as high as the frequencies, the wide classes would look too important. So the height is the **frequency density**, and the *area* of each bar is its frequency:
+
+$$\text{frequency density} = \frac{\text{frequency}}{\text{class width}}$$
+
+1. Type the class **edges** in List 1: 0, 5, 10, 20, 30, 60. Type the **frequencies** in List 2. There is one fewer, because each belongs between two edges.
+2. On **Setup**, choose Draw Plot, 1-Variable and Histogram.
+3. Change **Classes** to **Table**. **Edges** is List 1 and **Frequencies** is List 2.
+4. Press ++k-exe++.
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![List 1 holds the edges 0, 5, 10, 20, 30, 60; List 2 holds the frequencies 8, 14, 22, 9, 6](../assets/shots/stats-density-data.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">Six edges, five frequencies.</figcaption>
+</figure>
+<figure class="shot" markdown>
+![Setup: Draw Plot, 1-Variable, Histogram, Classes Table, Edges List 1, Frequencies List 2; the bottom line reads 5 classes, 59 values](../assets/shots/stats-density-setup.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">**Classes** set to Table.</figcaption>
+</figure>
+</div>
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![Histogram with heights 1.6, 2.8, 2.2, 0.9 and 0.2; the bar from 10 to 20 is picked: 22, density 2.2](../assets/shots/stats-density-plot.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-left">◀</kbd></span> <span class="keys"><kbd class="key-k-right">▶</kbd></span> give the frequency and the density of each bar.</figcaption>
+</figure>
+<figure class="shot" markdown>
+![Grouped data: estimates. Mean about 16.1, σx about 11.84, n = 59, Q1 about 7.41, median about 13.4, Q3 about 20.3, modal class 5 to 10, median class 10 to 20](../assets/shots/stats-density-result.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">The **Result** tab: estimates.</figcaption>
+</figure>
+</div>
+
+Most callers waited from 10 to 20 minutes, but the **modal class** is 5–10: that is where the waits are most tightly packed.
+
+The single waiting times are not known, so the results are estimates, marked ≈:
+
+- the mean and standard deviation take every value to be in the middle of its class: $\bar{x} \approx \frac{8\times2.5+14\times7.5+22\times15+9\times25+6\times45}{59} = 16.1$;
+- the median and quartiles take the values to be spread evenly over their class (**linear interpolation**): the median is value 29.5, which is 7.5 of the 22 callers into the class 10–20, so $10+\frac{7.5}{22}\times10=13.4$.
+
+If all classes in a table are equally wide, the heights are the plain frequencies. For **single values** in classes of your own, choose **Unequal** instead of Table: **List** is then the data and **Edges** the list of class edges. The bottom line says how many values lie outside the edges.
 
 ## Box plot and outliers
 
@@ -145,7 +192,27 @@ Histograms are drawn one above the other too, with the same classes and the same
 <figcaption markdown="span">The same data as histograms.</figcaption>
 </figure>
 
+A **Bar Graph** puts the lists' bars side by side. Here two classes counted the brothers and sisters each student has:
+
+<figure class="shot" markdown>
+![Bars side by side for 0, 1, 2 and 3: Class A 5, 9, 7, 3 and Class B 3, 6, 10, 6; the bar for 1 in Class A is picked: 9 of 24 = 37.5%](../assets/shots/stats-bars-two.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">Class A has more with one, Class B more with two.</figcaption>
+</figure>
+
 **Broken Line** and **Normal Density** draw the lists in one plot, each in its own colour. The other graphs show one list. **Freq** applies to every list in the plot.
+
+## x-y Line: changes over time
+
+For values measured one after another, such as every month, join the points in order instead of fitting a curve. Put the times in List 1 and the values in List 2, and set **Type** to **x-y Line** (press ++k-left++ on 1-Variable). These are the average temperatures of a town from January to December, in °C:
+
+4.1, 4.4, 6.8, 9.2, 12.9, 15.8, 17.9, 17.2, 14.6, 11.0, 7.1, 4.8
+
+<figure class="shot" markdown>
+![Twelve points joined by lines, rising from 4.1 in month 1 to 17.9 in month 7 and falling to 4.8 in month 12](../assets/shots/stats-xyline.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">The year at a glance.</figcaption>
+</figure>
+
+**XList 2** and **YList 2** draw a second line, such as another town.
 
 ## Read values off a plot
 

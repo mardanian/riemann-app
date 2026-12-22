@@ -12,7 +12,7 @@ Regression finds the curve of a chosen kind that fits a set of points best. [Sta
 For two-variable data, set **Type** to a regression model, **XList** to List 1 and **YList** to List 2. Press {{=}} to run it. The example is the arm spans and heights from [Statistics](statistics.md).
 
 @row
-@shot stats-setup-reg | Setup: Do Draw Plot, Type Linear Reg (ax+b), XList List 1, YList List 2, XList 2 None | Setup for a linear regression plot.
+@shot stats-setup-reg | Setup: Do Draw Plot, Type Linear Reg (ax+b), Also fit None, XList List 1, YList List 2, XList 2 None | Setup for a linear regression plot.
 @shot stats-scatter | Scatter plot of height against arm span with the line y = 0.908x + 16.48 and r = 0.992 | Draw Plot: the data and the fitted line.
 @endrow
 
@@ -67,6 +67,19 @@ Think first about what the quantities are, then look at the plot.
 **r** (from −1 to 1) says how close the points are to the fitted line and in which direction it slopes. **r²** is the share of the variation in y that the model explains, from 0 to 1. **MSe** is the mean square error: smaller is better, but compare it only between fits to the same data. Logarithm, Exponential and Power are fitted as straight lines after taking logarithms, so for Exponential and Power r, r² and MSe describe ln y, not y.
 
 @video stats-regressions | Animation: on Setup, the regression Type changes from Linear to Quadratic to Exponential, and each time Draw Plot shows the data with the new fitted curve and its r or r² value | Comparing models: change Type, press =, and look at the fit.
+
+### Several models in one plot
+
+To see which model follows the points better, draw them together. With **Do** on Draw Plot, set **Also fit** to a second model. A line **and** appears for a third. (With a second group of pairs, each group has one curve.)
+
+@row
+@shot stats-fits-setup | Setup: Do Draw Plot, Type Linear Reg (ax+b), Also fit Quadratic Reg, and None, XList List 1, YList List 2 | Two models for the same points.
+@shot stats-fits-plot | Eight points with a straight line and a parabola; the parabola passes through all of them. R²: 0.941, 0.9996 | The curve fits; the line does not.
+@endrow
+
+The bottom line gives **R²** for each model, in the order they are listed. Here it is measured on y itself for every model, so the values can be compared; for Exponential and Power it can therefore differ from r² on the Result tab, which describes ln y. {{UP}} {{DOWN}} move from a point to each curve at the same x.
+
+A more complicated model always fits at least as well as a simpler one of the same kind (a cubic contains every quadratic). Choose it only if R² is clearly better: see [below](#a-perfect-fit-can-be-a-bad-model).
 
 ## Examples
 

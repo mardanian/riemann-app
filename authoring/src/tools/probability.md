@@ -23,7 +23,7 @@ Select a line with {{UP}} {{DOWN}}. {{OK}} opens its choices or a box to type a 
 | Coin | number of coins (1–3; with more than one, the count of heads is recorded), bias |
 | Die | number of sides (4, 6, 8, 10, 12 or 20), number of dice (1–3; with more than one, the total is recorded), bias |
 | Spinner | number of sectors (2–10), bias |
-| Card Draw | with or without replacement |
+| Card Draw | a deck of 52 or 32 cards, with or without replacement, and up to 8 packs shuffled together |
 | Marbles | how many of each colour are in the bag, how many to draw at a time, whether to put each one back, which colour to count |
 | Random Numbers | range start and end (0 to 99), and a random seed (0 for none) to repeat the same sequence |
 
@@ -138,6 +138,13 @@ With **replacement**, each card goes back before the next draw, so every draw is
 @row
 @shot prob-cards-run | Run tab: trial 1 of 52, 8 of Spades, 51 cards left | Without replacement: 51 cards left.
 @shot prob-cards | 52 draws without replacement: exactly 4 of every rank and 13 of every suit | The whole deck: no luck involved.
+@endrow
+
+**Deck** changes to 32 cards, from 7 to ace, as in many European games. Without replacement, **Packs** shuffles up to 8 packs together, as casinos do for blackjack: the more packs, the less each card changes the chances of the next.
+
+@row
+@shot prob-deck-setup | Setup: Card Draw, Deck 32 cards (7 to ace), Replacement Off, Packs 2, Trials 64 | Two packs of 32.
+@shot prob-deck-results | 64 draws: exactly 8 of each rank from 7 to ace | All 64 cards drawn: 8 of each rank.
 @endrow
 
 The bottom line of Results counts the suits and the colours too. For the chances of a hand, use the [hypergeometric distribution](distributions.md#hypergeometric-a-hand-of-cards).

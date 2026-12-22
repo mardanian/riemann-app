@@ -13,7 +13,7 @@ For two-variable data, set **Type** to a regression model, **XList** to List 1 a
 
 <div class="shot-row" markdown>
 <figure class="shot" markdown>
-![Setup: Do Draw Plot, Type Linear Reg (ax+b), XList List 1, YList List 2, XList 2 None](../assets/shots/stats-setup-reg.webp){ width="720" height="581" loading=lazy }
+![Setup: Do Draw Plot, Type Linear Reg (ax+b), Also fit None, XList List 1, YList List 2, XList 2 None](../assets/shots/stats-setup-reg.webp){ width="720" height="581" loading=lazy }
 <figcaption markdown="span">Setup for a linear regression plot.</figcaption>
 </figure>
 <figure class="shot" markdown>
@@ -89,6 +89,25 @@ Think first about what the quantities are, then look at the plot.
 <img class="rm-poster" src="../assets/video/stats-regressions-poster.webp" alt="Animation: on Setup, the regression Type changes from Linear to Quadratic to Exponential, and each time Draw Plot shows the data with the new fitted curve and its r or r² value" width="720" height="474" loading="lazy">
 <figcaption markdown="span">Comparing models: change Type, press =, and look at the fit.</figcaption>
 </figure>
+
+### Several models in one plot
+
+To see which model follows the points better, draw them together. With **Do** on Draw Plot, set **Also fit** to a second model. A line **and** appears for a third. (With a second group of pairs, each group has one curve.)
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![Setup: Do Draw Plot, Type Linear Reg (ax+b), Also fit Quadratic Reg, and None, XList List 1, YList List 2](../assets/shots/stats-fits-setup.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">Two models for the same points.</figcaption>
+</figure>
+<figure class="shot" markdown>
+![Eight points with a straight line and a parabola; the parabola passes through all of them. R²: 0.941, 0.9996](../assets/shots/stats-fits-plot.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">The curve fits; the line does not.</figcaption>
+</figure>
+</div>
+
+The bottom line gives **R²** for each model, in the order they are listed. Here it is measured on y itself for every model, so the values can be compared; for Exponential and Power it can therefore differ from r² on the Result tab, which describes ln y. ++k-up++ ++k-down++ move from a point to each curve at the same x.
+
+A more complicated model always fits at least as well as a simpler one of the same kind (a cubic contains every quadratic). Choose it only if R² is clearly better: see [below](#a-perfect-fit-can-be-a-bad-model).
 
 ## Examples
 

@@ -53,6 +53,25 @@ Select a value line and type the number; press ++k-ok++ to confirm, and the next
 
 $P(X\le4)=0.2375$ to 4 significant figures.
 
+### A whole list of values
+
+To work out many values at once, put them in a list with [Statistics](statistics.md#enter-data). Then select the **x** line on Setup and press ++k-right++ until it shows the list. (Type a number to go back to a single value.)
+
+**Example:** IQ scores are scaled to a normal distribution with μ = 100 and σ = 15. What share of people score below 85, 100, 112, 120 and 131?
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![Setup: Normal, Cumulative X≤x, x is the list IQ, μ = 100, σ = 15](../assets/shots/dist-list-setup.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">x is a list, here with the name IQ.</figcaption>
+</figure>
+<figure class="shot" markdown>
+![A table with a row for each score: z −1, 0, 0.8, 1.333, 2.067 and P(X≤x) 0.1587, 0.5, 0.7881, 0.9088, 0.9806](../assets/shots/dist-list-result.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">A row for each value.</figcaption>
+</figure>
+</div>
+
+++k-tools++ saves a column to the first empty list. The graph shows the row you selected. A list works for every distribution, with the types that ask for x.
+
 ## The graph
 
 ++k-tabr++ to the **Graph** tab draws the distribution with the probability shaded (bars for a discrete distribution, a curve for a continuous one).
@@ -110,6 +129,13 @@ Light bulbs last 1200 hours on average, with standard deviation 80. Between whic
 <figcaption markdown="span">From 1043 to 1357 hours.</figcaption>
 </figure>
 </div>
+
+**z-scores.** For the normal distribution, the Result tab also shows **z**, the number of standard deviations from the mean: $z=\frac{x-\mu}{\sigma}$. It is the number to look up in a printed table, and it lets you compare results on different scales. An IQ of 131 is $\frac{131-100}{15}=2.07$ standard deviations above the mean:
+
+<figure class="shot" markdown>
+![Result: P = 0.9806172129, Normal μ = 100, σ = 15, X ≤ 131, z = 2.066666667](../assets/shots/dist-z.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">P and z.</figcaption>
+</figure>
 
 More normal examples, step by step: [Normal distribution](../examples/normal-distribution.md).
 

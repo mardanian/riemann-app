@@ -29,7 +29,7 @@ Select a line with ++k-up++ ++k-down++. ++k-ok++ opens its choices or a box to t
 | Coin | number of coins (1–3; with more than one, the count of heads is recorded), bias |
 | Die | number of sides (4, 6, 8, 10, 12 or 20), number of dice (1–3; with more than one, the total is recorded), bias |
 | Spinner | number of sectors (2–10), bias |
-| Card Draw | with or without replacement |
+| Card Draw | a deck of 52 or 32 cards, with or without replacement, and up to 8 packs shuffled together |
 | Marbles | how many of each colour are in the bag, how many to draw at a time, whether to put each one back, which colour to count |
 | Random Numbers | range start and end (0 to 99), and a random seed (0 for none) to repeat the same sequence |
 
@@ -204,6 +204,19 @@ With **replacement**, each card goes back before the next draw, so every draw is
 <figure class="shot" markdown>
 ![52 draws without replacement: exactly 4 of every rank and 13 of every suit](../assets/shots/prob-cards.webp){ width="720" height="581" loading=lazy }
 <figcaption markdown="span">The whole deck: no luck involved.</figcaption>
+</figure>
+</div>
+
+**Deck** changes to 32 cards, from 7 to ace, as in many European games. Without replacement, **Packs** shuffles up to 8 packs together, as casinos do for blackjack: the more packs, the less each card changes the chances of the next.
+
+<div class="shot-row" markdown>
+<figure class="shot" markdown>
+![Setup: Card Draw, Deck 32 cards (7 to ace), Replacement Off, Packs 2, Trials 64](../assets/shots/prob-deck-setup.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">Two packs of 32.</figcaption>
+</figure>
+<figure class="shot" markdown>
+![64 draws: exactly 8 of each rank from 7 to ace](../assets/shots/prob-deck-results.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">All 64 cards drawn: 8 of each rank.</figcaption>
 </figure>
 </div>
 
