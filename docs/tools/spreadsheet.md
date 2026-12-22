@@ -90,6 +90,31 @@ Tap a column's letter (or ++k-tools++ › Edit › Column heading…) to say wha
 
 In a column formula a letter means that column, in the same row. A heading in brackets does too: =([10T]/10)^2. In any cell, =mean([L]) or =mean(A:A) uses the whole column. A cell you type in yourself replaces the formula's value there; clear it to bring the formula back.
 
+### The best-fit line and its gradient
+
+Put the cursor in the column to plot and choose ++k-tools++ › Statistics › Best-fit line ± › Draw. The first column goes along the x-axis; to use other columns, choose x and y in the same menu.
+
+<figure class="shot tablet" markdown>
+![A chart of T² / s² against L / m: five points with error bars on a red best-fit line, between two dashed blue lines; below it, gradient = 4.0 ± 0.2 s² m⁻¹](../assets/shots/sheet-fit.webp){ width="1400" height="875" loading=lazy }
+<figcaption markdown="span">T² against L for the pendulum: the best line in red, the steepest and shallowest dashed.</figcaption>
+</figure>
+
+The chart shows each point with its error bars, the best-fit line, and the steepest and shallowest lines that still pass through every error bar. Half the difference between those two gradients is the uncertainty. ++k-tabr++ opens Results: the gradient and intercept with their uncertainties and units, r², and how far each point lies from the line (the residuals).
+
+If no straight line passes through every error bar, or the data has no uncertainties, the ± comes from the scatter of the points, and Results says so. With Setup › Uncertainties at Root of squares, the line is a weighted least-squares fit, and Results adds χ². The chart and Results follow the cells as you change them.
+
+### Example: g from a pendulum
+
+For a pendulum of length L, T² = 4π²L/g, so a graph of T² against L is a straight line with gradient 4π²/g.
+
+1. Type the lengths in A and the time for 10 swings in B.
+2. Give A the heading L / m with uncertainty 0.005, and B the heading 10T / s with uncertainty 0.2.
+3. Give C the heading T^2 / s^2 and the formula =(B/10)^2.
+4. With the cursor in C, draw the best-fit line: the gradient is 4.0 ± 0.2 s² m⁻¹.
+5. In D1, type =4*pi^2/gradient. It shows 9.8 ± 0.5, in m s⁻²: the accepted 9.81 is well inside.
+
+*gradient* and *intercept* work in any formula, and carry their uncertainties. ++k-tools++ › Statistics › Best-fit line ± can also put them in the selected cell.
+
 ## Example: a grade book
 
 Six students sat three tests (marks out of 100). Find each student's mean mark, then the class average and spread.
