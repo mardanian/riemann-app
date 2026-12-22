@@ -13,7 +13,7 @@ Every tool opens from the [Home screen](../getting-started/index.md#the-home-scr
 | 2 | [Graphs](graphs.md) | Functions, polar and parametric curves; trace, zoom, solve, table, sliders | Full guide |
 | 3 | [Statistics](statistics.md) | One- and two-variable statistics, regressions, plots, tests, intervals | Full guide |
 | 4 | [Distributions](distributions.md) | Normal, binomial, Poisson and more; probabilities and inverses | Full guide |
-| 5 | [Spreadsheet](spreadsheet.md) | Cells, formulas, statistics and charts | Full guide |
+| 5 | [Spreadsheet](spreadsheet.md) | Practicals with uncertainties and best-fit lines; formulas, statistics and charts | Full guide |
 | 6 | [Sequences](sequences.md) | Recursive and explicit sequences, tables, web graphs | Full guide |
 | 7 | [Equations](equations.md) | Simultaneous, polynomial and general equations | Full guide |
 | 8 | [Inequalities](inequalities.md) | Polynomial inequalities on a number line | Full guide |

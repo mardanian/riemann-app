@@ -79,8 +79,8 @@ Normal, binomial, Poisson, geometric, hypergeometric, t, χ² and F: probabiliti
 Simultaneous equations with up to four unknowns, polynomials up to degree 6, and a solver for any equation. [Equations guide](tools/equations.md)
 </div>
 <div class="rm-feature" markdown>
-### Spreadsheet and data
-A grid of cells with formulas, fill and sort, statistics and regressions from ranges, and charts. Lists, matrices and variables in one place. [Spreadsheet guide](tools/spreadsheet.md) · [Data](tools/data.md)
+### A spreadsheet for practicals
+Type readings with their uncertainties and units. Riemann carries the ± through every formula, draws the best-fit line with error bars, gives the uncertainty in its gradient, and shows the working. Fill, sort, statistics and charts too. [Spreadsheet guide](tools/spreadsheet.md) · [Data](tools/data.md)
 </div>
 <div class="rm-feature" markdown>
 ### Sequences, inequalities and conics

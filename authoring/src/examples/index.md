@@ -45,6 +45,9 @@ Each example states a problem, shows every key press, and checks the answer. The
 | [Two's complement](twos-complement.md) | GCSE / A level computer science | Programmer |
 | [The incircle of a triangle](incircle-construction.md) | GCSE / A level | Geometry |
 | [Linear programming](linear-programming.md) | A level Decision Maths / economics | Graphs (inequalities) |
+| [g from a pendulum](../tools/spreadsheet.md#example-g-from-a-pendulum) | A level physics | Spreadsheet |
+| [The spring constant](spring-constant.md) | GCSE / A level physics | Spreadsheet |
+| [A titration](titration.md) | A level chemistry | Spreadsheet |
 | [A grade book](../tools/spreadsheet.md#example-a-grade-book) | Teachers and students | Spreadsheet |
 
 Each example uses one finish throughout, and the examples use different finishes, so you can see them all. Your screen will match whichever finish you have chosen.
