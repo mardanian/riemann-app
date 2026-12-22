@@ -185,7 +185,7 @@ For example, with a rate in D1, type =A1×\$D\$1 into B1 and fill it down to B6:
 |---|---|
 | 1-Variable | one column of data; a second selected column is used as frequencies |
 | 2-Variable | two columns, x then y (a third column is frequencies) |
-| Regression | the same two columns, with any of the regression models of [Statistics](statistics.md) |
+| Regression | the same two columns, with any of the regression models of [Statistics](statistics-regression.md) |
 | Histogram (1-Var) | one column |
 | Scatter plot (2-Var) | two columns |
 | Column chart | one column |

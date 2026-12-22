@@ -60,8 +60,79 @@ On the **Result** tab, press {{OK}} (or start typing) to enter a new probability
 
 Press {{=}} on the Result to go back to Setup.
 
+## Which distribution?
+
+| Question | Distribution |
+|---|---|
+| a measurement that varies around an average | Normal |
+| how many successes in n independent tries? | Binomial |
+| how many events in a fixed time or area, at a steady average rate? | Poisson |
+| how many tries until the first success? | Geometric |
+| how many successes in a sample taken *without* putting items back? | Hypergeometric |
+| critical values and p-values for tests | Student t, Chi-squared, F |
+
+### Normal: the middle 95%
+
+Light bulbs last 1200 hours on average, with standard deviation 80. Between which times do the middle 95% fail? Choose **Normal**, Type **Inverse P(a≤X≤b)=p**, p = {{0.95}}, μ = {{1200}}, σ = {{80}}.
+
+@row
+@shot dist-normal-central-setup | Setup: Normal, Inverse P(a≤X≤b)=p, p = 0.95, μ = 1200, σ = 80 | Setup.
+@shot dist-normal-central-graph | Normal curve with the middle 95% shaded between 1043.202881 and 1356.797119 | From 1043 to 1357 hours.
+@endrow
+
+More normal examples, step by step: [Normal distribution](../examples/normal-distribution.md).
+
+### Poisson: a busy hour
+
+A help desk gets 4 calls an hour on average. How likely are 7 or more in one hour? Choose **Poisson**, Type **Cumulative X≥x**, x = {{7}}, λ = {{4}}.
+
+@row
+@shot dist-poisson-setup | Setup: Poisson, Cumulative X≥x, x = 7, λ = 4 | Setup.
+@shot dist-poisson-graph | Poisson distribution with λ = 4, the bars from 7 up highlighted; P = 0.1106739784 | About 1 hour in 9.
+@endrow
+
+For two hours, use λ = 8. See also [The Poisson distribution](../examples/poisson-distribution.md).
+
+### Geometric: waiting for a six
+
+What is the chance of a six within the first 4 rolls of a die? Choose **Geometric**, Type **Cumulative X≤x**, x = {{4}}, p = 1/6. x counts the rolls, including the successful one.
+
+@shot dist-geometric-graph | Geometric distribution with p = 1/6, bars 1 to 4 highlighted; P = 0.5177469136 | Just over a half.
+
+Check: $1 - \left(\frac56\right)^4 = 0.5177$. ✓ The first roll is always the most likely one, though the average wait is 6 rolls.
+
+### Hypergeometric: a hand of cards
+
+You are dealt 5 cards from 52. What is the chance of at least 2 hearts? Choose **Hypergeometric**, Type **Cumulative X≥x**, x = {{2}}, N = {{52}} (cards), M = {{13}} (hearts), n = {{5}} (dealt).
+
+@row
+@shot dist-hyper-setup | Setup: Hypergeometric, Cumulative X≥x, x = 2, N = 52, M = 13, n = 5 | Setup.
+@shot dist-hyper-graph | Hypergeometric distribution, bars from 2 up highlighted; P = 0.3670468187 | P = 0.367.
+@endrow
+
+The cards are not put back, so each one changes the chances for the next. That is why this is not binomial.
+
+### Student t, chi-squared and F: critical values
+
+These replace the tables at the back of a statistics book.
+
+- **t**, for a 95% confidence interval with 10 values (ν = 9): Inverse P(a≤X≤b)=p with p = {{0.95}} gives ±2.262.
+- **χ²**, the 5% critical value for ν = 5 is 11.07: Cumulative X≥x with x = {{11.07}} gives P = 0.0500.
+- **F**, the 5% critical value for n = 2, d = 9: Inverse P(X≥x)=p with p = {{0.05}} gives 4.256.
+
+@row
+@shot dist-t-graph | Student t with 9 degrees of freedom, the middle 95% shaded between −2.262157163 and 2.262157163 | t, ν = 9: ±2.262.
+@shot dist-chi-graph | Chi-squared with 5 degrees of freedom, shaded beyond 11.07; P = 0.05000961862 | χ², ν = 5: 5% is beyond 11.07.
+@endrow
+
+To run a whole test on data, use [Tests and intervals](statistics-tests.md): it gives the p-value directly.
+
 ## Distribution functions in the Calculator
 
 The same functions are in {{CATALOG}} › Distribution for use in calculations: NormPD, NormCD, InvNormCD, tPD, tCD, InvTCD, ChiPD, ChiCD, InvChiCD, FPD, FCD, InvFCD, BinomialPD, BinomialCD, InvBinomialCD, PoissonPD, PoissonCD, InvPoissonCD, GeoPD, GeoCD, InvGeoCD, HypergeoPD, HypergeoCD and InvHypergeoCD.
 
-See the worked example [Normal distribution](../examples/normal-distribution.md).
+## Worked examples
+
+- [Normal distribution](../examples/normal-distribution.md)
+- [The Poisson distribution](../examples/poisson-distribution.md)
+- [Binomial quality control](../examples/binomial-quality-control.md)

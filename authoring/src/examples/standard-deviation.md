@@ -29,7 +29,7 @@ Find the mean, the median and the standard deviation.
 2. Select **Type** with {{DOWN}} and set it to **1-Variable** with {{LEFT}} {{RIGHT}}. **List** is List 1 and **Freq** is 1.
 3. Press {{=}}.
 
-@shot ex-sd-result | One-variable (List 1): x̄ = 5.875, Σx = 47, Σx² = 305, σx = 1.899835519, sx = 2.031009601, n = 8, minX = 3, Q1 = 4.5, Med = 5.5 | The Result tab. {{DOWN}} scrolls to Q3 and maxX.
+@shot ex-sd-result | One-variable (List 1): x̄ = 5.875, Σx = 47, Σx² = 305, σx = 1.899835519, sx = 2.031009601, n = 8, minX = 3, Q1 = 4.5, Med = 5.5 | The Result tab. {{DOWN}} scrolls to Q3, maxX and the mode.
 
 - Mean: $\bar x = 5.875$ hours.
 - Median: 5.5 hours.

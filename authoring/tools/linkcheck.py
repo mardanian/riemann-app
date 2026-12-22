@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Check every internal link, image, video and anchor in ~/code/riemann-app/site."""
 import os, re, sys
+G = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlparse, unquote
-SITE = os.path.join(G, "..", "site"); BASE = "/riemann-app/"
+SITE = os.path.join(G, "..", "site"); BASE = "/"
 class P(HTMLParser):
     def __init__(s): super().__init__(); s.links = []; s.ids = set(); s.imgs = []
     def handle_starttag(s, t, a):

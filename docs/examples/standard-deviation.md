@@ -34,7 +34,7 @@ Find the mean, the median and the standard deviation.
 
 <figure class="shot" markdown>
 ![One-variable (List 1): x̄ = 5.875, Σx = 47, Σx² = 305, σx = 1.899835519, sx = 2.031009601, n = 8, minX = 3, Q1 = 4.5, Med = 5.5](../assets/shots/ex-sd-result.webp){ width="720" height="484" loading=lazy }
-<figcaption markdown="span">The Result tab. <span class="keys"><kbd class="key-k-down">▼</kbd></span> scrolls to Q3 and maxX.</figcaption>
+<figcaption markdown="span">The Result tab. <span class="keys"><kbd class="key-k-down">▼</kbd></span> scrolls to Q3, maxX and the mode.</figcaption>
 </figure>
 
 - Mean: $\bar x = 5.875$ hours.

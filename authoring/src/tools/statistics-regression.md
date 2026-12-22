@@ -1,0 +1,187 @@
+---
+title: "Regression calculator: linear, quadratic, exponential and more"
+description: Fit twelve regression models to data in Riemann (linear, quadratic, exponential, power, sinusoidal, logistic and more), with real examples and how to choose the right one.
+---
+
+# Regression
+
+Regression finds the curve of a chosen kind that fits a set of points best. [Statistics](statistics.md) has twelve models. Screenshots on this page use the **Modern Light** finish.
+
+## A line through the data
+
+For two-variable data, set **Type** to a regression model, **XList** to List 1 and **YList** to List 2. Press {{=}} to run it. The example is the arm spans and heights from [Statistics](statistics.md).
+
+@row
+@shot stats-setup-reg | Setup: Do Draw Plot, Type Linear Reg (ax+b), XList List 1, YList List 2 | Setup for a linear regression plot.
+@shot stats-scatter | Scatter plot of height against arm span with the line y = 0.908x + 16.48 and r = 0.992 | Draw Plot: the data and the fitted line.
+@endrow
+
+With **Do** set to Calculate Regression, {{=}} shows the coefficients, the correlation coefficient **r**, **r²** and the mean square error **MSe**.
+
+@shot stats-regression | Linear Reg (ax+b): a = 0.9079708323, b = 16.47623837, r = 0.9924138015, r² = 0.9848851533, MSe = 2.096555192 | Calculate Regression.
+
+So height ≈ 0.908 × arm span + 16.5, with a very strong positive correlation (r = 0.992). The coefficients a, b, r and the other results are kept in {{CATALOG}} › Statistics, so you can use them in the Calculator (see [Regression and prediction](../examples/linear-regression.md)). For Med-Med, the line's three summary points are kept there too, as x₁, y₁, x₂, y₂, x₃ and y₃. These results are kept when you close the app.
+
+## Which model?
+
+Think first about what the quantities are, then look at the plot.
+
+| Model | Equation | Typical use |
+|---|---|---|
+| Linear | y = ax + b, or y = a + bx | a steady rate of change |
+| Quadratic | y = ax² + bx + c | a thrown ball, stopping distances, areas |
+| Cubic, Quartic | up to x³ or x⁴ | volumes, power from wind; curves that turn more than once |
+| Logarithm | y = a + b·ln(x) | growth that slows down but never stops |
+| Exponential | y = a·e^(bx), or y = a·b^x | growth or decay by a constant percentage |
+| Power | y = a·x^b | laws of scale: areas, orbits, pendulums |
+| Med-Med | y = ax + b | a line, when some points are far out |
+| Sinusoidal | y = a·sin(bx + c) + d | anything that repeats: tides, seasons, sound |
+| Logistic | y = c / (1 + a·e^(−bx)) | growth towards a limit |
+
+**r** (from −1 to 1) says how close the points are to the fitted line and in which direction it slopes. **r²** is the share of the variation in y that the model explains, from 0 to 1. **MSe** is the mean square error: smaller is better, but compare it only between fits to the same data. Logarithm, Exponential and Power are fitted as straight lines after taking logarithms, so for Exponential and Power r, r² and MSe describe ln y, not y.
+
+@video stats-regressions | Animation: on Setup, the regression Type changes from Linear to Quadratic to Exponential, and each time Draw Plot shows the data with the new fitted curve and its r or r² value | Comparing models: change Type, press =, and look at the fit.
+
+## Examples
+
+Each example has x in List 1 and y in List 2.
+
+### Quadratic: stopping distances
+
+| Speed (mph) | 20 | 30 | 40 | 50 | 60 | 70 |
+|---|---|---|---|---|---|---|
+| **Distance (m)** | 12 | 23 | 36 | 53 | 73 | 96 |
+
+@row
+@shot stats-reg-quad | Quadratic Reg: a = 0.01571428571, b = 0.2628571429, c = 0.6, r² = 0.9999544209 | y = 0.0157x² + 0.263x + 0.6
+@shot stats-reg-quad-plot | The six points and the parabola through them | The curve gets steeper.
+@endrow
+
+The term in x is the thinking distance, which grows in step with speed; the term in x² is the braking distance. Doubling your speed much more than doubles the distance.
+
+### Cubic: power from the wind
+
+| Wind speed (m/s) | 4 | 6 | 8 | 10 | 12 |
+|---|---|---|---|---|---|
+| **Power (kW)** | 66 | 230 | 540 | 1060 | 1810 |
+
+@row
+@shot stats-reg-cubic | Cubic Reg: a = 0.875, b = 3.678571429, c = −22.85714286, d = 43.2, r² = 0.999986183 | The cubic's four coefficients.
+@shot stats-reg-cubic-plot | The five points and the cubic curve rising steeply | Power against wind speed.
+@endrow
+
+Physics says that the power in wind goes with the cube of its speed, so a cubic is a natural choice.
+
+### Logarithm: growth that slows down
+
+A plant's height at intervals after planting:
+
+| Weeks | 1 | 2 | 3 | 5 | 8 | 12 |
+|---|---|---|---|---|---|---|
+| **Height (cm)** | 12 | 19 | 23.5 | 28 | 33 | 37 |
+
+@row
+@shot stats-reg-log | Logarithm Reg: a = 12.09604603, b = 10.03367856, r = 0.9997411368 | y = 12.1 + 10.0 ln(x)
+@shot stats-reg-log-plot | The six points and a curve that rises quickly and then flattens | Fast at first, then slower.
+@endrow
+
+Each doubling of the time adds the same amount: 10.03 × ln 2 ≈ 7 cm.
+
+### Exponential: bacteria
+
+| Hours | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|---|
+| **Bacteria** | 120 | 180 | 265 | 400 | 610 | 900 | 1350 |
+
+@row
+@shot stats-reg-expb | Exponential Reg a·b^x: a = 119.6171666, b = 1.497895388, r² = 0.9999147131 | y = 119.6 × 1.498^x
+@shot stats-reg-expb-plot | The seven points and an exponential curve | Growth by a constant percentage.
+@endrow
+
+With the form a·b^x you can read the growth directly: b = 1.498 means almost 50% more every hour. The form a·e^(bx) is the same curve, written with a growth constant; see [Half-life from data](../examples/half-life.md).
+
+### Power: the planets
+
+The distance of six planets from the Sun (in astronomical units) and the length of their years:
+
+| Planet | Mercury | Venus | Earth | Mars | Jupiter | Saturn |
+|---|---|---|---|---|---|---|
+| **Distance** | 0.387 | 0.723 | 1 | 1.524 | 5.203 | 9.537 |
+| **Year** | 0.241 | 0.615 | 1 | 1.881 | 11.86 | 29.46 |
+
+@row
+@shot stats-reg-power | Power Reg: a = 1.000279601, b = 1.499713433, r = 0.9999999676 | y = x^1.5, to three figures.
+@shot stats-reg-power-plot | The six planets on the curve y = x^1.5 | Every planet is on the curve.
+@endrow
+
+So year = distance^1.5, or year² = distance³: you have found Kepler's third law.
+
+### Sinusoidal: the length of the day
+
+Hours of daylight in the middle of each month, at a place in northern Europe:
+
+| Month | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Hours** | 8.2 | 9.9 | 11.9 | 13.9 | 15.7 | 16.6 | 16.1 | 14.6 | 12.6 | 10.6 | 8.8 | 7.9 |
+
+@row
+@shot stats-reg-sin | Sinusoidal Reg: a = 4.31293762, b = 0.514157155, c = −1.607061247, d = 12.15437331 | The four constants.
+@shot stats-reg-sin-plot | The twelve points on a sine curve with its peak near month 6 | A year of daylight.
+@endrow
+
+d is the average, 12.2 hours, and a is how far it swings either way, 4.3 hours. The period is $\frac{2\pi}{b} = 12.2$ months, close to the 12 it has to be. b and c are in radians.
+
+### Logistic: a rumour
+
+The number of people in a school who have heard a rumour:
+
+| Day | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|---|
+| **People** | 5 | 14 | 38 | 96 | 202 | 330 | 424 | 469 | 488 |
+
+@row
+@shot stats-reg-logistic | Logistic Reg: a = 99.94501032, b = 1.055821521, c = 498.4011212, MSe = 0.1371514582 | c is the limit.
+@shot stats-reg-logistic-plot | The nine points on an S-shaped curve that levels off near 500 | Slow, fast, slow again.
+@endrow
+
+It looks exponential at first, but it has to stop: c = 498 is about the number of people in the school.
+
+### Med-Med: when one point is far out
+
+| x | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|---|---|---|---|---|---|---|---|---|---|
+| **y** | 2.1 | 3.9 | 6.2 | 7.8 | 10.1 | 12.2 | 13.8 | 16.1 | 30 |
+
+@row
+@shot stats-reg-medmed-lin-plot | Linear regression y = 2.797x − 2.628: the line is pulled up by the last point and misses the others | Linear: pulled off course by one point.
+@shot stats-reg-medmed-plot | Med-Med line y = 2.033x − 0.1333 passing through the first eight points | Med-Med: follows the other eight.
+@endrow
+
+Linear regression gives a far-out point a lot of influence. Med-Med splits the points into three groups and uses the median of each, so one bad reading hardly matters.
+
+## A perfect fit can be a bad model
+
+Five points and a Quartic, which has five coefficients:
+
+@row
+@shot stats-reg-quartic | Quartic Reg: a = −2.416666667, b = 28.66666667, c = −117.5833333, d = 197.3333333, e = −54, r² = 1, MSe = undefined | r² = 1.
+@shot stats-reg-quartic-plot | A curve that passes through all five points but swings up and then plunges after the last one | Through every point, and useless beyond them.
+@endrow
+
+r² = 1 only says that the curve goes through every point, which a Quartic can always do with five. **MSe** is *undefined* because no points are left over to measure the error with. Prefer the simplest model that fits well and makes sense, and be careful with predictions outside the range of the data.
+
+## Use the equation
+
+On the Result tab of a regression, {{TOOLS}} saves more of it: **Copy y= to Graphs** puts the fitted equation, with its coefficients, into the first empty y= of [Graphs](graphs.md), and **Residuals to a list** puts each point's y − f(x) into the first empty list.
+
+@shot stats-reg-menu | Save results menu: Copy y= to Graphs, Residuals to a list, Help | {{TOOLS}} on the Result tab.
+
+**Plot the residuals** against x to check a model: a good one leaves them scattered around 0 with no pattern. If they form a curve, try another model.
+
+## Worked examples
+
+- [Regression and prediction](../examples/linear-regression.md): a line, r, and predicting from it.
+- [Half-life from data](../examples/half-life.md): exponential decay.
+- [The spring constant](../examples/spring-constant.md): a physics experiment.
+
+To test whether a slope could be chance, use the [Linear Regression t test](statistics-tests.md#a-slope-linear-regression-t).

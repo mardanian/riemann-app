@@ -30,7 +30,7 @@ Select a line with {{UP}} {{DOWN}}. {{OK}} opens its choices or a box to type a 
 
 ## Run
 
-The Run tab shows the last outcome, with every coin or die of the trial drawn. {{=}} does one trial and {{OK}} does several: the hint line reads **[=] roll 1   [OK] roll N**, and N is set by **Trials per OK** in {{TOOLS}} › **Result graph…**. {{SHIFT =}} runs all the remaining trials at once, as does {{TOOLS}} › **Run all trials**. {{AC}} resets the counts, after asking.
+The Run tab shows the last outcome, with every coin or die of the trial drawn. {{=}} does one trial and {{OK}} does several: the hint line reads **[=] roll 1   [OK] roll 10** (or toss, spin, draw, pick), and the number for {{OK}} is set by **Trials per OK** in {{TOOLS}} › **Result graph…**. {{SHIFT =}} runs all the remaining trials at once, as does {{TOOLS}} › **Run all trials**. {{AC}} resets the counts, after asking.
 
 @shot prob-run | Run tab: two dice drawn side by side, with the trial number and the last total and faces | One roll of two dice: both dice, the total and the two faces.
 
@@ -48,6 +48,21 @@ The mean of 7.11 is close to the theoretical mean of 7. Run more trials (or rese
 
 @video prob-roll | Animation: a loaded die is rolled one trial at a time with =, the die face and the Last line changing each time; then SHIFT = runs the rest of the 360 trials and the Results tab shows a tall bar for 6 | Single rolls with {{=}}, then {{SHIFT =}} for the rest, then the Results.
 
+## How many trials are enough?
+
+Roll one fair die 30 times, 300 times and 9000 times. Every face has the same chance, but do the bars look like it?
+
+@row
+@shot prob-die-30 | 30 rolls: the counts run from 2 to 7, with 5 expected of each face | 30 rolls: from 2 to 7, where 5 are expected.
+@shot prob-die-300 | 300 rolls: the counts run from 42 to 56, with 50 expected | 300 rolls: from 42 to 56, where 50 are expected.
+@endrow
+
+@shot prob-die-9000 | 9000 rolls: all six bars are close to the expected 1500; mean 3.484555556 | 9000 rolls: every bar is close to 1500.
+
+With 30 rolls one face came up more than three times as often as another, and the die is fair. Small samples look uneven; it takes many trials for the pattern to show. Your own counts will differ, because every run is random.
+
+Notice that the counts themselves drift *further* from the expected number as the trials go up (3 away, then 8, then tens). It is the **proportions** that settle down.
+
 ## Biased objects
 
 **Bias** gives each face (or side, or sector) a weight from 0 to 999; the probability of a face is its weight divided by the total. **Initialize** sets every weight back to 1.
@@ -63,7 +78,46 @@ Give face 6 a weight of 3 and the others 1: then $P(6) = \frac38 = 0.375$ and ea
 
 @shot prob-loaded-results | Results for 360 rolls of the loaded die: about 45 each for faces 1 to 5 and about 135 for face 6, with white expected lines at 45 and 135; mean 4.108333333 | 360 rolls of the loaded die. The expected lines follow the weights.
 
-Could you tell from data that a die is loaded? Count the outcomes and run a χ² goodness-of-fit test against equal probabilities in [Statistics](statistics.md): with this many sixes the p-value is tiny.
+Could you tell from data that a die is loaded? Count the outcomes and run a χ² [goodness-of-fit test](statistics-tests.md#is-the-die-fair-goodness-of-fit) against equal probabilities in Statistics: with this many sixes the p-value is tiny.
+
+### Example: an unfair spinner
+
+A prize wheel has 5 sectors with weights 4, 3, 1, 1 and 1. The weights add up to 10, so $P(1) = \frac{4}{10}$ and $P(5) = \frac{1}{10}$.
+
+@row
+@shot prob-spinner-run | Run tab: a spinner with 5 sectors, trial 1 of 500, last 5 | One spin.
+@shot prob-spinner | 500 spins: about 205, 140, 45, 45 and 65, with expected lines at 200, 150, 50, 50 and 50 | 500 spins, and the expected 200, 150, 50, 50, 50.
+@endrow
+
+The weights set the chances; the wheel is still drawn with equal sectors.
+
+## Three coins
+
+Toss three coins 400 times. Are 0, 1, 2 and 3 heads equally likely?
+
+@row
+@shot prob-coins3-run | Run tab: three coins showing H, T and H; last: 2 heads | One trial: three coins.
+@shot prob-coins3 | 400 trials: about 50, 150, 150 and 50 for 0, 1, 2 and 3 heads; mean 1.4725 heads | 400 trials.
+@endrow
+
+No. There is one way to get three heads (HHH) but three ways to get two (HHT, HTH, THH), so the expected counts are 50, 150, 150 and 50. This is the binomial distribution with n = 3 and p = 0.5: compare it with [Distributions](distributions.md).
+
+## Cards: with and without replacement
+
+With **replacement**, each card goes back before the next draw, so every draw is the same. Without it, the deck runs down: draw all 52 and every rank has come up exactly 4 times.
+
+@row
+@shot prob-cards-run | Run tab: trial 1 of 52, 8 of Spades, 51 cards left | Without replacement: 51 cards left.
+@shot prob-cards | 52 draws without replacement: exactly 4 of every rank and 13 of every suit | The whole deck: no luck involved.
+@endrow
+
+The bottom line of Results counts the suits and the colours too. For the chances of a hand, use the [hypergeometric distribution](distributions.md#hypergeometric-a-hand-of-cards).
+
+## Random numbers
+
+**Random Numbers** picks whole numbers in a range, all equally likely: a 20-sided die (1 to 20), or a raffle (1 to 99). Set a **seed** to get the same numbers again, so that a whole class can work with the same data.
+
+@shot prob-random | 1000 random numbers from 1 to 20: the counts run from about 36 to 61, with 50 expected | 1000 rolls of a 20-sided die.
 
 ## The TOOLS menu
 
@@ -73,3 +127,8 @@ On the Run and Results tabs, {{TOOLS}} has **Run all trials**, **Reset counts** 
 @shot prob-tools | The Probability menu: Run all trials, Reset counts, Result graph… | {{TOOLS}} on Run or Results.
 @shot prob-graph-menu | Result graph: Maximum Scale Auto, Trials per OK 10 | Result graph settings.
 @endrow
+
+## Related pages
+
+- [A probability tree and conditional probability](../examples/probability-tree.md)
+- [The birthday problem in Python](../examples/birthday-problem.md): write your own simulation.
