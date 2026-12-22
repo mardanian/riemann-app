@@ -9,6 +9,17 @@ On a computer, or a tablet with a keyboard attached, you can use Riemann without
 
 **Ctrl** and **⌘** do the same thing here: use whichever your keyboard has.
 
+## See the shortcuts on the keys
+
+Hold **⌘** (on a Mac or iPad) or **Ctrl** for half a second. The app dims, and each key shows what presses it on your keyboard. Let go, and the labels disappear.
+
+<figure class="shot" markdown>
+![The Calculator, dimmed, with a yellow label on its keys: ⌘0 to ⌘9 on the tools, Tab and Page Up beside the d-pad, ⌘K on CATALOG, ⌘T on TOOLS, Esc on AC and Enter on =](../assets/shots/keyboard-hints.webp){ width="1400" height="875" loading=lazy }
+<figcaption markdown="span">Holding ⌘ on a Mac.</figcaption>
+</figure>
+
+Keys that type themselves, such as the digits, + and the brackets, have no label.
+
 ## Anywhere
 
 | Keys | What it does |
