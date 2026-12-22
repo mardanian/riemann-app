@@ -273,7 +273,7 @@ Binary, octal and hexadecimal are in their own tool, [Programmer](programmer.md)
 
 {{SHIFT 0}} (copy) starts a selection at the cursor. Move with {{LEFT}} {{RIGHT}} to cover the part you want and press {{OK}}: choose **Copy** or **Cut**. Then put the cursor where you want it, in this line or a later one, and press {{SHIFT .}} (paste). {{AC}} or {{BACK}} cancels the selection.
 
-To reuse a whole earlier calculation, it is quicker to use History › **Recall input**, or {{UP}} on an empty line.
+To reuse a whole earlier calculation, it is quicker to use History › **Recall input**, or {{UP}} to the line and then {{LEFT}} or {{RIGHT}}. Change it if you like and press {{=}}: it is added below as a new calculation, and the old one stays as it was. **Ans** in it is the latest answer.
 
 ## Error messages
 

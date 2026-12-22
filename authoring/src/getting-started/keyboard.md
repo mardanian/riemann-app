@@ -76,6 +76,7 @@ Type functions by name, in small letters. The name turns into the function when 
 |---|---|
 | F5 | runs the file |
 | Ctrl+C | stops a running program |
+| Ctrl+L | clears the Shell; what you are typing stays |
 | Tab, ⇧Tab | indents, or takes the indent back; every selected line at once |
 
 ## Help

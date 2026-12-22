@@ -367,7 +367,7 @@ Binary, octal and hexadecimal are in their own tool, [Programmer](programmer.md)
 
 ++k-shift+k-0++ (copy) starts a selection at the cursor. Move with ++k-left++ ++k-right++ to cover the part you want and press ++k-ok++: choose **Copy** or **Cut**. Then put the cursor where you want it, in this line or a later one, and press ++k-shift+k-dot++ (paste). ++k-ac++ or ++k-back++ cancels the selection.
 
-To reuse a whole earlier calculation, it is quicker to use History › **Recall input**, or ++k-up++ on an empty line.
+To reuse a whole earlier calculation, it is quicker to use History › **Recall input**, or ++k-up++ to the line and then ++k-left++ or ++k-right++. Change it if you like and press ++k-exe++: it is added below as a new calculation, and the old one stays as it was. **Ans** in it is the latest answer.
 
 ## Error messages
 

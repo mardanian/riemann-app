@@ -60,6 +60,8 @@ With 2000 points the estimate is usually within about 0.07 of π (its standard e
 
 The Shell tab runs single lines of Python, like a scratch pad: type after `>>>` and press Enter, and the value of an expression is printed. Variables and functions from the last program are still there, so you can inspect them after a run. `_` is the last value. ▲ ▼ on the symbol bar step through the lines you typed before. **[Clear]** empties the shell.
 
+Type `clear` to empty the Shell; variables stay. Python opens on the tab you left, with a line you had not finished still there.
+
 @shot py-shell | Shell: after the Monte Carlo run: [n*n for n in range(1, 11)] gives the first ten squares, sum(_) gives 385, math.factorial(20) gives 2432902008176640000, and 1/0 gives a red Traceback ending ZeroDivisionError: divide by zero | Lines typed in the shell. Whole numbers can be as large as you like.
 
 Errors are shown in red with a traceback: the file, the line number and the kind of error.
