@@ -27,7 +27,7 @@ Press {{=}} to draw it:
 ## Turn and zoom
 
 - {{LEFT}} {{RIGHT}} {{UP}} {{DOWN}} turn the graph by 15° at a time; or drag with a finger.
-- {{+}} zooms in and {{−}} zooms out; or pinch.
+- {{+}} zooms in and {{−}} zooms out; or pinch, or turn the mouse wheel.
 - {{TOOLS}} › **Reset view** goes back to the starting view.
 
 @video g3d-rotate | Animation: the saddle surface turning on the screen as the arrow keys rotate it, first around the vertical axis, then tilting, then around again | The arrow keys turn the view 15° at a time.

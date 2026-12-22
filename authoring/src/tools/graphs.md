@@ -34,7 +34,7 @@ On the Graph tab:
 - {{+}} zooms in and {{−}} zooms out.
 - {{PGDN}} shows the graph full screen; {{PGUP}} or {{BACK}} leaves full screen.
 - {{BACK}} returns to the Functions tab.
-- You can also drag to pan and pinch to zoom with your fingers.
+- You can also drag to pan and pinch to zoom with your fingers. On a computer, the mouse wheel zooms in and out around the pointer.
 
 ## Trace
 

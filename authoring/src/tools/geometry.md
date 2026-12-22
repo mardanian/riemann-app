@@ -9,7 +9,7 @@ Geometry is dynamic geometry on your phone: build a figure from points, lines an
 
 There are three tabs: **Canvas** (the drawing), **Objects** (a list of everything, with coordinates) and **Table** (measurements recorded during an animation).
 
-Geometry is the most touch-driven tool: you tap on the canvas to place and choose objects, drag to move points or pan, and pinch to zoom. The calculator keys choose tools and menus.
+Geometry is the most touch-driven tool: you tap on the canvas to place and choose objects, drag to move points or pan, and pinch to zoom (on a computer, turn the mouse wheel). The calculator keys choose tools and menus.
 
 ## The toolbar
 

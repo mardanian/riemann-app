@@ -36,7 +36,7 @@ Press ++k-exe++ to draw it:
 ## Turn and zoom
 
 - ++k-left++ ++k-right++ ++k-up++ ++k-down++ turn the graph by 15° at a time; or drag with a finger.
-- ++k-add++ zooms in and ++k-sub++ zooms out; or pinch.
+- ++k-add++ zooms in and ++k-sub++ zooms out; or pinch, or turn the mouse wheel.
 - ++k-tools++ › **Reset view** goes back to the starting view.
 
 <figure class="anim" markdown>

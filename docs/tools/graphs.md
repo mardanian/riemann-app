@@ -43,7 +43,7 @@ On the Graph tab:
 - ++k-add++ zooms in and ++k-sub++ zooms out.
 - ++k-pgdn++ shows the graph full screen; ++k-pgup++ or ++k-back++ leaves full screen.
 - ++k-back++ returns to the Functions tab.
-- You can also drag to pan and pinch to zoom with your fingers.
+- You can also drag to pan and pinch to zoom with your fingers. On a computer, the mouse wheel zooms in and out around the pointer.
 
 ## Trace
 
