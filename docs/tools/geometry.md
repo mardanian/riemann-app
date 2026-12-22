@@ -104,11 +104,11 @@ Construct the circle through the vertices of the triangle A(3, 2), B(11, 2), C(6
 
 <div class="shot-row" markdown>
 <figure class="shot" markdown>
-![The triangle ABC with the hint Perpendicular bisector: tap a segment, or two points](../assets/shots/geo-bisector-hint.webp){ width="720" height="473" loading=lazy }
+![The triangle ABC with the hint Perpendicular bisector: tap a segment, or two points](../assets/shots/geo-bisector-hint.webp){ width="720" height="581" loading=lazy }
 <figcaption markdown="span">Perpendicular bisector: tap a side.</figcaption>
 </figure>
 <figure class="shot" markdown>
-![The triangle with two perpendicular bisectors: the vertical line through D, the midpoint of AB, and a sloping line through F, the midpoint of AC](../assets/shots/geo-bisectors.webp){ width="720" height="473" loading=lazy }
+![The triangle with two perpendicular bisectors: the vertical line through D, the midpoint of AB, and a sloping line through F, the midpoint of AC](../assets/shots/geo-bisectors.webp){ width="720" height="581" loading=lazy }
 <figcaption markdown="span">Both bisectors.</figcaption>
 </figure>
 </div>
@@ -118,11 +118,11 @@ Construct the circle through the vertices of the triangle A(3, 2), B(11, 2), C(6
 
 <div class="shot-row" markdown>
 <figure class="shot" markdown>
-![Intersection H made: H is where the two bisectors cross](../assets/shots/geo-intersection.webp){ width="720" height="473" loading=lazy }
+![Intersection H made: H is where the two bisectors cross](../assets/shots/geo-intersection.webp){ width="720" height="581" loading=lazy }
 <figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> <span class="keys"><kbd class="key-k-4">4</kbd></span> <span class="keys"><kbd class="key-k-4">4</kbd></span>: the intersection.</figcaption>
 </figure>
 <figure class="shot" markdown>
-![The red circumcircle through A, B and C, centred at H; r = 4.12, C = 25.9, A = 53.4](../assets/shots/geo-circumcircle.webp){ width="720" height="473" loading=lazy }
+![The red circumcircle through A, B and C, centred at H; r = 4.12, C = 25.9, A = 53.4](../assets/shots/geo-circumcircle.webp){ width="720" height="581" loading=lazy }
 <figcaption markdown="span">The circumcircle.</figcaption>
 </figure>
 </div>
@@ -131,11 +131,11 @@ Construct the circle through the vertices of the triangle A(3, 2), B(11, 2), C(6
 
 <div class="shot-row" markdown>
 <figure class="shot" markdown>
-![H = (7, 3) measured](../assets/shots/geo-measure.webp){ width="720" height="473" loading=lazy }
+![H = (7, 3) measured](../assets/shots/geo-measure.webp){ width="720" height="581" loading=lazy }
 <figcaption markdown="span">The circumcentre is (7, 3).</figcaption>
 </figure>
 <figure class="shot" markdown>
-![Objects tab: A (3, 2), B (11, 2), C (6, 7), D (7, 2), E (7, 10), F (4.5, 4.5), G (9.5, 1.5)](../assets/shots/geo-objects.webp){ width="720" height="473" loading=lazy }
+![Objects tab: A (3, 2), B (11, 2), C (6, 7), D (7, 2), E (7, 10), F (4.5, 4.5), G (9.5, 1.5)](../assets/shots/geo-objects.webp){ width="720" height="581" loading=lazy }
 <figcaption markdown="span">The Objects tab lists every point.</figcaption>
 </figure>
 </div>
@@ -147,8 +147,8 @@ Construct the circle through the vertices of the triangle A(3, 2), B(11, 2), C(6
 Now choose the Move tool (+) and drag C. Everything built on it follows: the bisectors move, H moves, and the circle still passes through all three vertices. That is the point of dynamic geometry: one drag checks a construction for every triangle, not just one.
 
 <figure class="anim" markdown>
-<video autoplay loop muted playsinline preload="metadata" width="720" height="474" poster="../../assets/video/geo-drag-poster.webp" aria-label="Animation: with the Move tool, vertex C is dragged left, then right, then back; the perpendicular bisectors, the circumcentre H and the red circle all follow, and the circle always passes through A, B and C"><source src="../assets/video/geo-drag.mp4" type="video/mp4"></video>
-<img class="rm-poster" src="../assets/video/geo-drag-poster.webp" alt="Animation: with the Move tool, vertex C is dragged left, then right, then back; the perpendicular bisectors, the circumcentre H and the red circle all follow, and the circle always passes through A, B and C" width="720" height="474" loading="lazy">
+<video autoplay loop muted playsinline preload="metadata" width="720" height="580" poster="../../assets/video/geo-drag-poster.webp" aria-label="Animation: with the Move tool, vertex C is dragged left, then right, then back; the perpendicular bisectors, the circumcentre H and the red circle all follow, and the circle always passes through A, B and C"><source src="../assets/video/geo-drag.mp4" type="video/mp4"></video>
+<img class="rm-poster" src="../assets/video/geo-drag-poster.webp" alt="Animation: with the Move tool, vertex C is dragged left, then right, then back; the perpendicular bisectors, the circumcentre H and the red circle all follow, and the circle always passes through A, B and C" width="720" height="580" loading="lazy">
 <figcaption markdown="span">Dragging C: the construction holds for every position.</figcaption>
 </figure>
 

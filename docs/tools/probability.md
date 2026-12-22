@@ -69,8 +69,8 @@ Roll two fair dice 360 times. Theory says $P(\text{total} = 7) = \frac{6}{36} = 
 The mean of 6.96 is close to the theoretical mean of 7. Run more trials (or reset and run again) to see the bars settle closer to the lines: this is the law of large numbers.
 
 <figure class="anim" markdown>
-<video autoplay loop muted playsinline preload="metadata" width="720" height="474" poster="../../assets/video/prob-roll-poster.webp" aria-label="Animation: a loaded die is rolled one trial at a time with =, the die face and the Last line changing each time; then SHIFT = runs the rest of the 360 trials and the Results tab shows a tall bar for 6"><source src="../assets/video/prob-roll.mp4" type="video/mp4"></video>
-<img class="rm-poster" src="../assets/video/prob-roll-poster.webp" alt="Animation: a loaded die is rolled one trial at a time with =, the die face and the Last line changing each time; then SHIFT = runs the rest of the 360 trials and the Results tab shows a tall bar for 6" width="720" height="474" loading="lazy">
+<video autoplay loop muted playsinline preload="metadata" width="720" height="580" poster="../../assets/video/prob-roll-poster.webp" aria-label="Animation: a loaded die is rolled one trial at a time with =, the die face and the Last line changing each time; then SHIFT = runs the rest of the 360 trials and the Results tab shows a tall bar for 6"><source src="../assets/video/prob-roll.mp4" type="video/mp4"></video>
+<img class="rm-poster" src="../assets/video/prob-roll-poster.webp" alt="Animation: a loaded die is rolled one trial at a time with =, the die face and the Last line changing each time; then SHIFT = runs the rest of the 360 trials and the Results tab shows a tall bar for 6" width="720" height="580" loading="lazy">
 <figcaption markdown="span">Single rolls with <span class="keys"><kbd class="key-k-exe">=</kbd></span>, then <span class="keys"><kbd class="key-k-shift">SHIFT</kbd><kbd class="key-k-exe">=</kbd></span> for the rest, then the Results.</figcaption>
 </figure>
 
