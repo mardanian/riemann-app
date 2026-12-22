@@ -37,6 +37,21 @@ The Spreadsheet opens with your phone's (or tablet's) own keyboard: type numbers
 
 With a computer keyboard (on a Mac, or a tablet with a keyboard attached), type straight into the selected cell, as in other spreadsheets: what you type replaces the cell, Enter confirms it and moves down, Tab moves right, and the arrow keys confirm and move. While you type a formula, after =, (, a comma or an operator, the arrow keys point at a cell and put its reference in (a dashed outline shows it), and ⇧ with the arrows points at a range: type =SUM( in A7 and press ⇧↑ six times for =SUM(A1:A6. Any other key carries on typing. Enter closes any brackets left open. Enter or F2 on a cell edits what it holds; Esc drops what you typed, or cancels a range; Delete empties the cell or every cell of the range; ⇧ and the arrow keys select a range. With a mouse, drag across cells to select them, or hold ⇧ and click the last one, and drag the fill handle to fill. While a range is selected, the line under the sheet shows its sum, mean and count. **HIDE KEYPAD** above the sheet (or ⌘\\, Ctrl+\\ on other keyboards) hides the keypad and the info display so the sheet takes the whole window; **SHOW KEYPAD** brings them back. The choice is kept for next time. All the shortcuts are on [Computer keyboard](../getting-started/keyboard.md).
 
+### Exact answers
+
+Cells keep exact values, as the [Calculator](calculator.md) does. If you type a fraction, a root or π, the cell and everything worked out from it is shown exactly:
+
+| Type | The cell shows |
+|---|---|
+| =1/3+1/6 | 1/2 |
+| =sqrt(8) | 2√2 |
+| =pi*3^2 | 9π |
+| =(1+sqrt(5))/2 | (1+√5)/2 |
+
+@tablet sheet-exact | The Spreadsheet in a computer window: cells E1 to E4 hold 1/2, 2√2, (1+√5)/2 and 203/3; the info display shows E4 as a fraction and, beside S⇔D, as 67.66666667 | Exact answers in column E. The info display shows the selected cell's other form.
+
+Data stays in decimals: the mean of the marks 64, 71 and 68 is 67.66666667, and anything worked out from a number typed with a decimal point is a decimal. {{SD}} (Ctrl+D on a computer keyboard) switches the selected cell, or every selected cell, between the two: that mean becomes 203/3. An exact form too long for a cell stays a decimal.
+
 ## Example: a grade book
 
 Six students sat three tests (marks out of 100). Find each student's mean mark, then the class average and spread.
@@ -130,7 +145,7 @@ The correlation is strong ($r = 0.956$); the line predicts a Test 2 mark of $0.6
 | 9 Setup | Auto Recalculation (On/Off), Cursor Moves (Down/Right) |
 | 0 File | New, Open, Save as, Delete, Import CSV, Export CSV ([below](#files-and-csv)) |
 
-**Copy and paste**: select a cell or range, choose Edit › Copy (or Cut), move to where it should go and press {{OK}} to paste. Formulas are pasted with their references moved, as with Fill.
+**Copy and paste**: select a cell or range, choose Edit › Copy (or Cut), move to where it should go and press {{OK}} to paste. Formulas are pasted with their references moved, as with Fill. With a computer keyboard, Ctrl+C (or ⌘C) copies, Ctrl+X cuts and Ctrl+V pastes. A single copied cell fills the whole selection. Cells can also be copied to and from other programs, such as Excel or Google Sheets: they get the values, not the formulas.
 
 **Sort** sorts the numbers in the selected column (or the cursor's column).
 

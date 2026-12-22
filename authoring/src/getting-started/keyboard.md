@@ -65,8 +65,10 @@ Type functions by name, in small letters. The name turns into the function when 
 | Arrow keys | confirm and move; in a formula, after =, (, a comma or an operator, they point at a cell |
 | ⇧ and the arrow keys | select a range, or point at one in a formula |
 | ⇧ and a click | selects up to that cell |
+| Ctrl+C, Ctrl+X, Ctrl+V | copy, cut and paste the selected cells, here or to and from another spreadsheet |
 | Delete | empties the cell, or every cell selected |
 | Esc | drops what you typed, or cancels the range |
+| Ctrl+\ | hides the keypad, or brings it back; so does **Hide keypad** above the sheet |
 
 ## Python
 
