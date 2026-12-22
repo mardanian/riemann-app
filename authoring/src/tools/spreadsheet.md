@@ -118,7 +118,7 @@ If no straight line passes through every error bar, or the data has no uncertain
 
 ### Show the working
 
-{{TOOLS}} › Working writes out how a number was found, line by line, as you would on paper. Use it on:
+{{TOOLS}} {{8}} (Working) writes out how a number was found, line by line, as you would on paper. Use it on:
 
 - a cell with a formula: the formula, the same with the numbers put in, the answer, then each rule its uncertainty follows;
 - a selected range: its mean and standard deviation;
@@ -214,10 +214,10 @@ The correlation is strong ($r = 0.956$); the line predicts a Test 2 mark of $0.6
 | 5 Sequence | fill cells from a formula: Expression, Variable, Start, End, Increment, 1st Cell, then Execute |
 | 6 Statistics | above |
 | 7 Store / Recall | Store to List, Matrix or Vector; Recall List, Matrix or Vector into the sheet |
-| 8 Recalculate | recalculate every formula now |
+| 8 Working | how the selected cell, range or result is worked out ([above](#show-the-working)) |
 | 9 Setup | Auto Recalculation (On/Off), Cursor Moves (Down/Right), Uncertainties (Add/Root of squares) |
 | 0 File | New, Open, Save as, Delete, Import CSV, Export CSV ([below](#files-and-csv)) |
-| Working | how the selected cell, range or result is worked out ([above](#show-the-working)) |
+| Recalculate | recalculate every formula now |
 
 **Copy and paste**: select a cell or range, choose Edit › Copy (or Cut), move to where it should go and press {{OK}} to paste. Formulas are pasted with their references moved, as with Fill. With a computer keyboard, Ctrl+C (or ⌘C) copies, Ctrl+X cuts and Ctrl+V pastes. A single copied cell fills the whole selection. Cells can also be copied to and from other programs, such as Excel or Google Sheets: they get the values, not the formulas.
 
