@@ -111,10 +111,10 @@ The Files tab lists your programs with their lengths. Tap a file to select it an
 
 **[More…]** moves programs in and out of the app through your phone's file picker. **Import .py file** reads a `.py` file you choose (from Downloads, Drive, …) into a new file and opens it; its name is kept, with any characters other than letters, digits and `_` changed to `_`. **Export** saves the selected file wherever you choose, to keep, share or run on a computer. Only the file you choose is read or written, and no storage permission is needed.
 
-Riemann comes with example programs to run and change: **fourier.py** (a square wave from its Fourier series), **taylor.py** (Taylor polynomials of sin x), **euler_rk4.py** (Euler's method against Runge–Kutta), **projectile.py** (with and without air resistance), **binomial.py** (the normal approximation to the binomial), **sir.py** (the SIR epidemic model), **logistic.py** (period doubling in the logistic map), **lorenz.py** (the Lorenz attractor) and **mandelbrot.py**, along with the small triangle.py, primes.py and dice.py.
+Riemann comes with example programs to run and change: **fourier.py** (a square wave from its Fourier series), **taylor.py** (Taylor polynomials of sin x), **euler_rk4.py** (Euler's method against Runge–Kutta), **projectile.py** (with and without air resistance), **binomial.py** (the normal approximation to the binomial), **sir.py** (the SIR epidemic model), **logistic.py** (period doubling in the logistic map), **lorenz.py** (the Lorenz attractor) and **mandelbrot.py**, along with the small circle_area.py, primes.py and dice.py.
 
 <figure class="shot" markdown>
-![Files: triangle.py, primes.py, dice.py, fourier.py, taylor.py, euler_rk4.py, projectile.py, binomial.py, sir.py, logistic.py, lorenz.py, mandelbrot.py, each with its number of lines; [New] [Rename] [Delete] and [More…] at the bottom](../assets/shots/py-files.webp){ width="360" height="706" loading=lazy }
+![Files: circle_area.py, primes.py, dice.py, fourier.py, taylor.py, euler_rk4.py, projectile.py, binomial.py, sir.py, logistic.py, lorenz.py, mandelbrot.py, each with its number of lines; [New] [Rename] [Delete] and [More…] at the bottom](../assets/shots/py-files.webp){ width="360" height="776" loading=lazy }
 <figcaption markdown="span">The Files tab.</figcaption>
 </figure>
 

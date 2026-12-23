@@ -71,7 +71,7 @@ Three rows of pill-shaped keys hold the maths functions. Main faces and their SH
 | ++k-1++ ++k-2++ ++k-3++ | digits | r, θ, x! | U, V, W |
 | ++k-0++ ++k-dot++ | digits | copy, paste | Z, space |
 | ++k-del++ | delete | INS (insert mode) | |
-| ++k-ac++ | clear the screen | CLR ALL (memory) | |
+| ++k-ac++ | clear the line | CLR ALL (line and history) | |
 | ++k-mul++ ++k-div++ | multiply, divide | nPr, nCr | S, T |
 | ++k-add++ ++k-sub++ | add, subtract | °′″ (degrees, minutes, seconds), (−) negative sign | X, Y |
 | ++k-x10++ | times ten to a power | Ran# (random number) | " (quote) |
@@ -122,8 +122,9 @@ The calculator keeps a history of your calculations.
 
 - ++k-up++ on an empty line walks back through earlier lines in place.
 - ++k-shift+k-up++ opens the **History** list, newest first. Choose an entry with ++k-ok++ to **Recall input** (put the calculation back on the line to edit), **Insert result** or **Delete entry**.
-- ++k-ac++ clears the screen: the line and the whole history. ++k-undo++ brings it back.
-- ++k-shift+k-ac++ (CLR ALL) clears variables and memory (A to Z, Ans, lists, matrices and vectors) after asking.
+- ++k-ac++ clears the line you are typing; the history stays. After an error, the first ++k-ac++ closes the message and keeps the line so you can fix it, and the second clears it.
+- ++k-shift+k-ac++ (CLR ALL) clears the whole screen, the line and the history. ++k-undo++ brings it back.
+- ++k-tools++ ++k-5++ (Clear variables, memory…) empties A to Z, Ans, lists, matrices and vectors, after asking.
 
 <figure class="shot" markdown>
 ![The History list in the Calculator, newest entry first, each with its input on the left and its answer on the right](../assets/shots/gs-history.webp){ width="720" height="473" loading=lazy }
@@ -180,7 +181,7 @@ Open Settings with ++k-shift+k-home++, or with the **Settings** tool on page 2 o
 
 ++k-catalog++ lists every function and symbol, grouped by category: Function Analysis (derivatives, integrals, Σ, Π, solve, min and max), Probability, Distribution, Numeric Calculation, Exponent & Logarithm, Hyperbolic, Complex Number, Matrix & Vector, List, Statistics (results such as x̄, σx and the regression coefficients a, b, r), Unit Conversions and Other. Choose a category, then a function, and it is typed into the line.
 
-++k-tools++ opens the current tool's own menu. In the Calculator it has Prime Factorization, Delete Line, Delete All, m×n (to type a matrix or vector) and Help: Calculator.
+++k-tools++ opens the current tool's own menu. In the Calculator it has Prime Factorization, Delete Line, Delete All, m×n (to type a matrix or vector), Clear variables, memory… and Help: Calculator.
 
 ++k-var++ inserts stored values: Alpha (A–Z), Function (y1–y20 from Graphs), Vector, Matrix and List. The [Data](../tools/data.md) tool shows them all.
 

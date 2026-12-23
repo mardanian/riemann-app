@@ -18,7 +18,7 @@ Type the calculation and press {{=}}. The input appears on the left and the answ
 - **Logs**: {{SHIFT SQ}} log, {{SHIFT EXP}} ln, {{SHIFT POW}} log to any base; {{EXP}} is eˣ.
 - **π, i and more**: {{SHIFT 7}} π, {{SHIFT 9}} i, {{SHIFT 3}} x!, {{SHIFT ×}} nPr, {{SHIFT ÷}} nCr, {{SHIFT )}} |x|.
 - **Negative numbers**: {{−}} works as a minus sign at the start of a line; {{SHIFT −}} types the (−) sign.
-- **Editing**: move with {{LEFT}} {{RIGHT}}, delete with {{DEL}}, and clear the screen (the line and the history) with {{AC}}; {{UNDO}} brings it back. {{SHIFT DEL}} (INS): in Math input, the next template you choose (such as a root or a fraction) wraps around the value just before the cursor; in Line input it switches between inserting and overwriting.
+- **Editing**: move with {{LEFT}} {{RIGHT}}, delete with {{DEL}}, and clear the line with {{AC}}. {{SHIFT AC}} (CLR ALL) clears the whole screen, the line and the history; {{UNDO}} brings it back. {{SHIFT DEL}} (INS): in Math input, the next template you choose (such as a root or a fraction) wraps around the value just before the cursor; in Line input it switches between inserting and overwriting.
 
 **With a computer keyboard** (a Mac, or a tablet with a keyboard), type functions by name in lower case: `sqrt` turns into √, `pi` into π, and `sin`, `ln`, `abs` and the rest become the function when you type what follows, with or without its bracket. `2e5` is 2×10⁵, `e` is Euler's number, and `/`, `*` and `^` are ÷, × and a power. Capitals are the variables A to Z; so are small letters that make no name. A closing bracket steps out of a power by itself, so sin(x^2) can be typed straight through. ⇧Enter gives the decimal answer and ⇧↑ opens the History. Hold ⇧ while you click a key on the screen for its {{SHIFT}} meaning, or Alt (Option on a Mac) for its {{ALPHA}} letter. All the shortcuts are on [Computer keyboard](../getting-started/keyboard.md).
 
@@ -256,17 +256,18 @@ Binary, octal and hexadecimal are in their own tool, [Programmer](programmer.md)
 2. **Delete Line**: removes the history line you have selected with {{UP}}.
 3. **Delete All**: clears the history.
 4. **m×n (matrix/vector)**: types an empty matrix or vector of the size you choose.
-5. **Help: Calculator**: opens this page in the app ({{SHIFT TOOLS}} does the same).
+5. **Clear variables, memory…**: empties the letters A to Z, Ans, lists, matrices and vectors, after asking. The history and settings stay.
+6. **Help: Calculator**: opens this page in the app ({{SHIFT TOOLS}} does the same).
 
 @shot calc-prime | Prime Factorization of 360: 2³ × 3² × 5 | {{TOOLS}} {{1}} after 360.
 
 ## History, undo and clearing
 
-{{SHIFT UP}} opens the History list; choose an entry to recall its input, insert its result or delete it. {{UNDO}} takes back your last change and {{SHIFT UNDO}} redoes it. {{AC}} clears the screen: the line you are typing and the whole history ({{UNDO}} brings them back). {{SHIFT AC}} (CLR ALL) clears variables and memory after asking: the letters A to Z, Ans, lists, matrices and vectors. It leaves the history and settings alone.
+{{SHIFT UP}} opens the History list; choose an entry to recall its input, insert its result or delete it. {{UNDO}} takes back your last change and {{SHIFT UNDO}} redoes it. {{AC}} clears the line you are typing and leaves the history. {{SHIFT AC}} (CLR ALL) clears the whole screen, the line and the history, without asking; {{UNDO}} brings them back. Variables and memory stay: to empty those too, choose {{TOOLS}} {{5}} (Clear variables, memory…), which asks first.
 
 @row
 @shot calc-history-entry | The History entry menu: Recall input, Insert result, Delete entry, Cancel | Choosing a History entry.
-@shot calc-clear-all | The CLR ALL dialog: Clear variables and memory? OK, Cancel | {{SHIFT AC}}: CLR ALL.
+@shot calc-clear-all | A dialog: Clear variables and memory? OK, Cancel | {{TOOLS}} {{5}}: Clear variables, memory….
 @endrow
 
 ## Copy and paste
@@ -291,7 +292,7 @@ To reuse a whole earlier calculation, it is quicker to use History › **Recall 
 
 ## Error messages
 
-An error opens a box: {{AC}} closes it, and {{LEFT}} or {{RIGHT}} puts the cursor back where the problem is so you can fix it.
+An error opens a box. {{AC}} closes it and keeps your line, so you can fix a slip without typing it all again; {{LEFT}} and {{RIGHT}} do the same. To start afresh, press {{AC}} a second time to clear the line.
 
 | Message | Usual cause |
 |---|---|
@@ -304,5 +305,5 @@ An error opens a box: {{AC}} closes it, and {{LEFT}} or {{RIGHT}} puts the curso
 | Can't convert | a unit conversion between different kinds of unit |
 | No data | a statistics result before any data was calculated |
 | No solution | SolveN found no root in its range |
-| A has no value | a letter used before anything was stored in it (CLR ALL empties them all) |
+| A has no value | a letter used before anything was stored in it ({{TOOLS}} {{5}} empties them all) |
 | Too complex | an expression nested too deeply |

@@ -17,6 +17,7 @@ For example: {{x}} {{POW}} {{3}} {{RIGHT}} {{−}} {{3}} {{x}} {{+}} {{1}} {{=}}
 
 - {{OK}} on a line switches the graph on or off (the coloured square is filled when it is on).
 - {{LEFT}} or {{RIGHT}} edits the selected line; {{DEL}} clears it; {{AC}} clears all functions (after asking).
+- A function that isn't finished, such as x+, is not taken: **Syntax error** appears and the line stays open. {{AC}} closes the message so you can fix it, and {{BACK}} leaves the line as it was.
 - {{TOOLS}} on a line chooses its **type**: y=, r= (polar), Parametric, x=, y>, y<, y≥, y≤, plus **Template** (ready-made functions) and **Line style** (normal, thick, dashed, dotted).
 - {{CATALOG}} and {{VARIABLE}} work while typing, so you can use any function or stored value.
 

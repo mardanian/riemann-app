@@ -20,6 +20,7 @@ For example: ++k-x++ ++k-pow++ ++k-3++ ++k-right++ ++k-sub++ ++k-3++ ++k-x++ ++k
 
 - ++k-ok++ on a line switches the graph on or off (the coloured square is filled when it is on).
 - ++k-left++ or ++k-right++ edits the selected line; ++k-del++ clears it; ++k-ac++ clears all functions (after asking).
+- A function that isn't finished, such as x+, is not taken: **Syntax error** appears and the line stays open. ++k-ac++ closes the message so you can fix it, and ++k-back++ leaves the line as it was.
 - ++k-tools++ on a line chooses its **type**: y=, r= (polar), Parametric, x=, y>, y<, y≥, y≤, plus **Template** (ready-made functions) and **Line style** (normal, thick, dashed, dotted).
 - ++k-catalog++ and ++k-var++ work while typing, so you can use any function or stored value.
 

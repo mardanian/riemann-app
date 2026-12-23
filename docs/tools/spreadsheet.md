@@ -54,7 +54,12 @@ More practicals: [the spring constant](../examples/spring-constant.md) and [a ti
 
 Move the cursor with the arrow keys; ++k-pgup++ ++k-pgdn++ move a screenful. ++k-tools++ › **Jump** goes to a cell by name, or to the top or bottom row or the first or last column.
 
-With the calculator keys (CALC), to fill a cell just start typing a number: a box opens for the cell. Press ++k-exe++ to store it; the cursor then moves down to the next cell (Setup can make it move right instead), so a column of numbers is quick to type.
+With the calculator keys (CALC), to fill a cell just start typing: what you type appears in the cell and replaces what was there. The keypad always types maths, so √ of A1 times 2 is worked out without an = in front, and the line above the sheet shows what the cell will hold (→ 4√3). On the text keyboard words are labels, as in other spreadsheets, so a calculation there starts with =. Press ++k-exe++ to store the cell; the cursor then moves down to the next cell (Setup can make it move right instead), so a column of numbers is quick to type.
+
+<figure class="shot" markdown>
+![A phone: √A1 × 2 being typed in cell B2, drawn as maths in a box over the cell, with → 4√3 on the line above](../assets/shots/sheet-cell-typing.webp){ width="720" height="581" loading=lazy }
+<figcaption markdown="span">Typing with the calculator keys.</figcaption>
+</figure>
 
 - ++k-ok++ edits the selected cell, keeping what is there.
 - ++k-del++ clears the selected cell (or the selected range).

@@ -18,7 +18,7 @@ Type the calculation and press ++k-exe++. The input appears on the left and the 
 - **Logs**: ++k-shift+k-sq++ log, ++k-shift+k-exp++ ln, ++k-shift+k-pow++ log to any base; ++k-exp++ is eˣ.
 - **π, i and more**: ++k-shift+k-7++ π, ++k-shift+k-9++ i, ++k-shift+k-3++ x!, ++k-shift+k-mul++ nPr, ++k-shift+k-div++ nCr, ++k-shift+k-rp++ |x|.
 - **Negative numbers**: ++k-sub++ works as a minus sign at the start of a line; ++k-shift+k-sub++ types the (−) sign.
-- **Editing**: move with ++k-left++ ++k-right++, delete with ++k-del++, and clear the screen (the line and the history) with ++k-ac++; ++k-undo++ brings it back. ++k-shift+k-del++ (INS): in Math input, the next template you choose (such as a root or a fraction) wraps around the value just before the cursor; in Line input it switches between inserting and overwriting.
+- **Editing**: move with ++k-left++ ++k-right++, delete with ++k-del++, and clear the line with ++k-ac++. ++k-shift+k-ac++ (CLR ALL) clears the whole screen, the line and the history; ++k-undo++ brings it back. ++k-shift+k-del++ (INS): in Math input, the next template you choose (such as a root or a fraction) wraps around the value just before the cursor; in Line input it switches between inserting and overwriting.
 
 **With a computer keyboard** (a Mac, or a tablet with a keyboard), type functions by name in lower case: `sqrt` turns into √, `pi` into π, and `sin`, `ln`, `abs` and the rest become the function when you type what follows, with or without its bracket. `2e5` is 2×10⁵, `e` is Euler's number, and `/`, `*` and `^` are ÷, × and a power. Capitals are the variables A to Z; so are small letters that make no name. A closing bracket steps out of a power by itself, so sin(x^2) can be typed straight through. ⇧Enter gives the decimal answer and ⇧↑ opens the History. Hold ⇧ while you click a key on the screen for its ++k-shift++ meaning, or Alt (Option on a Mac) for its ++k-alpha++ letter. All the shortcuts are on [Computer keyboard](../getting-started/keyboard.md).
 
@@ -341,7 +341,8 @@ Binary, octal and hexadecimal are in their own tool, [Programmer](programmer.md)
 2. **Delete Line**: removes the history line you have selected with ++k-up++.
 3. **Delete All**: clears the history.
 4. **m×n (matrix/vector)**: types an empty matrix or vector of the size you choose.
-5. **Help: Calculator**: opens this page in the app (++k-shift+k-tools++ does the same).
+5. **Clear variables, memory…**: empties the letters A to Z, Ans, lists, matrices and vectors, after asking. The history and settings stay.
+6. **Help: Calculator**: opens this page in the app (++k-shift+k-tools++ does the same).
 
 <figure class="shot" markdown>
 ![Prime Factorization of 360: 2³ × 3² × 5](../assets/shots/calc-prime.webp){ width="720" height="473" loading=lazy }
@@ -350,7 +351,7 @@ Binary, octal and hexadecimal are in their own tool, [Programmer](programmer.md)
 
 ## History, undo and clearing
 
-++k-shift+k-up++ opens the History list; choose an entry to recall its input, insert its result or delete it. ++k-undo++ takes back your last change and ++k-shift+k-undo++ redoes it. ++k-ac++ clears the screen: the line you are typing and the whole history (++k-undo++ brings them back). ++k-shift+k-ac++ (CLR ALL) clears variables and memory after asking: the letters A to Z, Ans, lists, matrices and vectors. It leaves the history and settings alone.
+++k-shift+k-up++ opens the History list; choose an entry to recall its input, insert its result or delete it. ++k-undo++ takes back your last change and ++k-shift+k-undo++ redoes it. ++k-ac++ clears the line you are typing and leaves the history. ++k-shift+k-ac++ (CLR ALL) clears the whole screen, the line and the history, without asking; ++k-undo++ brings them back. Variables and memory stay: to empty those too, choose ++k-tools++ ++k-5++ (Clear variables, memory…), which asks first.
 
 <div class="shot-row" markdown>
 <figure class="shot" markdown>
@@ -358,8 +359,8 @@ Binary, octal and hexadecimal are in their own tool, [Programmer](programmer.md)
 <figcaption markdown="span">Choosing a History entry.</figcaption>
 </figure>
 <figure class="shot" markdown>
-![The CLR ALL dialog: Clear variables and memory? OK, Cancel](../assets/shots/calc-clear-all.webp){ width="720" height="473" loading=lazy }
-<figcaption markdown="span"><span class="keys"><kbd class="key-k-shift">SHIFT</kbd><kbd class="key-k-ac">AC</kbd></span>: CLR ALL.</figcaption>
+![A dialog: Clear variables and memory? OK, Cancel](../assets/shots/calc-clear-all.webp){ width="720" height="473" loading=lazy }
+<figcaption markdown="span"><span class="keys"><kbd class="key-k-tools">TOOLS</kbd></span> <span class="keys"><kbd class="key-k-5">5</kbd></span>: Clear variables, memory….</figcaption>
 </figure>
 </div>
 
@@ -385,7 +386,7 @@ To reuse a whole earlier calculation, it is quicker to use History › **Recall 
 
 ## Error messages
 
-An error opens a box: ++k-ac++ closes it, and ++k-left++ or ++k-right++ puts the cursor back where the problem is so you can fix it.
+An error opens a box. ++k-ac++ closes it and keeps your line, so you can fix a slip without typing it all again; ++k-left++ and ++k-right++ do the same. To start afresh, press ++k-ac++ a second time to clear the line.
 
 | Message | Usual cause |
 |---|---|
@@ -398,5 +399,5 @@ An error opens a box: ++k-ac++ closes it, and ++k-left++ or ++k-right++ puts the
 | Can't convert | a unit conversion between different kinds of unit |
 | No data | a statistics result before any data was calculated |
 | No solution | SolveN found no root in its range |
-| A has no value | a letter used before anything was stored in it (CLR ALL empties them all) |
+| A has no value | a letter used before anything was stored in it (++k-tools++ ++k-5++ empties them all) |
 | Too complex | an expression nested too deeply |

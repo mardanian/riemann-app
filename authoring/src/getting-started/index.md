@@ -65,7 +65,7 @@ Three rows of pill-shaped keys hold the maths functions. Main faces and their SH
 | {{1}} {{2}} {{3}} | digits | r, θ, x! | U, V, W |
 | {{0}} {{.}} | digits | copy, paste | Z, space |
 | {{DEL}} | delete | INS (insert mode) | |
-| {{AC}} | clear the screen | CLR ALL (memory) | |
+| {{AC}} | clear the line | CLR ALL (line and history) | |
 | {{×}} {{÷}} | multiply, divide | nPr, nCr | S, T |
 | {{+}} {{−}} | add, subtract | °′″ (degrees, minutes, seconds), (−) negative sign | X, Y |
 | {{×10}} | times ten to a power | Ran# (random number) | " (quote) |
@@ -106,8 +106,9 @@ The calculator keeps a history of your calculations.
 
 - {{UP}} on an empty line walks back through earlier lines in place.
 - {{SHIFT UP}} opens the **History** list, newest first. Choose an entry with {{OK}} to **Recall input** (put the calculation back on the line to edit), **Insert result** or **Delete entry**.
-- {{AC}} clears the screen: the line and the whole history. {{UNDO}} brings it back.
-- {{SHIFT AC}} (CLR ALL) clears variables and memory (A to Z, Ans, lists, matrices and vectors) after asking.
+- {{AC}} clears the line you are typing; the history stays. After an error, the first {{AC}} closes the message and keeps the line so you can fix it, and the second clears it.
+- {{SHIFT AC}} (CLR ALL) clears the whole screen, the line and the history. {{UNDO}} brings it back.
+- {{TOOLS}} {{5}} (Clear variables, memory…) empties A to Z, Ans, lists, matrices and vectors, after asking.
 
 @shot gs-history | The History list in the Calculator, newest entry first, each with its input on the left and its answer on the right | The History list (SHIFT + ▲).
 
@@ -155,7 +156,7 @@ Open Settings with {{SHIFT HOME}}, or with the **Settings** tool on page 2 of Ho
 
 {{CATALOG}} lists every function and symbol, grouped by category: Function Analysis (derivatives, integrals, Σ, Π, solve, min and max), Probability, Distribution, Numeric Calculation, Exponent & Logarithm, Hyperbolic, Complex Number, Matrix & Vector, List, Statistics (results such as x̄, σx and the regression coefficients a, b, r), Unit Conversions and Other. Choose a category, then a function, and it is typed into the line.
 
-{{TOOLS}} opens the current tool's own menu. In the Calculator it has Prime Factorization, Delete Line, Delete All, m×n (to type a matrix or vector) and Help: Calculator.
+{{TOOLS}} opens the current tool's own menu. In the Calculator it has Prime Factorization, Delete Line, Delete All, m×n (to type a matrix or vector), Clear variables, memory… and Help: Calculator.
 
 {{VARIABLE}} inserts stored values: Alpha (A–Z), Function (y1–y20 from Graphs), Vector, Matrix and List. The [Data](../tools/data.md) tool shows them all.
 

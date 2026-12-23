@@ -79,7 +79,7 @@ To change the items of a list or matrix, use the tool that made them: [Statistic
 </figure>
 </div>
 
-Deleted something by mistake? ++k-undo++ brings it back. To clear variables, lists and matrices at once, use ++k-shift+k-ac++ (CLR ALL) in the [Calculator](calculator.md#history-undo-and-clearing); ++k-ac++ there clears the history.
+Deleted something by mistake? ++k-undo++ brings it back. To clear variables, lists and matrices at once, use ++k-tools++ ++k-5++ (Clear variables, memory…) in the [Calculator](calculator.md#history-undo-and-clearing).
 
 !!! tip "Start each topic clean"
     Old values in A, B or List 1 can quietly change a later answer. A quick look at Data before a new exercise, or an exam-style practice paper, avoids surprises.
